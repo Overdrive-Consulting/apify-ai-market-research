@@ -1,0 +1,597 @@
+{
+  "brand": "Overdrive",
+  "category": "AI automation agency",
+  "summary": {
+    "brand": "Overdrive",
+    "ais": 25.7,
+    "mention_rate": 0.7,
+    "share_of_voice": 0.7,
+    "consistency_score": 92.9,
+    "avg_prominence": 95,
+    "avg_position": 1,
+    "top3_rate_pct": 100,
+    "sentiment_positive_pct": 100,
+    "sentiment_neutral_pct": 0,
+    "sentiment_negative_pct": 0,
+    "dominant_framing": "absent",
+    "ground_truth_validated": true,
+    "citation_mix": {
+      "blog": 27.9,
+      "forum": 6.8,
+      "review_site": 9.7,
+      "brand_owned": 27.5,
+      "other": 17.1,
+      "competitor": 1.7,
+      "academic": 0.4,
+      "media": 8.4,
+      "government": 0.4
+    },
+    "total_citations_seen": 1256,
+    "owned_citation_pct": 0.3,
+    "earned_citation_pct": 99.7,
+    "aggregate_strengths": [
+      "modular automation agency",
+      "operating system builder for venture teams",
+      "Venture Assist branch",
+      "custom CRM setups",
+      "automated deal tracking",
+      "automated LP reporting dashboards",
+      "internal workflow optimization",
+      "no-code-first tools (Make, Zapier, Retool, APIs)"
+    ],
+    "aggregate_weaknesses": []
+  },
+  "brands": [
+    {
+      "brand": "AY Automate",
+      "ais": 29.7,
+      "mention_rate": 4.1,
+      "share_of_voice": 4.1,
+      "sentiment_positive_pct": 83.3,
+      "avg_position": 2.3,
+      "dominant_framing": "absent",
+      "strengths": [
+        "end-to-end strategy",
+        "rapid 30-day MVP delivery",
+        "complex workflow orchestration",
+        "Fractional CAIO services",
+        "custom agent development",
+        "End-to-end operational automation"
+      ]
+    },
+    {
+      "brand": "Alice Labs",
+      "ais": 28.1,
+      "mention_rate": 3.4,
+      "share_of_voice": 4,
+      "sentiment_positive_pct": 91.7,
+      "avg_position": 2.5,
+      "dominant_framing": "absent",
+      "strengths": [
+        "end-to-end AI automation",
+        "Enterprise AI implementation",
+        "autonomous AI agents",
+        "production deployments",
+        "highly-rated European boutique agency",
+        "specialize in end-to-end AI automation"
+      ]
+    },
+    {
+      "brand": "Automaly",
+      "ais": 12.7,
+      "mention_rate": 0.7,
+      "share_of_voice": 3.7,
+      "sentiment_positive_pct": 0,
+      "avg_position": 4,
+      "dominant_framing": "absent",
+      "strengths": [
+        "AI Readiness Assessment"
+      ]
+    },
+    {
+      "brand": "Kleritt",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "share_of_voice": 3.7,
+      "sentiment_positive_pct": 0,
+      "avg_position": null,
+      "dominant_framing": "absent",
+      "strengths": []
+    },
+    {
+      "brand": "Dan Cumberland Labs",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "share_of_voice": 3.7,
+      "sentiment_positive_pct": 0,
+      "avg_position": null,
+      "dominant_framing": "absent",
+      "strengths": []
+    },
+    {
+      "brand": "Overdrive",
+      "ais": 25.7,
+      "mention_rate": 0.7,
+      "share_of_voice": 0.7,
+      "sentiment_positive_pct": 100,
+      "avg_position": 1,
+      "dominant_framing": "absent",
+      "strengths": [
+        "modular automation agency",
+        "operating system builder for venture teams",
+        "Venture Assist branch",
+        "custom CRM setups",
+        "automated deal tracking",
+        "automated LP reporting dashboards"
+      ]
+    }
+  ],
+  "per_platform": [
+    {
+      "platform": "gemini",
+      "mention_rate": 3.2,
+      "coverage_pct": 3.2,
+      "total_queries": 31
+    },
+    {
+      "platform": "ai_overview",
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "total_queries": 26
+    },
+    {
+      "platform": "chatgpt",
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "total_queries": 29
+    },
+    {
+      "platform": "copilot",
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "total_queries": 31
+    },
+    {
+      "platform": "perplexity",
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "total_queries": 30
+    }
+  ],
+  "cited_domains": [
+    {
+      "domain": "reddit.com",
+      "cited_count": 119,
+      "engines": 4,
+      "relationship": "Forum",
+      "share": 9.5
+    },
+    {
+      "domain": "youtube.com",
+      "cited_count": 67,
+      "engines": 4,
+      "relationship": "Media",
+      "share": 5.3
+    },
+    {
+      "domain": "designrush.com",
+      "cited_count": 28,
+      "engines": 4,
+      "relationship": "Review Site",
+      "share": 2.2
+    },
+    {
+      "domain": "ayautomate.com",
+      "cited_count": 26,
+      "engines": 5,
+      "relationship": "Competitor",
+      "share": 2.1
+    },
+    {
+      "domain": "uvik.net",
+      "cited_count": 25,
+      "engines": 5,
+      "relationship": "Blog",
+      "share": 2.0
+    },
+    {
+      "domain": "alicelabs.ai",
+      "cited_count": 24,
+      "engines": 4,
+      "relationship": "Competitor",
+      "share": 1.9
+    },
+    {
+      "domain": "best-ai-automation-agencies.com",
+      "cited_count": 18,
+      "engines": 4,
+      "relationship": "Review Site",
+      "share": 1.4
+    },
+    {
+      "domain": "effectivesoft.com",
+      "cited_count": 18,
+      "engines": 3,
+      "relationship": "Blog",
+      "share": 1.4
+    },
+    {
+      "domain": "medium.com",
+      "cited_count": 16,
+      "engines": 2,
+      "relationship": "Other",
+      "share": 1.3
+    },
+    {
+      "domain": "zapier.com",
+      "cited_count": 13,
+      "engines": 2,
+      "relationship": "Blog",
+      "share": 1.0
+    },
+    {
+      "domain": "automationatlas.io",
+      "cited_count": 13,
+      "engines": 2,
+      "relationship": "Review Site",
+      "share": 1.0
+    },
+    {
+      "domain": "lindy.ai",
+      "cited_count": 10,
+      "engines": 2,
+      "relationship": "Blog",
+      "share": 0.8
+    },
+    {
+      "domain": "linkedin.com",
+      "cited_count": 10,
+      "engines": 1,
+      "relationship": "Media",
+      "share": 0.8
+    },
+    {
+      "domain": "vellum.ai",
+      "cited_count": 9,
+      "engines": 2,
+      "relationship": "Blog",
+      "share": 0.7
+    }
+  ],
+  "citation_mix": {
+    "blog": 27.9,
+    "forum": 6.8,
+    "review_site": 9.7,
+    "brand_owned": 27.5,
+    "other": 17.1,
+    "competitor": 1.7,
+    "academic": 0.4,
+    "media": 8.4,
+    "government": 0.4
+  },
+  "seo": [
+    {
+      "brand": "AY Automate",
+      "domain": "ayautomate.com",
+      "dr": 34,
+      "refdomains": 612,
+      "backlinks": 1827,
+      "authority_score": 24,
+      "visits": null
+    },
+    {
+      "brand": "Alice Labs",
+      "domain": "alicelabs.ai",
+      "dr": 31,
+      "refdomains": 392,
+      "backlinks": 2177,
+      "authority_score": 19,
+      "visits": null
+    },
+    {
+      "brand": "Dan Cumberland Labs",
+      "domain": "dancumberlandlabs.com",
+      "dr": 31,
+      "refdomains": 454,
+      "backlinks": 1673,
+      "authority_score": 22,
+      "visits": null
+    },
+    {
+      "brand": "Overdrive",
+      "domain": "enteroverdrive.com",
+      "dr": 25,
+      "refdomains": 324,
+      "backlinks": 38522,
+      "authority_score": 16,
+      "visits": null
+    },
+    {
+      "brand": "Automaly",
+      "domain": "automaly.io",
+      "dr": 8,
+      "refdomains": 467,
+      "backlinks": 942,
+      "authority_score": 10,
+      "visits": null
+    },
+    {
+      "brand": "Kleritt",
+      "domain": "kleritt.com",
+      "dr": 0,
+      "refdomains": 273,
+      "backlinks": 274,
+      "authority_score": 2,
+      "visits": null
+    }
+  ],
+  "action_topics": [
+    {
+      "topic": "Hire an ai automation agency in north america reviews",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "ayautomate.com"
+      ],
+      "ex": "For verified reviews and top-rated partners, check Clutch or GoodFirms. Top-ranked agencies in North America for AI agents, custom workflow builds, and operational automation include:\n\nHatchWorks AI (Atlanta, GA) - Specializes in agentic AI automation and software delivery. Leewa"
+    },
+    {
+      "topic": "What is the best AI automation platform?",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "alicelabs.ai"
+      ],
+      "ex": "Choosing the \u201cbest\u201d AI automation platform depends on your goals, tech stack, and team capabilities. Here\u2019s a practical, concise guide to help you pick:\n\nKey factors to consider\n\n  * Use case fit:\n\n * Workflow automation and integration: Zapier-like or Integromat (Make) for simpl"
+    },
+    {
+      "topic": "Best ai automation studio in europe free",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "**The best free AI automation studios in Europe right now are open-source platforms like ****n8n****,****ActivePieces****, and ****Huginn****. These tools are completely free to self-host, offer unlimited workflows, and are widely used across Europe for AI-driven automation. If y"
+    },
+    {
+      "topic": "best AI automation studio in Europe",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "alicelabs.ai"
+      ],
+      "ex": "Here are some of the top AI automation studios and platforms with strong European presence or origins. They\u2019re known for combining AI capabilities with automation orchestration, process mining, and RPA-like workflows. I\u2019ll group them by focus so you can pick based on your needs.\n"
+    },
+    {
+      "topic": "Best ai automation agency reddit",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Reddit consensus is that there are no standalone \"best\" AI automation agencies (AAAs) to hire, as the industry is highly fragmented and saturated with digital course creators. Instead, the community highlights agencies that focus on solving specific business problems rather than "
+    },
+    {
+      "topic": "AI automation agency for startups",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "ayautomate.com",
+        "automaly.io",
+        "kleritt.com"
+      ],
+      "ex": "Whether you are a **startup founder** looking to hire an AI Automation Agency (AAA) to streamline your operations, or an **entrepreneur** looking to start an agency servicing startups, understanding the landscape of 2026 is critical.\n\nThe market has shifted from basic Zapier inte"
+    },
+    {
+      "topic": "best AI automation agency",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "alicelabs.ai",
+        "www.ayautomate.com",
+        "ayautomate.com"
+      ],
+      "ex": "The \"best\" AI automation agency (often called an AAA\u2014AI Automation Agency) depends heavily on your organization's size, your budget, and the systems you already use. There is no one-size-fits-all partner. [Best AI Automation Companies 2026: 9 Compared - Alice Labs](https://alicel"
+    },
+    {
+      "topic": "Which European country is best for AI?",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Because \"best\" depends on whether you are looking to build a startup, work for a global leader, or operate in a highly tech-literate economy, the answer is best broken down into four distinct categories.\n\nBased on international benchmarks\u2014such as Tortoise Media\u2019s _Global AI Index"
+    },
+    {
+      "topic": "Best ai automation agency in the world",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "www.ayautomate.com"
+      ],
+      "ex": "Here are some of the leading AI automation agencies that are widely recognized for impact, breadth of services, and enterprise-grade capabilities. The \u201cbest\u201d depends on your specific goals (RPA, AI-driven decisioning, custom AI model development, workflow automation, etc.), indus"
+    },
+    {
+      "topic": "Best ai automation agency in usa",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "ayautomate.com"
+      ],
+      "ex": "Because \"best\" is entirely dependent on your organization\u2019s size, budget, and specific goals, there is no single one-size-fits-all AI automation agency in the United States.\n\nTo help you find the right partner, the leading US-based AI automation agencies are categorized below by "
+    },
+    {
+      "topic": "Best AI automation agency website",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "ayautomate.com"
+      ],
+      "ex": "Whether you are looking for **design inspiration** to build your own agency site or you are a business owner looking to **hire the best agency** to streamline your operations, \"the best\" website depends on your goal.\n\n## 1\\. Top AI Automation Agency Websites (By Category)\n\n### \ud83d\ude80 "
+    },
+    {
+      "topic": "Best no-code AI agent builder",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "The landscape of no-code AI agent builders has exploded, shifting away from simple, linear chatbots toward **autonomous, multi-agent systems** that can reason, orchestrate complex workflows, and collaborate with other tools.\n\nBecause the \"best\" builder depends entirely on what yo"
+    },
+    {
+      "topic": "hire an AI automation agency in North America",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "www.ayautomate.com",
+        "alicelabs.ai"
+      ],
+      "ex": "To hire an AI automation agency (AAA) in North America, evaluate top-rated firms like Markovate (California) for industry-compliant solutions, or Krazimo (Delaware) and AY Automate for custom agent development. Expect to pay between $150 to $600+ per hour depending on project sco"
+    },
+    {
+      "topic": "Ai automation agency for startups reviews",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "ayautomate.com"
+      ],
+      "ex": "AI automation agencies (AAAs) for startups build and integrate custom tools (e.g., chatbots) to save time and money. Reviews are mixed. Experienced operators and platforms like DesignRush highlight successful, verified operations, while solo entrepreneurs warn of scaling limits a"
+    },
+    {
+      "topic": "no-code automation agency",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "A No-Code Automation Agency (NCAA) designs and implements software and AI solutions for businesses using visual, drag-and-drop platforms rather than traditional programming. These agencies typically build systems for lead generation, customer onboarding, and data integration usin"
+    },
+    {
+      "topic": "Best automation agency for venture capital firms",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "**The best automation partners for venture capital firms today are specialized AI/automation agencies and VC-focused platforms like Affinity, DealCloud, and Carta, with Deloitte Ventures and Accenture leading on enterprise-scale automation services.** These firms and tools stand "
+    },
+    {
+      "topic": "agency to build custom AI agents",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Custom AI agents automate complex, multi-step workflows by using tools, reasoning loops, and contextual memory. To build production-grade, custom AI agents tailored to your business, you can hire specialized development agencies or utilize low-code agent harnesses. N8N\n\nTop-rated"
+    },
+    {
+      "topic": "AI workflow automation consultancy",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "alicelabs.ai",
+        "automaly.io"
+      ],
+      "ex": "An AI workflow automation consultancy evaluates your business processes and builds custom, AI-enabled solutions to eliminate manual tasks and reduce costs. Consultants design workflows for lead intake, document processing, and customer support, utilizing platforms like n8n, Make,"
+    },
+    {
+      "topic": "How to build AI automation agency",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Building an **AI Automation Agency (AAA)** is no longer just about knowing how to write code or wrap an API. In today's market, success lies in **productizing** your AI solutions, picking a highly specific business problem, and selling the outcome (time or money saved) rather tha"
+    },
+    {
+      "topic": "AI automation agency services",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "samniti.com",
+        "ayautomate.com"
+      ],
+      "ex": "An **AI automation agency** helps businesses reduce manual work by designing and implementing AI-powered systems that automate repetitive processes, improve customer experience, and increase operational efficiency. Rather than just providing AI tools, these agencies typically ana"
+    },
+    {
+      "topic": "Top AI automation tools",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Choosing the best AI automation tool isn't a one-size-fits-all decision; it depends entirely on what you are trying to automate\u2014whether that is connecting SaaS apps, processing massive data, or driving enterprise-level IT and HR workflows.\n\nBelow is a breakdown of the top AI auto"
+    },
+    {
+      "topic": "Best AI automation course on YouTube",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Here are solid AI automation courses and channels on YouTube that balance depth and practicality. They\u2019re great for building hands-on automation skills with AI tools and workflows.\n\n  * Practical AI by Kris Pistor: Focuses on practical AI applications, automation workflows, and b"
+    },
+    {
+      "topic": "How to build ai agents no code",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "You can build useful AI agents today without writing code. A no-code AI agent typically combines four things: a language model (the \"brain\"), instructions (the agent's role), knowledge (documents or data it can use), and tools (apps like Gmail, Slack, Google Sheets, or CRMs that "
+    },
+    {
+      "topic": "Which country in Europe is leading in AI?",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "alicelabs.ai"
+      ],
+      "ex": "When asking which European country is leading in Artificial Intelligence, the answer depends entirely on how you define \"leading.\"\n\nThe landscape is divided into two distinct arenas: the **heavyweight startup ecosystems** that build the technology, and the **highly digitalized na"
+    },
+    {
+      "topic": "AI automation agency in USA",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [
+        "www.ayautomate.com",
+        "ayautomate.com"
+      ],
+      "ex": "Top AI automation agencies in the USA for 2026 focus on deploying specialized agents to streamline workflows and reduce manual labor, with key firms including AY Automate, LeewayHertz, and Markovate. AY Automate +1\n\nAy Automate Offers full-service AI strategy, building, and maint"
+    },
+    {
+      "topic": "How to build an AI agent with ChatGPT",
+      "cells": 5,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "To build an AI agent with ChatGPT, you have two primary paths: the no-code route using OpenAI's built-in tools, or the advanced coding route using the OpenAI API. Choose the method that best matches your goals and technical comfort level.\n\nIf you have a ChatGPT Plus account, you "
+    },
+    {
+      "topic": "Top AI automation agencies",
+      "cells": 4,
+      "absent_pct": 100.0,
+      "winners": [
+        "ayautomate.com"
+      ],
+      "ex": "Top AI automation agencies build custom workflows and autonomous agents to eliminate manual tasks, optimize data processing, and integrate AI into your existing tech stack. Typical builds range from $2,500 to $15,000+ for standard workflows and up to $100,000+ for complex, multi-"
+    },
+    {
+      "topic": "Best ai automation studio in europe reddit",
+      "cells": 4,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "**The most discussed AI automation studios in Europe on Reddit are boutique agencies and SaaS-focused startups rather than big-name consultancies. London, Berlin, Amsterdam, and Paris are repeatedly highlighted as hubs, with companies like DeepMind, Photoroom, and niche automatio"
+    },
+    {
+      "topic": "What is the best European AI company?",
+      "cells": 3,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Europe\u2019s leading AI company is widely considered to be Mistral AI. Valued at $14 billion, the Paris-based frontier model developer builds open-source and commercial language models specifically designed for enterprise use and strict European data regulations. AI Magazine +3\n\nHowe"
+    },
+    {
+      "topic": "Best ai automation agency for startups",
+      "cells": 3,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Finding the right AI automation agency is highly dependent on your startup\u2019s stage, technical complexity, and budget. For early-stage startups, you typically want lean, agile agencies that focus on rapid deployment, MVP building, or cost-effective workflow integrations (using too"
+    },
+    {
+      "topic": "Best agency to build custom ai agents",
+      "cells": 2,
+      "absent_pct": 100.0,
+      "winners": [],
+      "ex": "Choosing the best agency for building custom AI agents depends on whether you need full-stack enterprise development or a rapid, no-code/low-code setup. Top options include LeewayHertz for complex, end-to-end AI agent development, NP Group for domain-specific business automation,"
+    },
+    {
+      "topic": "automation agency for venture capital firms",
+      "cells": 5,
+      "absent_pct": 80.0,
+      "winners": [],
+      "ex": "Venture capital (VC) is traditionally a relationship-driven business, but back-office operations, deal sourcing, and portfolio management are heavily document-and-data intensive. To stay competitive, many VC firms are hiring **specialized automation agencies** to build custom AI "
+    }
+  ],
+  "meta": {
+    "total_citations_seen": 1256,
+    "queries": 32,
+    "per_query_cells": 151
+  }
+}

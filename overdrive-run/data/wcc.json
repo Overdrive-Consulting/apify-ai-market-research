@@ -1,0 +1,789 @@
+[{
+  "url": "https://carta.com/",
+  "crawl": {
+    "loadedUrl": "https://carta.com/",
+    "loadedTime": "2026-07-15T23:53:15.570Z",
+    "referrerUrl": "https://carta.com/",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentLengthBytes": 291872,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://carta.com/",
+    "title": "Carta | The End-to-End Suite Connecting Private Capital",
+    "description": "Carta’s ERP for private capital combines software and services to deliver connected clarity and control across equity, fund, and  portfolio management.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en-US",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Carta | The End-to-End Suite Connecting Private Capital"
+      },
+      {
+        "property": "og:description",
+        "content": "Carta’s ERP for private capital combines software and services to deliver connected clarity and control across equity, fund, and  portfolio management."
+      },
+      {
+        "property": "og:url",
+        "content": "https://carta.com/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Carta"
+      },
+      {
+        "property": "og:locale",
+        "content": "en-US"
+      },
+      {
+        "property": "og:image",
+        "content": "https://images.ctfassets.net/y88td1zx1ufe/6RvXq471HohgYLlne9iKay/1e1a7d9f63a73e279fb38ab589210422/OG.png"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Carta | The End-to-End Suite Connecting Private Capital"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://carta.com/#organization",
+            "name": "Carta",
+            "url": "https://carta.com/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Carta_(software_company)",
+              "https://www.linkedin.com/company/carta--/",
+              "https://www.facebook.com/cartahq/",
+              "https://x.com/cartainc",
+              "https://www.youtube.com/@CartaInc",
+              "https://www.instagram.com/cartainc/"
+            ],
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://carta.com/#logo",
+              "url": "https://carta.com/logo.svg",
+              "contentUrl": "https://carta.com/logo.svg",
+              "caption": "Carta",
+              "width": "99",
+              "height": "43"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://carta.com/#website",
+            "url": "https://carta.com/",
+            "name": "Carta",
+            "inLanguage": "en-US",
+            "publisher": {
+              "@id": "https://carta.com/#organization"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://carta.com/#webpage",
+            "url": "https://carta.com/",
+            "name": "Carta | The End-to-End Suite Connecting Private Capital",
+            "datePublished": "2026-06-19T15:08:28.464Z",
+            "dateModified": "2026-06-25T21:08:40.362Z",
+            "description": "Carta’s ERP for private capital combines software and services to deliver connected clarity and control across equity, fund, and  portfolio management.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "//images.ctfassets.net/y88td1zx1ufe/6RvXq471HohgYLlne9iKay/1e1a7d9f63a73e279fb38ab589210422/OG.png",
+              "height": 630,
+              "width": 1200,
+              "caption": "Carta Logo Meta Image"
+            },
+            "inLanguage": "en-US",
+            "isPartOf": {
+              "@id": "https://carta.com/#website"
+            }
+          }
+        ]
+      }
+    ],
+    "headers": {
+      "age": "0",
+      "cache-control": "private,no-cache,no-store,max-age=0,must-revalidate",
+      "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a1bcaf7cb832f785-DFW",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 15 Jul 2026 23:53:15 GMT",
+      "link": "</_next/static/media/251df36401e2f093-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/35a91d7a43063ba6-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/37786be940ec402b-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/636a5ac981f94f8b-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/98e207f02528a563-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/be134c60f3754e50-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c49dcee81b580683-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d3ebbfd689654d3a-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/da6de786a91fb953-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/db96af6b531dc71f-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ef2122007cde2da5-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/f2f95c8193f29589-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/css/15c8d2211a719a7e.css>; rel=preload; as=\"style\", </_next/static/css/df9349e4f8ba6aa7.css>; rel=preload; as=\"style\", </_next/static/css/3870c62cfdd0fce8.css>; rel=preload; as=\"style\", </_next/static/css/4f1441b4e68f8bc6.css>; rel=preload; as=\"style\", </_next/static/css/4333bcd2a8f1f4c4.css>; rel=preload; as=\"style\", </_next/static/css/60eba1dc3c9edb98.css>; rel=preload; as=\"style\"",
+      "netlify-vary": "country=ad|ae|af|al|am|an|ao|aq|as|at|au|ax|az|ba|bd|be|bf|bg|bh|bi|bj|bn|bs|bt|bw|by|cc|cd|cf|cg|ch|ci|ck|cm|cn|cp|cv|cx|cy|cz|de|dj|dk|dz|ee|eg|eh|er|es|et|fi|fj|fm|fo|fr|ga|gb|ge|gg|gh|gi|gl|gm|gn|gq|gr|gu|gw|hk|hm|hr|hu|id|ie|il|im|in|io|iq|ir|is|it|je|jo|jp|ke|kg|kh|ki|km|kp|kr|kw|kz|la|lb|li|lk|lr|ls|lt|lu|lv|ly|ma|mc|md|me|mg|mh|mk|ml|mm|mn|mo|mp|mr|mt|mu|mv|mw|my|mz|na|nc|ne|nf|ng|nl|no|np|nr|nu|nz|om|pf|pg|ph|pk|pl|pn|ps|pt|pw|qa|re|ro|rs|ru|rw|sa|sb|sc|sd|se|sg|sh|si|sj|sk|sl|sm|sn|so|ss|st|sy|sz|td|tf|tg|th|tj|tk|tl|tm|tn|to|tr|tv|tw|tz|ua|ug|uz|va|vn|vu|wf|ws|xk|ye|yt|za|zm|zw,query",
+      "server": "cloudflare",
+      "set-cookie": "__cf_bm=TWExkvAVlXUhJ_yjWoDIRpvruySi0Bgp5YHHM1FABiM-1784159594.9963214-1.0.1.1-qrHHGNr7RoQFWW_vbHgKxhuyfHxxr6UAPDVSTMSLV7tymSboDt4cmpyfQUYAiZis.XK8alfVLCjB3IFXOVMVkAShts.nTTtSbPUt9LQpHek42Lw0NaMyeSZdu7FqgLtQ; HttpOnly; SameSite=None; Secure; Path=/; Domain=carta.com; Expires=Thu, 16 Jul 2026 00:23:15 GMT",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "vary": "rsc,next-router-state-tree,next-router-prefetch,next-router-segment-prefetch,Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-nf-request-id": "01KXM35TGJXEKDDN4SJQ4RVEHZ",
+      "x-powered-by": "Next.js"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "The End-to-End Suite Connecting Private Capital\nPrivate capital, connected\nCarta's intelligent platform connects the data, workflows, and people that drive private capital operations—bringing together cutting-edge AI and expert human service.\nAll together\nnow\nWe help the players in private capital manage portfolios, move money, and model the future—all with unprecedented connectivity.\nOur Foundation\nThe Carta difference\nTotal command\nGain real-time visibility and control of data and workflows—from a single investment to an entire fund structure—on one easy-to-use platform.\nAgentic intelligence\nSupercharge productivity and accuracy with context-aware agentic monitoring, proactive orchestration, and process automation.\nStrategic modeling\nExtract powerful interconnected insights that help you quickly model new scenarios, formulate winning strategies, and make smarter decisions.\nConfidence & compliance\nEnjoy enhanced data accuracy and traceability—and less time chasing errors—which means smooth and assured report, audit, and tax processes.\nEnd-to-end collaboration\nKeep everyone in sync with frictionless workflows and comms between firms, companies, investors, partners, and every player in between.\nWorld-class expertise\nTap into Carta’s bench of seasoned pros—fund admins, tax experts, analysts and more—who deliver unmatched knowledge to inform decision-making.\nAI, built different\nIn private capital, simply saying “AI-powered” isn’t good enough. Discover how a deep foundation of rich data makes Carta’s intelligence...well, intelligent.\nTrusted by\n1 / 7\nCarta by the numbers",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# The End-to-End Suite Connecting Private Capital\n\n## Private capital, connected\n\nCarta's intelligent platform connects the data, workflows, and people that drive private capital operations—bringing together cutting-edge AI and expert human service.\n\n## All together  \nnow\n\nWe help the players in private capital manage portfolios, move money, and model the future—all with unprecedented connectivity.\n\nOur Foundation\n\n## The Carta difference\n\n![Connected data blocks in isometric view](https://images.ctfassets.net/y88td1zx1ufe/4V2QjVe6NmfeJsOrFbKU2G/845c753c838c82c5011071e3e2950df2/Multitask.svg)\n\n### Total command\n\nGain real-time visibility and control of data and workflows—from a single investment to an entire fund structure—on one easy-to-use platform.\n\n![Automation](https://images.ctfassets.net/y88td1zx1ufe/2DgwiMHWZ7DvZwnjhq9Ff6/9473a7f7ad1fe95dc3bc3fb6098ed765/Automation.svg)\n\n### Agentic intelligence\n\nSupercharge productivity and accuracy with context-aware agentic monitoring, proactive orchestration, and process automation.\n\n![Insight](https://images.ctfassets.net/y88td1zx1ufe/3IrNav4PtRlOU18L2NZRJf/7f7a8eb8a272febbc57db61486a21a0c/Insight.svg)\n\n### Strategic modeling\n\nExtract powerful interconnected insights that help you quickly model new scenarios, formulate winning strategies, and make smarter decisions.\n\n![Clarity](https://images.ctfassets.net/y88td1zx1ufe/78t3BU5fhWyTj3V5EKiMwO/80ddf62f23c43e5bed039b04bc156e47/Clarity.svg)\n\n### Confidence & compliance\n\nEnjoy enhanced data accuracy and traceability—and less time chasing errors—which means smooth and assured report, audit, and tax processes.\n\n![Frictionless](https://images.ctfassets.net/y88td1zx1ufe/6fszHSzKz8g04cFvyXu5IL/52da6d8127c1c596631b56170c4bed76/Frictionless.svg)\n\n### End-to-end collaboration\n\nKeep everyone in sync with frictionless workflows and comms between firms, companies, investors, partners, and every player in between.\n\n![Human](https://images.ctfassets.net/y88td1zx1ufe/7AmHe6AEbs2FV5K6Z8jWuV/527cd597677349764795c123ee8fece6/Human.svg)\n\n### World-class expertise\n\nTap into Carta’s bench of seasoned pros—fund admins, tax experts, analysts and more—who deliver unmatched knowledge to inform decision-making.\n\n## AI, built different\n\nIn private capital, simply saying “AI-powered” isn’t good enough. Discover how a deep foundation of rich data makes Carta’s intelligence...well, intelligent.\n\n![Resource - Image | AI LP | \"Claude\"](https://carta.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fy88td1zx1ufe%2F4BFTopOak2KYl6Q1Nckhxm%2Fcc07401634f6fd8599d58ba8e2fe57eb%2F04_Introducing_Carta_Plugins.png&w=3840&q=75)\n\nTrusted by\n\n1 / 7\n\n![Base10](https://images.ctfassets.net/y88td1zx1ufe/1dirQbrvgavLpiGm43slVK/99d662b9741a7bdca97e2fbe6a949a2b/Base_10.svg)\n\n![Kayne Anderson](https://carta.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fy88td1zx1ufe%2F3GIAYLFCmyzrJn7nrxdqZF%2F744483e44c1efc33139bb0eb51f71b72%2FKayne_Anderson.png&w=640&q=75)\n\n![QED Investors](https://images.ctfassets.net/y88td1zx1ufe/3NbeOb2PjgSMrrKi29oEki/3a3bba50013c434f1eeb49fa500beae5/QED_Investors.svg)\n\n![Samsara](https://images.ctfassets.net/y88td1zx1ufe/2a5hQH3DSek0hWyt5F3BZI/bad74ec54b2ad1be0b2131f17aadc47f/Samsara.svg)\n\n![Scale AI](https://images.ctfassets.net/y88td1zx1ufe/3wZs8XxuSWkG64rxVv0ZMc/3288cc7db17b9199d4775defaf1fdaa1/Scale.svg)\n\n![Veritas Capital](https://carta.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fy88td1zx1ufe%2F1RFX8h3zemifDg5mJdsblu%2F78443a43141ca1ce4825bc112607e476%2FVeritas_Capital.png&w=1080&q=75)\n\nCarta by the numbers",
+  "debug": {
+    "requestHandlerMode": "http"
+  }
+},
+{
+  "url": "https://www.affinity.co/",
+  "crawl": {
+    "loadedUrl": "https://www.affinity.co/",
+    "loadedTime": "2026-07-15T23:53:16.396Z",
+    "referrerUrl": "https://www.affinity.co/",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentLengthBytes": 148577,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://www.affinity.co/",
+    "title": "Affinity: CRM for Private Capital",
+    "description": "Affinity helps private equity and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Affinity: CRM for Private Capital"
+      },
+      {
+        "property": "og:description",
+        "content": "Affinity helps private equity and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture."
+      },
+      {
+        "property": "og:image",
+        "content": "https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/679b9211408dbfb8adbd712b_Affinity%20OG%202025.webp"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Affinity",
+        "url": "https://www.affinity.co",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6375427ad0fd91028b655a3b_Affinity%20Logo%20Colour.svg"
+        },
+        "description": "Affinity is a private capital CRM that helps private equity and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture.",
+        "foundingDate": "2014",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1200 Howard Street, Suite 200",
+          "addressLocality": "San Francisco",
+          "addressRegion": "CA",
+          "postalCode": "94103",
+          "addressCountry": "US"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://support.affinity.co"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/project-affinity/posts/?feedView=all",
+          "https://www.youtube.com/channel/UCvnEfi1Li0VHGXKjLV6O9Pw",
+          "https://www.facebook.com/AffinityHQ/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Affinity",
+        "url": "https://www.affinity.co",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.affinity.co/search?query={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Affinity",
+        "description": "Affinity is a private capital CRM that helps private equity and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture.",
+        "url": "https://www.affinity.co",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "CRM",
+        "operatingSystem": "Web, iOS, Android",
+        "featureList": "CRM, Relationship Intelligence, AI & Automation, Analytics & Reporting, Activity Capture, Data Enrichment, Integrations",
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Private Capital Firms"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "url": "https://www.affinity.co/request-demo",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Contact sales for pricing"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Affinity",
+          "url": "https://www.affinity.co",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6375427ad0fd91028b655a3b_Affinity%20Logo%20Colour.svg"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/project-affinity/posts/?feedView=all",
+            "https://www.youtube.com/channel/UCvnEfi1Li0VHGXKjLV6O9Pw",
+            "https://www.facebook.com/AffinityHQ/"
+          ]
+        }
+      }
+    ],
+    "headers": {
+      "age": "36087",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a1bcaf83e99aeef5-EWR",
+      "content-encoding": "gzip",
+      "content-security-policy": "frame-ancestors 'self'",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 15 Jul 2026 23:53:16 GMT",
+      "last-modified": "Wed, 15 Jul 2026 13:52:18 GMT",
+      "link": "<https://cdn.prod.website-files.com>; rel=preconnect; crossorigin, <https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/css/affinity-co.shared.550843a48.min.css>; rel=preload; as=style; crossorigin; integrity=\"sha384-VQhDpI8cUGXjFSfW5ArWTamgP+6uNaFH9AtGw2r/QkPY1/Hpb6LFuQakD/iZbM6d\", <https://fonts.googleapis.com>; rel=preconnect, <https://fonts.gstatic.com>; rel=preconnect; crossorigin, <https://use.typekit.net>; rel=preconnect",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "server": "cloudflare",
+      "set-cookie": "_cfuvid=boJvbnD7nOjWSY.U.Xm3ZLgLhwohzyK8P0blxxX8ijw-1784159596.150883-1.0.1.1-O8pjkcwUu3tQUyY0SAWtoIv3PdbAn0af5lCZVtGR68s; HttpOnly; SameSite=None; Secure; Path=/; Domain=www.affinity.co",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "surrogate-control": "max-age=432000",
+      "surrogate-key": "www.affinity.co 6372644369a530caa8c39dfc pageId:6945c88e5860017d611f133f 63f7e979d116a84b5cbda67b 63f7e979d116a8727cbda682 63f7e979d116a85e2fbda686 63f7e979d116a8f7b5bda689 63f7e979d116a80aa5bda687 63f7e979d116a8b827bda68a",
+      "vary": "accept-encoding",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "deny",
+      "x-lambda-id": "d396ca2e-3ee2-4dc1-b351-e02e7a423d82",
+      "x-wf-region": "us-east-1",
+      "x-xss-protection": "1"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Affinity: CRM for Private Capital\nTRUSTED BY LEADING PRIVATE CAPITAL FIRMS\nAffinity Overview\nRelationships are the backbone of private markets—private equity, venture capital, investment banking, and beyond. Every deal, every partnership, every exit traces back to who you know and how well you know them.\nBut the work of building and maintaining relationships gets derailed by busywork. The context, the connections, the follow-through. It's all there, scattered across the inboxes and calendars of your team. No one has time to piece it together.\nThat's why Affinity exists: to give you time back for the work that actually requires you.\nAFFINITY Guide\n7 Modern workflows to win deals faster in 2026\nSee how firms like BlackRock, Bessemer, and Notable Capital win proprietary deals in days, manage hundreds of relationships without letting any go cold, and 5× their research capacity. Real workflows with measurable results.\nGet the guide\nCUSTOMER STORIES\nrequest DEMO\nStart closing more deals\nLet us customize your demo. Fill in this short form and a relationship intelligence expert will be in touch.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Affinity: CRM for Private Capital\n\nTRUSTED BY LEADING PRIVATE CAPITAL FIRMS\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24633e5759332f87af_Logo-Blackrock.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af2465bace06e04fc3bf_Logo-Bain%20Capital.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24418db892da421ef7_Logo-OMERS.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24d2e81dfef518cadd_Logo-generation__.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24d084fb7c4da0581c_Logo-Kleiner%20Perkins.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24633e5759332f87af_Logo-Blackrock.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af2465bace06e04fc3bf_Logo-Bain%20Capital.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24418db892da421ef7_Logo-OMERS.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24d2e81dfef518cadd_Logo-generation__.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24d084fb7c4da0581c_Logo-Kleiner%20Perkins.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24633e5759332f87af_Logo-Blackrock.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af2465bace06e04fc3bf_Logo-Bain%20Capital.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24418db892da421ef7_Logo-OMERS.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24d2e81dfef518cadd_Logo-generation__.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24d084fb7c4da0581c_Logo-Kleiner%20Perkins.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24ef17bd119e91c512_Logo-Bessmer.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af246d612568a9d9d07e_Logo-Lightspeed.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24bc3a6674ac487dad_Logo-Balderton.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24ef17bd119e91c512_Logo-Bessmer.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af246d612568a9d9d07e_Logo-Lightspeed.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24bc3a6674ac487dad_Logo-Balderton.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24ef17bd119e91c512_Logo-Bessmer.svg)\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af246d612568a9d9d07e_Logo-Lightspeed.svg)![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6966af24bc3a6674ac487dad_Logo-Balderton.svg)\n\n## Affinity Overview\n\nRelationships are the backbone of private markets—private equity, venture capital, investment banking, and beyond. Every deal, every partnership, every exit traces back to who you know and how well you know them.\n\nBut the work of building and maintaining relationships gets derailed by busywork. The context, the connections, the follow-through. It's all there, scattered across the inboxes and calendars of your team. No one has time to piece it together.\n\nThat's why Affinity exists: to give you time back for the work that actually requires _you_.\n\nAFFINITY Guide\n\n## 7 Modern workflows to win deals faster in 2026\n\nSee how firms like BlackRock, Bessemer, and Notable Capital win proprietary deals in days, manage hundreds of relationships without letting any go cold, and 5× their research capacity. Real workflows with measurable results.\n\n[Get the guide](https://www.affinity.co/guide/7-modern-workflows-to-win-deals-faster-in-2026)\n\n![7 Modern Workflows to Win Deals Faster — guide thumbnail](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/697133e43844237b5f4a2fea_1a2f6e8ea1a52e714ecb2e6913cc041a_thumbnail-guide-7-modern-workflows.webp)\n\nCUSTOMER STORIES\n\nrequest DEMO\n\n## Start closing more deals  \n\nLet us customize your demo. Fill in this short form and a relationship intelligence expert will be in touch.",
+  "debug": {
+    "requestHandlerMode": "http"
+  }
+},
+{
+  "url": "https://enteroverdrive.com/",
+  "crawl": {
+    "loadedUrl": "https://enteroverdrive.com/",
+    "loadedTime": "2026-07-15T23:53:17.538Z",
+    "referrerUrl": "https://enteroverdrive.com/",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentLengthBytes": 12474,
+    "contentType": "text/html"
+  },
+  "metadata": {
+    "canonicalUrl": "https://enteroverdrive.lovable.app/",
+    "title": "Overdrive — Automate to Elevate",
+    "description": "We build automation systems for venture capital: dealflow, reporting, portfolio ops, and workflow glue that scales.",
+    "author": "Overdrive",
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "property": "og:url",
+        "content": "https://enteroverdrive.lovable.app"
+      },
+      {
+        "property": "og:title",
+        "content": "Overdrive — Automate to Elevate"
+      },
+      {
+        "property": "og:description",
+        "content": "We build automation systems for venture capital: dealflow, reporting, portfolio ops, and workflow glue that scales."
+      },
+      {
+        "property": "og:image",
+        "content": "https://enteroverdrive.lovable.app/og-image.png"
+      },
+      {
+        "property": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      }
+    ],
+    "jsonLd": null,
+    "headers": {
+      "cache-control": "no-cache, must-revalidate, max-age=0",
+      "cf-ray": "a1bcaf89dba55007-TLL",
+      "content-encoding": "gzip",
+      "content-type": "text/html",
+      "date": "Wed, 15 Jul 2026 23:53:17 GMT",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "cloudflare",
+      "set-cookie": "__cf_bm=fFVh4PPtfcpdiVkPiEickuC.zeuDBSgO6g8H1lufTNg-1784159597.0913825-1.0.1.1-tnvkbaJNYqjoozp8XGNBmlrLnV8GR_d29WfyAd7W05fajixjRVyeKId1qVejBxWhCSPxrjJhEF83NockDA7UJytN8yTma7zxQUVR2NLSEEniLhdSisNSW1AGChXgtiUQ; HttpOnly; SameSite=None; Secure; Path=/; Domain=enteroverdrive.com; Expires=Thu, 16 Jul 2026 00:23:17 GMT",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-content-type-options": "nosniff"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Edit with",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "Overdrive — Automate to Elevate\n\n[Edit with](https://lovable.dev/projects/1fb8bc92-ac19-4710-b313-da6bc2d7c659?utm_source=lovable-badge)",
+  "debug": {
+    "requestHandlerMode": "http"
+  }
+},
+{
+  "url": "https://carta.com/product-updates/",
+  "crawl": {
+    "loadedUrl": "https://carta.com/product-updates/",
+    "loadedTime": "2026-07-15T23:53:18.446Z",
+    "referrerUrl": "https://carta.com/",
+    "httpStatusCode": 200,
+    "depth": 1,
+    "contentLengthBytes": 158794,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://carta.com/product-updates/",
+    "title": "What's New in Product | Carta's Product Update Center",
+    "description": "Carta is modernizing the financial operating system for private markets. Keep up with what's new so you get the most out of Carta products.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en-US",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "What's New in Product | Carta's Product Update Center"
+      },
+      {
+        "property": "og:description",
+        "content": "Carta is modernizing the financial operating system for private markets. Keep up with what's new so you get the most out of Carta products."
+      },
+      {
+        "property": "og:url",
+        "content": "https://carta.com/product-updates/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Carta"
+      },
+      {
+        "property": "og:locale",
+        "content": "en-US"
+      },
+      {
+        "property": "og:image",
+        "content": "https://images.ctfassets.net/y88td1zx1ufe/6RvXq471HohgYLlne9iKay/1e1a7d9f63a73e279fb38ab589210422/OG.png"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "What's New in Product | Carta's Product Update Center"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://carta.com/#organization",
+            "name": "Carta",
+            "url": "https://carta.com/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Carta_(software_company)",
+              "https://www.linkedin.com/company/carta--/",
+              "https://www.facebook.com/cartahq/",
+              "https://x.com/cartainc",
+              "https://www.youtube.com/@CartaInc",
+              "https://www.instagram.com/cartainc/"
+            ],
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://carta.com/#logo",
+              "url": "https://carta.com/logo.svg",
+              "contentUrl": "https://carta.com/logo.svg",
+              "caption": "Carta",
+              "width": "99",
+              "height": "43"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://carta.com/#website",
+            "url": "https://carta.com/",
+            "name": "Carta",
+            "inLanguage": "en-US",
+            "publisher": {
+              "@id": "https://carta.com/#organization"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://carta.com/product-updates/#webpage",
+            "url": "https://carta.com/product-updates/",
+            "name": "One ERP for the full private capital lifecycle",
+            "description": "Carta is modernizing the financial operating system for private markets. Keep up with what's new so you get the most out of Carta products.",
+            "primaryImageOfPage": null,
+            "inLanguage": "en-US",
+            "isPartOf": {
+              "@id": "https://carta.com/#website"
+            }
+          }
+        ]
+      }
+    ],
+    "headers": {
+      "age": "0",
+      "cache-control": "private,no-cache,no-store,max-age=0,must-revalidate",
+      "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a1bcaf8f3ce4ad7f-LAX",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 15 Jul 2026 23:53:18 GMT",
+      "link": "</_next/static/media/251df36401e2f093-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/35a91d7a43063ba6-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/37786be940ec402b-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/636a5ac981f94f8b-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/98e207f02528a563-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/be134c60f3754e50-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c49dcee81b580683-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d3ebbfd689654d3a-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/da6de786a91fb953-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/db96af6b531dc71f-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ef2122007cde2da5-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/f2f95c8193f29589-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/css/15c8d2211a719a7e.css>; rel=preload; as=\"style\", </_next/static/css/df9349e4f8ba6aa7.css>; rel=preload; as=\"style\", </_next/static/css/3870c62cfdd0fce8.css>; rel=preload; as=\"style\", </_next/static/css/4f1441b4e68f8bc6.css>; rel=preload; as=\"style\", </_next/static/css/6f018c97e641c641.css>; rel=preload; as=\"style\"",
+      "netlify-vary": "query=__nextDataReq|_rsc,header=x-nextjs-data|x-next-debug-logging|next-router-prefetch|next-router-segment-prefetch|next-router-state-tree|next-url|rsc|accept-encoding,cookie=__prerender_bypass|__next_preview_data",
+      "server": "cloudflare",
+      "set-cookie": "__cf_bm=BQXgWKcH61AXd7qjgm3JGRHt8vYz_lAdv1EKYH2fEUU-1784159597.9587743-1.0.1.1-kMf6m3VDEaxttmIVCjRdRyKh2i0YGtAmP6yyTUe6NieUV5RGg06uXO03HpSaEoRM719uQhsr.3tfc9XJt3C2f9y5Ra8yCvgVjkiDqbm6VdJ6tncKLkjtVmigguW8t68U; HttpOnly; SameSite=None; Secure; Path=/; Domain=carta.com; Expires=Thu, 16 Jul 2026 00:23:18 GMT",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "vary": "rsc,next-router-state-tree,next-router-prefetch,next-router-segment-prefetch,Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-nf-request-id": "01KXM35XCZVTN9Q66EQZXA2W76",
+      "x-powered-by": "Next.js"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "What's New in Product | Carta's Product Update Center\nOne ERP for the full private capital lifecycle\nSee new launches across fund operations, CRM, data collection, and reporting, all unified on one platform.\nA live look at Carta's connected ERP\nJoin Carta leaders for a look at Q1 launches and upcoming releases, including our new CRM products.\nWatch now\nSee what's next\nGet product updates, new features, and tools—tailored for founders, investors, and fund managers—delivered to your inbox.\nSign up now\nSee Carta in action\nTake a guided tour of the platform built to manage ownership, raise capital, and run your firm—all in one place.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# What's New in Product | Carta's Product Update Center\n\n## One ERP for the full private capital lifecycle\n\nSee new launches across fund operations, CRM, data collection, and reporting, all unified on one platform.\n\n![Visual asset](https://images.ctfassets.net/y88td1zx1ufe/13ysOd0cdHPrXfqBeCT9uV/a2353c5710f9381e04d7db3b54e9095f/Visual_asset.svg)\n\n## A live look at Carta's connected ERP\n\nJoin Carta leaders for a look at Q1 launches and upcoming releases, including our new CRM products.\n\n[Watch now](https://carta.com/events/fund-admin-26-q1/)\n\n![Three animated pie charts](https://images.ctfassets.net/y88td1zx1ufe/2gAZEllxL92ACVivxG65rE/e064270a58c2ade407cfa9307d39df46/new-in-prod-newsletter.png)\n\nSee what's next\n\nGet product updates, new features, and tools—tailored for founders, investors, and fund managers—delivered to your inbox.\n\n[Sign up now](https://carta.com/product-update-mailing-list/)\n\n![Hero illustration](https://carta.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fy88td1zx1ufe%2F5Q3fg22X43yFHFFHnPQOda%2Fdb33239427c0e7ef47e4f4a0b6019d27%2Fnew-in-prod-man-smiling.png&w=3840&q=75)\n\nSee Carta in action\n\nTake a guided tour of the platform built to manage ownership, raise capital, and run your firm—all in one place.",
+  "debug": {
+    "requestHandlerMode": "http"
+  }
+},
+{
+  "url": "https://www.affinity.co/company/about",
+  "crawl": {
+    "loadedUrl": "https://www.affinity.co/company/about",
+    "loadedTime": "2026-07-15T23:53:19.039Z",
+    "referrerUrl": "https://www.affinity.co/",
+    "httpStatusCode": 200,
+    "depth": 1,
+    "contentLengthBytes": 76430,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://www.affinity.co/company/about",
+    "title": "About us | Affinity",
+    "description": "Relationships are the backbone of the world's biggest industries. Learn about our mission to build technology that revolutionizes how you use your network.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "About us | Affinity"
+      },
+      {
+        "property": "og:description",
+        "content": "Relationships are the backbone of the world's biggest industries. Learn about our mission to build technology that revolutionizes how you use your network."
+      },
+      {
+        "property": "og:image",
+        "content": "https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/679b9211408dbfb8adbd712b_Affinity%20OG%202025.webp"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "About us | Affinity",
+        "url": "/company/about",
+        "description": "Relationships are the backbone of the world's biggest industries. Learn about our mission to build technology that revolutionizes how you use your network.",
+        "inLanguage": "en",
+        "about": {
+          "@type": "Organization",
+          "@id": "https://www.affinity.co/#organization",
+          "name": "Affinity",
+          "description": "Affinity is building a new kind of infrastructure to power all relationship-driven industries and applications, dedicated to solving the technology problem of the relationship-driven economy.",
+          "url": "https://www.affinity.co",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6375427ad0fd91028b655a3b_Affinity%20Logo%20Colour.svg"
+          },
+          "founder": [
+            {
+              "@type": "Person",
+              "name": "Ray Zhou",
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/638014e4a034af9772bb68df_About%20Us-Hero%20Image-570x400.webp"
+              }
+            },
+            {
+              "@type": "Person",
+              "name": "Shubham Goel",
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/638014e4a034af9772bb68df_About%20Us-Hero%20Image-570x400.webp"
+              }
+            }
+          ],
+          "sameAs": [
+            "https://www.facebook.com/affinity",
+            "https://www.linkedin.com/company/affinity",
+            "https://www.youtube.com/affinity"
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.affinity.co"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Company",
+            "item": "https://www.affinity.co/company"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "About",
+            "item": "https://www.affinity.co/company/about"
+          }
+        ]
+      }
+    ],
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a1bcaf94be474bd3-BUF",
+      "content-encoding": "gzip",
+      "content-security-policy": "frame-ancestors 'self'",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 15 Jul 2026 23:53:18 GMT",
+      "last-modified": "Wed, 15 Jul 2026 23:53:18 GMT",
+      "link": "<https://cdn.prod.website-files.com>; rel=preconnect; crossorigin, <https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/css/affinity-co.shared.550843a48.min.css>; rel=preload; as=style; crossorigin; integrity=\"sha384-VQhDpI8cUGXjFSfW5ArWTamgP+6uNaFH9AtGw2r/QkPY1/Hpb6LFuQakD/iZbM6d\", <https://fonts.googleapis.com>; rel=preconnect, <https://fonts.gstatic.com>; rel=preconnect; crossorigin, <https://use.typekit.net>; rel=preconnect",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "server": "cloudflare",
+      "set-cookie": "_cfuvid=Tu_YucJ7PAuuwk5Yaw4pkji0wHu6z80Hx_ecJTYfVYE-1784159598.8337142-1.0.1.1-.JVYy0DJHNPEOGmKBH4MuE5IBUY3lCS8KM1Jv8dDQ.Y; HttpOnly; SameSite=None; Secure; Path=/; Domain=www.affinity.co",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "surrogate-control": "max-age=432000",
+      "surrogate-key": "www.affinity.co 6372644369a530caa8c39dfc pageId:63f7e979d116a8253abda6e6 63f7e979d116a85e2fbda686 63f7e979d116a8f7b5bda689 63f7e979d116a80aa5bda687 63f7e979d116a84b5cbda67b 63f7e979d116a8b827bda68a",
+      "vary": "accept-encoding",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "deny",
+      "x-lambda-id": "24a76e9b-a1f0-4f4b-9ba2-65b594fc5f9d",
+      "x-wf-region": "us-east-1",
+      "x-xss-protection": "1"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "About us | Affinity\nWhy we started Affinity\nOur vision is a world where anyone can cultivate and fully harness their network to succeed.\nWe are building a new kind of infrastructure to power all relationship-driven industries and applications.\nWhat does this mean?\nRelationships are the foundation of the world’s biggest industries—those that make the most critical decisions, have the highest impact, and move the most dollars. Almost every opportunity, impact, and dollar of growth can be traced in some way back to a relationship.\nRelationships are also one of the few assets that every professional builds over their lives. From students out of college to CEOs of the Fortune 500, few lifetime assets have greater power to change the trajectory of a career or company like your network.\nThe relationship-driven economy is broken—because the data infrastructure it was built on is failing.\nIn the late 1900s and early 2000s, relationship management systems made their biggest transition yet: from human memory and paper to digital and in the cloud.\nThis was innovative for its time, but it has failed at scale. Data is only as good as the human discipline that it takes to maintain it. People hate entering data, which in turn makes that data incomplete and useless.\nBecause of this, most of the world make decisions about their business relationships by either guessing or using their gut. They will be either lucky or wrong.\nAn overlooked secret.\nAffinity’s thesis is that these problems can be solved by tapping into a data stream that everyone already owns, but no one is thinking about it.\nThe majority of the world’s relationship data lives not inside static systems like CRMs, contact books, or social networks, but in our communication streams. This is the single common denominator in the relationship-driven economy: a reliance on universal protocols for communication, like email and calendar.\nThe volume of data that Google indexes in one year is approximately the volume of communication data globally exchanged every four hours. This data paints the deepest and most powerful picture of our relationships, but almost all of it goes to waste. No platform is using it in creative and intuitive ways to create value for the world, till now.\nAffinity is a full stack company dedicated to solving this technology problem.\nAffinity builds the most advanced, high-throughput infrastructure for syncing and understanding data from communication streams and 3rd-party sources.\nBy classifying and learning from this data, we develop next-generation tools to power all relationship-driven industries and applications.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# About us | Affinity\n\n## Why we started Affinity\n\nOur vision is a world where anyone can cultivate and fully harness their network to succeed.\n\n## We are building a new kind of infrastructure to power all relationship-driven industries and applications.\n\n### What does this mean?\n\nRelationships are the foundation of the world’s biggest industries—those that make the most critical decisions, have the highest impact, and move the most dollars. Almost every opportunity, impact, and dollar of growth can be traced in some way back to a relationship.\n\nRelationships are also one of the few assets that every professional builds over their lives. From students out of college to CEOs of the Fortune 500, few lifetime assets have greater power to change the trajectory of a career or company like your network.\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/63d055d91d7ee5fd63ee3001_About%20us%20-1.png)\n\n> The relationship-driven economy is broken—because the data infrastructure it was built on is failing.\n\nIn the late 1900s and early 2000s, relationship management systems made their biggest transition yet: from human memory and paper to digital and in the cloud.\n\nThis was innovative for its time, but it has failed at scale. Data is only as good as the human discipline that it takes to maintain it. People hate entering data, which in turn makes that data incomplete and useless.\n\nBecause of this, most of the world make decisions about their business relationships by either guessing or using their gut. They will be either lucky or wrong.\n\n### An overlooked secret.\n\nAffinity’s thesis is that these problems can be solved by tapping into a data stream that everyone already owns, but no one is thinking about it.\n\nThe majority of the world’s relationship data lives not inside static systems like CRMs, contact books, or social networks, but in our communication streams. This is the single common denominator in the relationship-driven economy: a reliance on universal protocols for communication, like email and calendar.\n\n![Pop-ups from product showing 8,556 organizations and 17.702 people](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6380a08a490c2130ac973a7a_People.webp)\n\n![Pop-up with Google logo showing 52.6K indexed](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/6380a0b9f0ef34580824b08f_google%20index.webp)\n\nThe volume of data that Google indexes in one year is approximately the volume of communication data globally exchanged every four hours. This data paints the deepest and most powerful picture of our relationships, but almost all of it goes to waste. No platform is using it in creative and intuitive ways to create value for the world, till now.\n\n### Affinity is a full stack company dedicated to solving this technology problem.\n\nAffinity builds the most advanced, high-throughput infrastructure for syncing and understanding data from communication streams and 3rd-party sources.\n\nBy classifying and learning from this data, we develop next-generation tools to power all relationship-driven industries and applications.\n\n![](https://cdn.prod.website-files.com/6372644369a530caa8c39dfc/63d0558655840bf49d400f5c_List_view_people-1.png)",
+  "debug": {
+    "requestHandlerMode": "http"
+  }
+},
+{
+  "url": "https://carta.com/about/",
+  "crawl": {
+    "loadedUrl": "https://carta.com/about/",
+    "loadedTime": "2026-07-15T23:53:19.393Z",
+    "referrerUrl": "https://carta.com/",
+    "httpStatusCode": 200,
+    "depth": 1,
+    "contentLengthBytes": 277045,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://carta.com/about/",
+    "title": "About Carta - Our Story | Carta",
+    "description": "We believe in the power of connectivity to transform markets. From pioneering cap tables in the cloud to our new ERP for private capital, Carta changes how companies, investors, and their teams work and connect.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en-US",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "About Carta - Our Story | Carta"
+      },
+      {
+        "property": "og:description",
+        "content": "We believe in the power of connectivity to transform markets. From pioneering cap tables in the cloud to our new ERP for private capital, Carta changes how companies, investors, and their teams work and connect."
+      },
+      {
+        "property": "og:url",
+        "content": "https://carta.com/about/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Carta"
+      },
+      {
+        "property": "og:locale",
+        "content": "en-US"
+      },
+      {
+        "property": "og:image",
+        "content": "https://images.ctfassets.net/y88td1zx1ufe/6RvXq471HohgYLlne9iKay/1e1a7d9f63a73e279fb38ab589210422/OG.png"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "About Carta - Our Story | Carta"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://carta.com/#organization",
+            "name": "Carta",
+            "url": "https://carta.com/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Carta_(software_company)",
+              "https://www.linkedin.com/company/carta--/",
+              "https://www.facebook.com/cartahq/",
+              "https://x.com/cartainc",
+              "https://www.youtube.com/@CartaInc",
+              "https://www.instagram.com/cartainc/"
+            ],
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://carta.com/#logo",
+              "url": "https://carta.com/logo.svg",
+              "contentUrl": "https://carta.com/logo.svg",
+              "caption": "Carta",
+              "width": "99",
+              "height": "43"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://carta.com/#website",
+            "url": "https://carta.com/",
+            "name": "Carta",
+            "inLanguage": "en-US",
+            "publisher": {
+              "@id": "https://carta.com/#organization"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://carta.com/about/#webpage",
+            "url": "https://carta.com/about/",
+            "name": "About Carta - Our Story | Carta",
+            "datePublished": "2026-06-17T21:43:26.091Z",
+            "dateModified": "2026-06-19T19:06:39.595Z",
+            "description": "We believe in the power of connectivity to transform markets. From pioneering cap tables in the cloud to our new ERP for private capital, Carta changes how companies, investors, and their teams work and connect.",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "//images.ctfassets.net/y88td1zx1ufe/6RvXq471HohgYLlne9iKay/1e1a7d9f63a73e279fb38ab589210422/OG.png",
+              "height": 630,
+              "width": 1200,
+              "caption": "Carta Logo Meta Image"
+            },
+            "inLanguage": "en-US",
+            "isPartOf": {
+              "@id": "https://carta.com/#website"
+            }
+          }
+        ]
+      }
+    ],
+    "headers": {
+      "age": "3",
+      "cache-control": "private,no-cache,no-store,max-age=0,must-revalidate",
+      "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a1bcaf8ad939b8a4-ARN",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 15 Jul 2026 23:53:19 GMT",
+      "link": "</_next/static/media/251df36401e2f093-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/35a91d7a43063ba6-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/37786be940ec402b-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/636a5ac981f94f8b-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/98e207f02528a563-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/be134c60f3754e50-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c49dcee81b580683-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d3ebbfd689654d3a-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/da6de786a91fb953-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/db96af6b531dc71f-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/ef2122007cde2da5-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/f2f95c8193f29589-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/css/15c8d2211a719a7e.css>; rel=preload; as=\"style\", </_next/static/css/df9349e4f8ba6aa7.css>; rel=preload; as=\"style\", </_next/static/css/3870c62cfdd0fce8.css>; rel=preload; as=\"style\", </_next/static/css/4f1441b4e68f8bc6.css>; rel=preload; as=\"style\", </_next/static/css/4333bcd2a8f1f4c4.css>; rel=preload; as=\"style\", </_next/static/css/60eba1dc3c9edb98.css>; rel=preload; as=\"style\"",
+      "netlify-vary": "query=__nextDataReq|_rsc,header=x-nextjs-data|x-next-debug-logging|next-router-prefetch|next-router-segment-prefetch|next-router-state-tree|next-url|rsc|accept-encoding,cookie=__prerender_bypass|__next_preview_data",
+      "server": "cloudflare",
+      "set-cookie": "__cf_bm=09j7svnQF9Gn1pIOT0NDp1o.I2XlrLo4WNmN7Zq8wL8-1784159597.2595527-1.0.1.1-uPiyv_0n546fMZ7HLV3MRfKbqtjOTaMbHOZf4I3d55rQbBj.6tDWWwCdNdVkSAcc9.8iNbiz5IRY8.Q4O3IbQG_CKRfCuKQtVZNlaRHtWYM6M_GS3DdWjzoK5WNgH9wP; HttpOnly; SameSite=None; Secure; Path=/; Domain=carta.com; Expires=Thu, 16 Jul 2026 00:23:19 GMT",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "vary": "rsc,next-router-state-tree,next-router-prefetch,next-router-segment-prefetch,Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-nf-request-id": "01KXM35WV231PSMA04RZN25WXY",
+      "x-powered-by": "Next.js"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "About Carta - Our Story\nWELCOME TO CARTA\nERP for your AUM\nAt Carta, we believe that private markets should enjoy the same speed, automation, and connectivity as public markets.\nThat’s why we’ve built private capital’s first agentic ERP—connecting data, empowering people, and accelerating workflows like never before.\nTrusted by over 50,000 companies in more than 160 countries, our intelligent software and services empower you to invest, manage, and grow your assets with total confidence.\nCarta by the numbers\nThe Carta story\nFrom cap tables to the world economy\nIn 2010 we asked ourselves: “What if we put cap tables in the cloud?”\n15 years later, Carta is the connected global platform powering the entire universe of private capital.\nHere’s how it all happened.\nOUR BRAND MISSION AND PILLARS\nOur brand pillars\nWe’re a team of innovative builders, driven by three core principles:\nBuild for tomorrow\nWe’re not here to play by the old rules—we’re here to rewrite them. We push past convention to invent new solutions that will help you win, not just today, but tomorrow and beyond.\nBuild for the ambitious\nWe build for the winners. For the relentless problem solvers, insight finders, and edge creators. For those looking to unlock domain mastery and secure a competitive advantage.\nBuild for connectivity\nWe believe the more connected your teams and systems are, the more they’ll succeed. That’s why we build connectivity into all we do, connecting workflows, data, and people.\nA world of connections\nWe are 1900+ employees in 15 locations\nOur locations15\nSan Francisco333 Bush Street, Suite 2300, San Francisco, CA 94104\nNew YorkOne World Trade Center, Floor 81, New York, NY 10007\nSeattleColumbia Center, Floor 25, Seattle, WA 98104\nUtah9800 Monroe St, Floor 6, Sandy, UT 84070\nSanta Clara2445 Augustine Dr., Suite 460, Santa Clara, CA 95054\nNew Jersey200 American Metro Blvd., Suite 123, Hamilton Township, NJ 08619\nWashington DC601 13th St NW, Floor 12, Washington, DC 20005\nKitchener-Waterloo, CA137 Glasgow St., Unit 525, Kitchener, ON N2G 4X8\nToronto, CA642 King Street West, Suite 300, Toronto, ON M5V 1M7\nRio De Janeiro, BRPraia do Flamengo, 200, Floor 16, Flamengo, Rio de Janeiro, RJ, Brazil 22210-065\nLondon, UK186 Shoreditch High Street, Fora – Montacute Yards, London, E1 6HU\nAbu Dhabi, UAE*Carta Middle East Limited, 15-114 Al Khatem Tower, ADGM Square, Al Maryah Island, Abu Dhabi, UAE\nSingapore16 Raffles Quay, #24-01, Singapore 048581\nHong KongNo. 28 Stanley Street, Unit 1805, Central, Hong Kong\nSydney, AUS2116, 135 King Street, Sydney, NSW 2000, Australia\n*Regulated by the Financial Services Regulatory Authority",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# About Carta - Our Story\n\nWELCOME TO CARTA\n\n## ERP for your AUM\n\nAt Carta, we believe that private markets should enjoy the same speed, automation, and connectivity as public markets.\n\nThat’s why we’ve built private capital’s first agentic ERP—connecting data, empowering people, and accelerating workflows like never before.\n\nTrusted by over 50,000 companies in more than 160 countries, our intelligent software and services empower you to invest, manage, and grow your assets with total confidence.\n\nCarta by the numbers\n\nThe Carta story\n\n## From cap tables to the world economy\n\nIn 2010 we asked ourselves: “What if we put cap tables in the cloud?”\n\n15 years later, Carta is the connected global platform powering the entire universe of private capital.\n\nHere’s how it all happened.\n\nOUR BRAND MISSION AND PILLARS\n\n## Our brand pillars\n\nWe’re a team of innovative builders, driven by three core principles:\n\n![Build for tomorrow illustration](https://images.ctfassets.net/y88td1zx1ufe/3p2p1ljCoZVJmfRnWgl5af/1e17beb9c7b2c55a2399bb6b8ab28c37/Tomorrow.svg)\n\n### Build for tomorrow\n\nWe’re not here to play by the old rules—we’re here to rewrite them. We push past convention to invent new solutions that will help you win, not just today, but tomorrow and beyond.\n\n![Build for the ambitious illustration](https://images.ctfassets.net/y88td1zx1ufe/6mVdiBeDyfdVDdKq5rp1tv/f16d12423831be40bf496e7006b2e1a7/Ambitious.svg)\n\n### Build for the ambitious\n\nWe build for the winners. For the relentless problem solvers, insight finders, and edge creators. For those looking to unlock domain mastery and secure a competitive advantage.\n\n![Build for connectivity illustration](https://images.ctfassets.net/y88td1zx1ufe/RvKn3Dj3hoMNVnnnZKvj1/f96cef4e2c1548e4d6186fd267fc3951/Connectivity.svg)\n\n### Build for connectivity\n\nWe believe the more connected your teams and systems are, the more they’ll succeed. That’s why we build connectivity into all we do, connecting workflows, data, and people.\n\n## A world of connections\n\nWe are 1900+ employees in 15 locations\n\n![World map showing Carta offices](https://images.ctfassets.net/y88td1zx1ufe/1P0lBRmLjWafNEnvsxjOdr/32b68d4fb1549fde1aa13b1b832812bf/world-of-connections.svg)\n\nOur locations15\n\nSan Francisco333 Bush Street, Suite 2300, San Francisco, CA 94104\n\nNew YorkOne World Trade Center, Floor 81, New York, NY 10007\n\nSeattleColumbia Center, Floor 25, Seattle, WA 98104\n\nUtah9800 Monroe St, Floor 6, Sandy, UT 84070\n\nSanta Clara2445 Augustine Dr., Suite 460, Santa Clara, CA 95054\n\nNew Jersey200 American Metro Blvd., Suite 123, Hamilton Township, NJ 08619\n\nWashington DC601 13th St NW, Floor 12, Washington, DC 20005\n\nKitchener-Waterloo, CA137 Glasgow St., Unit 525, Kitchener, ON N2G 4X8\n\nToronto, CA642 King Street West, Suite 300, Toronto, ON M5V 1M7\n\nRio De Janeiro, BRPraia do Flamengo, 200, Floor 16, Flamengo, Rio de Janeiro, RJ, Brazil 22210-065\n\nLondon, UK186 Shoreditch High Street, Fora – Montacute Yards, London, E1 6HU\n\nAbu Dhabi, UAE\\*Carta Middle East Limited, 15-114 Al Khatem Tower, ADGM Square, Al Maryah Island, Abu Dhabi, UAE\n\nSingapore16 Raffles Quay, #24-01, Singapore 048581\n\nHong KongNo. 28 Stanley Street, Unit 1805, Central, Hong Kong\n\nSydney, AUS2116, 135 King Street, Sydney, NSW 2000, Australia\n\n\\*Regulated by the Financial Services Regulatory Authority",
+  "debug": {
+    "requestHandlerMode": "http"
+  }
+}]

@@ -1,0 +1,784 @@
+{
+  "brand": "Overdrive",
+  "category": "Venture Capital Operating Software",
+  "summary": {
+    "brand": "Overdrive",
+    "ais": 13.5,
+    "mention_rate": 0,
+    "share_of_voice": 1.2,
+    "consistency_score": 100,
+    "avg_prominence": null,
+    "avg_position": null,
+    "top3_rate_pct": null,
+    "sentiment_positive_pct": 0,
+    "sentiment_neutral_pct": null,
+    "sentiment_negative_pct": null,
+    "dominant_framing": "absent",
+    "ground_truth_validated": true,
+    "citation_mix": {
+      "review_site": 19.1,
+      "blog": 22.6,
+      "brand_owned": 28,
+      "other": 17,
+      "forum": 3.1,
+      "competitor": 4.7,
+      "media": 4.7,
+      "social_media": 0.3,
+      "government": 0.3,
+      "academic": 0.2
+    },
+    "total_citations_seen": 1267,
+    "owned_citation_pct": 0,
+    "earned_citation_pct": 100,
+    "aggregate_strengths": [],
+    "aggregate_weaknesses": []
+  },
+  "brands": [
+    {
+      "brand": "Carta",
+      "ais": 65.4,
+      "mention_rate": 77.9,
+      "share_of_voice": 11.2,
+      "sentiment_positive_pct": 29.8,
+      "sentiment_neutral_pct": 69.4,
+      "sentiment_negative_pct": 0.8,
+      "avg_position": 1.9,
+      "dominant_framing": "leader",
+      "strengths": [
+        "cap table management",
+        "409A valuations",
+        "Industry Standard",
+        "fund administration",
+        "scenario modeling",
+        "investor reporting"
+      ]
+    },
+    {
+      "brand": "Affinity",
+      "ais": 33.7,
+      "mention_rate": 17.5,
+      "share_of_voice": 8.3,
+      "sentiment_positive_pct": 55.7,
+      "sentiment_neutral_pct": 44.3,
+      "sentiment_negative_pct": 0,
+      "avg_position": 2.1,
+      "dominant_framing": "absent",
+      "strengths": [
+        "Relationship intelligence",
+        "relationship mapping",
+        "Deal sourcing",
+        "Automatic email/calendar capture",
+        "AI-powered relationship intelligence",
+        "sourcing"
+      ]
+    },
+    {
+      "brand": "Visible.vc",
+      "ais": 33.5,
+      "mention_rate": 11,
+      "share_of_voice": 7.9,
+      "sentiment_positive_pct": 93.3,
+      "sentiment_neutral_pct": 6.7,
+      "sentiment_negative_pct": 0,
+      "avg_position": 4.2,
+      "dominant_framing": "absent",
+      "strengths": [
+        "quarterly LP updates",
+        "Extremely founder-friendly",
+        "link-based requests (no portco login required)",
+        "login-free magic links",
+        "robust narrative builder",
+        "lightweight portfolio updates for LPs"
+      ]
+    },
+    {
+      "brand": "Standard Metrics",
+      "ais": 32.6,
+      "mention_rate": 8.4,
+      "share_of_voice": 7.4,
+      "sentiment_positive_pct": 78.3,
+      "sentiment_neutral_pct": 21.7,
+      "sentiment_negative_pct": 0,
+      "avg_position": 3.5,
+      "dominant_framing": "absent",
+      "strengths": [
+        "AI parsing of financials",
+        "Many-to-many reporting",
+        "AI-powered PDF/spreadsheet parsing",
+        "robust benchmarking",
+        "strict audit trails",
+        "AI-powered data ingestion with human-analyst quality assurance"
+      ]
+    },
+    {
+      "brand": "Juniper Square",
+      "ais": 32.5,
+      "mention_rate": 9.1,
+      "share_of_voice": 7,
+      "sentiment_positive_pct": 93.3,
+      "sentiment_neutral_pct": 6.7,
+      "sentiment_negative_pct": 0,
+      "avg_position": 5,
+      "dominant_framing": "absent",
+      "strengths": [
+        "Capital calls",
+        "distributions",
+        "document management",
+        "LP reporting",
+        "Institutional LP reporting",
+        "Investor portal"
+      ]
+    },
+    {
+      "brand": "Overdrive",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "share_of_voice": 1.2,
+      "sentiment_positive_pct": 0,
+      "sentiment_neutral_pct": null,
+      "sentiment_negative_pct": null,
+      "avg_position": null,
+      "dominant_framing": "absent",
+      "strengths": []
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "ai_overview",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "queries": 26
+    },
+    {
+      "platform": "chatgpt",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "queries": 32
+    },
+    {
+      "platform": "copilot",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "queries": 32
+    },
+    {
+      "platform": "gemini",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "queries": 32
+    },
+    {
+      "platform": "perplexity",
+      "ais": 13.5,
+      "mention_rate": 0,
+      "coverage_pct": 0,
+      "queries": 32
+    }
+  ],
+  "cited_domains": [
+    {
+      "domain": "carta.com",
+      "cited_count": 113,
+      "avg_position": 7.4,
+      "engines": 5,
+      "relationship": "Competitor",
+      "domain_type": "brand_owned",
+      "sample_url": "https://carta.com/best-crm-for-private-equity/",
+      "cites_competitor": 113,
+      "cites_target": 0,
+      "cite_share_pct": 8.9
+    },
+    {
+      "domain": "valueaddvc.com",
+      "cited_count": 69,
+      "avg_position": 9.5,
+      "engines": 4,
+      "relationship": "Blog",
+      "domain_type": "blog",
+      "sample_url": "https://valueaddvc.com/blog/best-vc-crm-tools-ranked-in-2026-affinity-4degrees-folk-pipedrive-compared#:~:text=If%20you%20are%20not%20yet%20running%20a,Fund%20(3%2B%20team%20members)%20Affinity%20or%204Degrees.",
+      "cites_competitor": 63,
+      "cites_target": 0,
+      "cite_share_pct": 5.4
+    },
+    {
+      "domain": "vcbeast.com",
+      "cited_count": 52,
+      "avg_position": 7.7,
+      "engines": 3,
+      "relationship": "Review Site",
+      "domain_type": "review_site",
+      "sample_url": "https://vcbeast.com/carta-alternatives",
+      "cites_competitor": 32,
+      "cites_target": 0,
+      "cite_share_pct": 4.1
+    },
+    {
+      "domain": "reddit.com",
+      "cited_count": 46,
+      "avg_position": 4.8,
+      "engines": 4,
+      "relationship": "Forum",
+      "domain_type": "forum",
+      "sample_url": "https://www.reddit.com/r/venturecapital/comments/190xtx5/most_common_crms_in_venture_capital/?utm_source=chatgpt.com",
+      "cites_competitor": 32,
+      "cites_target": 0,
+      "cite_share_pct": 3.6
+    },
+    {
+      "domain": "pulley.com",
+      "cited_count": 41,
+      "avg_position": 10.6,
+      "engines": 3,
+      "relationship": "Brand Owned",
+      "domain_type": "brand_owned",
+      "sample_url": "https://pulley.com/guides/carta-competitors?utm_source=chatgpt.com",
+      "cites_competitor": 32,
+      "cites_target": 0,
+      "cite_share_pct": 3.2
+    },
+    {
+      "domain": "cakeequity.com",
+      "cited_count": 31,
+      "avg_position": 7.4,
+      "engines": 4,
+      "relationship": "Brand Owned",
+      "domain_type": "brand_owned",
+      "sample_url": "https://www.cakeequity.com/guides/best-cap-table-software#:~:text=%23%20Cap%20table%20software%20comparison%20Platform%20%7C,Seed%20(YC)%20%7C%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85%204.6%20%2F%205",
+      "cites_competitor": 20,
+      "cites_target": 0,
+      "cite_share_pct": 2.4
+    },
+    {
+      "domain": "affinity.co",
+      "cited_count": 25,
+      "avg_position": 6.2,
+      "engines": 4,
+      "relationship": "Competitor",
+      "domain_type": "brand_owned",
+      "sample_url": "https://www.affinity.co/guides/venture-capital-management-software-a-guide-for-the-modern-vc#:~:text=Affinity's%20proprietary%20algorithms%20assess%20and%20analyze%20every,Uncover%20hidden%20opportunities.%20Book%20now.%20%2D%20Salesforce.",
+      "cites_competitor": 25,
+      "cites_target": 0,
+      "cite_share_pct": 2.0
+    },
+    {
+      "domain": "g2.com",
+      "cited_count": 24,
+      "avg_position": 5.2,
+      "engines": 5,
+      "relationship": "Review Site",
+      "domain_type": "review_site",
+      "sample_url": "https://www.g2.com/products/carta-equity-suite/competitors/alternatives",
+      "cites_competitor": 11,
+      "cites_target": 0,
+      "cite_share_pct": 1.9
+    },
+    {
+      "domain": "youtube.com",
+      "cited_count": 19,
+      "avg_position": 20.5,
+      "engines": 2,
+      "relationship": "Media",
+      "domain_type": "media",
+      "sample_url": "https://www.youtube.com/watch?v=pzMUZ3E2q98&t=30",
+      "cites_competitor": 5,
+      "cites_target": 0,
+      "cite_share_pct": 1.5
+    },
+    {
+      "domain": "worldmetrics.org",
+      "cited_count": 17,
+      "avg_position": 3.7,
+      "engines": 2,
+      "relationship": "Review Site",
+      "domain_type": "review_site",
+      "sample_url": "https://worldmetrics.org/best/venture-capital-crm-software/?utm_source=chatgpt.com",
+      "cites_competitor": 0,
+      "cites_target": 0,
+      "cite_share_pct": 1.3
+    },
+    {
+      "domain": "en.wikipedia.org",
+      "cited_count": 16,
+      "avg_position": 5.9,
+      "engines": 3,
+      "relationship": "Other",
+      "domain_type": "other",
+      "sample_url": "https://en.wikipedia.org/wiki/Affinity_Partners#:~:text=Affinity%20Partners%20is%20an%20American%20investment%20firm,on%20investing%20in%20American%20and%20Israeli%20companies.",
+      "cites_competitor": 16,
+      "cites_target": 0,
+      "cite_share_pct": 1.3
+    },
+    {
+      "domain": "standardmetrics.io",
+      "cited_count": 15,
+      "avg_position": 12.5,
+      "engines": 3,
+      "relationship": "Competitor",
+      "domain_type": "brand_owned",
+      "sample_url": "https://standardmetrics.io/library/the-best-ai-powered-portfolio-monitoring-providers-for-vc-and-pe/#:~:text=Cleaner%2C%20comparable%20portfolio%20data%3A%20Beyond%20speeding%20up,are%20normalized%20into%20consistent%2C%20auditable%20definitions%20that",
+      "cites_competitor": 15,
+      "cites_target": 0,
+      "cite_share_pct": 1.2
+    }
+  ],
+  "citation_mix": {
+    "review_site": 19.1,
+    "blog": 22.6,
+    "brand_owned": 28,
+    "other": 17,
+    "forum": 3.1,
+    "competitor": 4.7,
+    "media": 4.7,
+    "social_media": 0.3,
+    "government": 0.3,
+    "academic": 0.2
+  },
+  "seo": [
+    {
+      "brand": "Carta",
+      "domain": "carta.com",
+      "dr": 79,
+      "backlinks": 255531,
+      "refdomains": 9840,
+      "authority_score": 50,
+      "visits": null,
+      "organic_traffic": null
+    },
+    {
+      "brand": "Juniper Square",
+      "domain": "junipersquare.com",
+      "dr": 79,
+      "backlinks": 165925,
+      "refdomains": 3093,
+      "authority_score": 38,
+      "visits": 167118,
+      "organic_traffic": 13254
+    },
+    {
+      "brand": "Affinity",
+      "domain": "affinity.co",
+      "dr": 72,
+      "backlinks": 68398,
+      "refdomains": 2755,
+      "authority_score": 36,
+      "visits": 179031,
+      "organic_traffic": 12380
+    },
+    {
+      "brand": "Visible.vc",
+      "domain": "visible.vc",
+      "dr": 66,
+      "backlinks": 9250,
+      "refdomains": 2440,
+      "authority_score": 35,
+      "visits": null,
+      "organic_traffic": null
+    },
+    {
+      "brand": "Standard Metrics",
+      "domain": "standardmetrics.io",
+      "dr": 53,
+      "backlinks": 1667,
+      "refdomains": 597,
+      "authority_score": 32,
+      "visits": null,
+      "organic_traffic": null
+    },
+    {
+      "brand": "Overdrive",
+      "domain": "enteroverdrive.com",
+      "dr": 25,
+      "backlinks": 38522,
+      "refdomains": 324,
+      "authority_score": 16,
+      "visits": null,
+      "organic_traffic": null
+    }
+  ],
+  "action_topics": [
+    {
+      "topic": "Best carta alternatives",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "vcbeast.com",
+        "ainative.studio",
+        "pulley.com"
+      ],
+      "example": "**The best Carta alternatives in 2026 are Pulley, Ledgy, Cake Equity, and Eqvista \u2014 each tailored to different startup stages, geographies, and budgets.** Pulley is lean and founder-friendly, Ledgy excels in Europe, Cake Equity is strong in APAC, and Eqvista i"
+    },
+    {
+      "topic": "best venture capital CRM",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "valueaddvc.com",
+        "carta.com",
+        "vcbeast.com"
+      ],
+      "example": "The best venture capital CRM depends on your firm's size, but Affinity is the industry leader, celebrated for its automated data capture and relationship mapping. Purpose-built options and alternatives excel in different operational tiers: www.clarify.ai +2\n\nB"
+    },
+    {
+      "topic": "cap table management software",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "valueaddvc.com",
+        "carta.com",
+        "tableicity.com"
+      ],
+      "example": "Cap table management software helps startups and private companies track ownership, equity grants, SAFEs, convertible notes, vesting schedules, and fundraising dilution without relying on spreadsheets.\n\nHere are some of the leading platforms:\n\nSoftware| Best f"
+    },
+    {
+      "topic": "LP reporting tools for VC funds",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "standardmetrics.io",
+        "vcsoftware.vc",
+        "visible.vc"
+      ],
+      "example": "Limited Partner (LP) reporting has evolved significantly. Instead of the traditional quarterly scramble over Excel and manual PDFs, modern Venture Capital (VC) firms use specialized tools to automate data collection from founders, calculate key fund metrics (l"
+    },
+    {
+      "topic": "equity management platform for startups",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "story.law",
+        "learn.g2.com",
+        "youstartups.com"
+      ],
+      "example": "Managing equity is one of the most critical back-office operations for a startup. Moving away from messy spreadsheets early on helps you avoid expensive legal mistakes during fundraising rounds or audits.\n\nThe best platform for your startup depends heavily on "
+    },
+    {
+      "topic": "venture capital deal pipeline management software",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "valueaddvc.com",
+        "affinity.co",
+        "carta.com"
+      ],
+      "example": "Choosing the right venture capital (VC) deal pipeline management software (commonly referred to as a VC CRM) is critical for managing relationships, streamlining due diligence, and avoiding the dreaded \"stalled deal\".\n\nVenture capital deal management is fundam"
+    },
+    {
+      "topic": "Carta alternatives",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "reddit.com",
+        "eqvista.com",
+        "ellty.com"
+      ],
+      "example": "Here are solid alternatives to Carta for cap table management, equity administration, and startup financing workflows. I\u2019ve grouped them by focus so you can pick what fits your needs.\n\n  * Equity/cap table and option grant management\n\n * Vestd: user-friendly c"
+    },
+    {
+      "topic": "best venture capital operating software",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "standardmetrics.io",
+        "peony.ink",
+        "meridian-ai.com"
+      ],
+      "example": "Here are some top venture capital operating software (VCO) platforms commonly used by funds to manage deal flow, portfolios, LP communications, and operations. I\u2019ve grouped them by core strengths to help you choose.\n\n  * All-in-one VC fund operations platforms"
+    },
+    {
+      "topic": "Pulley vs Carta",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "pulley.com",
+        "sparklaun.ch",
+        "bizbot.com"
+      ],
+      "example": "**Carta** is the traditional, heavyweight giant of equity management. **Pulley** is the modern, founder-friendly alternative designed for speed, transparent pricing, and better customer support. [Carta vs Pulley Pricing (2026) - SparkLaunch](https://sparklaun."
+    },
+    {
+      "topic": "Cake Equity vs Carta",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "cakeequity.com",
+        "www.cakeequity.com",
+        "g2.com"
+      ],
+      "example": "**Cake Equity is generally better suited for early-stage startups and scale-ups, while Carta is designed for larger, later-stage companies and investment firms.** Cake emphasizes affordability, simplicity, and team-wide usability, whereas Carta offers a broade"
+    },
+    {
+      "topic": "Carta alternatives reddit",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "reddit.com",
+        "www.reddit.com",
+        "vcbeast.com"
+      ],
+      "example": "If you head over to communities like `r/startups`, `r/founder`, or `r/growmybusiness` to ask about Carta alternatives, you\u2019ll find a very strong consensus: **while Carta is still considered the \"default\" institutional enterprise option, a massive wave of found"
+    },
+    {
+      "topic": "What is the difference between carta and pulley?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "carta.com",
+        "pulley.com",
+        "valueaddvc.com"
+      ],
+      "example": "If you are a startup founder, employee, or investor, you have likely run into **Carta** and **Pulley**. Both are leading **cap table and equity management platforms** designed to replace messy Excel spreadsheets, track who owns what in a company, issue stock o"
+    },
+    {
+      "topic": "What are Carta's competitors?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "ainative.studio",
+        "ellty.com",
+        "pulley.com"
+      ],
+      "example": "While Carta remains a major player in cap table management and equity compliance, many startups, scale-ups, and venture funds look for alternatives due to pricing, usability, or specific geographic requirements. [Best Carta alternatives for equity management i"
+    },
+    {
+      "topic": "How much does Carta cost per year",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "justpricing.com",
+        "carta.com",
+        "archstone.app"
+      ],
+      "example": "**Carta\u2019s annual cost is highly variable, but most companies pay between about $10,000 and $75,000 per year depending on size, complexity, and services. The median contract reported in 2026 was around $14,725 per year.**[Carta Pricing Review 2026: Plans, Costs"
+    },
+    {
+      "topic": "Free carta alternatives",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "valueaddvc.com",
+        "carta.com",
+        "cakeequity.com"
+      ],
+      "example": "If you're looking for **free alternatives to Carta** for cap table and equity management, these are the strongest options:\n\nPlatform| Free plan| Best for| Limitations  \n---|---|---|---  \n**Pulley**|  \u2705 Up to ~25 stakeholders| US startups raising seed/Series A|"
+    },
+    {
+      "topic": "Carta fund Economics Report",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "carta.com",
+        "linkedin.com",
+        "penewsletter.com"
+      ],
+      "example": "If you're referring to the **Carta Fund Economics Report** , it's a research report published by [Carta](https://carta.com/?source=post_page-----4e9bf61a7365--------------------------------&utm_source=chatgpt.com) that analyzes how venture capital (VC) and pri"
+    },
+    {
+      "topic": "Affinity venture capital",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "affinity.co",
+        "valueaddvc.com",
+        "affinityventures.com"
+      ],
+      "example": "**Affinity is not a venture capital firm itself \u2014 it is a specialized CRM and relationship intelligence platform widely used by venture capital, private equity, and growth equity investors to source, manage, and close deals more effectively.** It helps VC team"
+    },
+    {
+      "topic": "What are the top 5 CRMs?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [],
+      "example": "If you're looking for the strongest all-around CRM platforms, these five consistently rank at the top based on features, scalability, ecosystem, and user adoption:\n\n  1. [Salesforce](https://www.salesforce.com?utm_source=chatgpt.com)\n\n * **Best for:** Medium t"
+    },
+    {
+      "topic": "Best cap table management software",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "valueaddvc.com",
+        "ctacquisitions.com",
+        "carta.com"
+      ],
+      "example": "Here are solid cap table management options, ranging from simple to enterprise-grade. I\u2019ve grouped them by use case and noted key strengths.\n\n  * For startups and small teams\n\n * Carta Startup: Widely used, integrates with equity plans, option grants, and 409A"
+    },
+    {
+      "topic": "Best venture capital operating software free",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "vcbeast.com",
+        "thepipelinereport.com"
+      ],
+      "example": "If you're looking for **free software to run a venture capital firm** (deal flow, CRM, portfolio management, LP tracking, and operations), there isn't a single fully featured free platform comparable to Affinity or Carta. However, there are several strong opti"
+    },
+    {
+      "topic": "Is Carta a legitimate company?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "axios.com",
+        "carta.com",
+        "en.wikipedia.org"
+      ],
+      "example": "Yes. **Carta is a legitimate, well-established private technology company**, not a scam. It provides software for managing startup equity (cap tables), stock options, 409A valuations, and venture fund administration. It was founded in 2012 (originally as eShar"
+    },
+    {
+      "topic": "Carta equity management",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "carta.com",
+        "miracuves.com",
+        "en.wikipedia.org"
+      ],
+      "example": "If you're referring to **[Carta](https://carta.com/about/?utm_source=chatgpt.com) 's equity management platform**, it's software that helps private companies manage ownership and equity throughout their lifecycle\u2014from incorporation to fundraising and, potentia"
+    },
+    {
+      "topic": "Best lp reporting tools for vc funds",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "vessel.co",
+        "evertrace.ai",
+        "standardmetrics.io"
+      ],
+      "example": "The landscape of LP (Limited Partner) reporting and investor relations software for venture capital is highly specialized. The \"best\" tool depends on your fund's scale, whether you want an all-in-one ecosystem (combining fund admin with an LP portal), or if yo"
+    },
+    {
+      "topic": "Carta alternatives for startups",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "myfindex.com",
+        "carta.com",
+        "eqvista.com"
+      ],
+      "example": "Founders looking for Carta alternatives can choose from several platforms tailored to different startup stages and geographies. Cake Equity\n\nTop platforms include:\n\nPulley : Best for early-stage US startups. It features a fast onboarding process, automated 409"
+    },
+    {
+      "topic": "portfolio analytics for venture capital funds",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "visible.vc",
+        "evertrace.ai",
+        "vcsoftware.vc"
+      ],
+      "example": "Venture capital (VC) portfolio analytics tracks performance, tracks operational health, and manages risk across fund investments. Key metrics include Internal Rate of Return ( IRR ), Multiple on Invested Capital ( MOIC ), Total Value to Paid-In ( TVPI ), and o"
+    },
+    {
+      "topic": "Carta investor services phone number",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "support.carta.com",
+        "carta.com",
+        "releasenotes.carta.com"
+      ],
+      "example": "You can reach Carta's fund administration investor services at **(801) 890-7542**. Their support team is available during these hours: [How to contact Carta | support.carta.com](https://support.carta.com/kb/guide/en/how-to-contact-carta-guEh25yH5d/Steps/372441"
+    },
+    {
+      "topic": "Is Carta doing well?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "carta.com",
+        "pminsights.com",
+        "www.youtube.com"
+      ],
+      "example": "Financially, Carta is performing strongly, seeing rapid expansion as it transitions from cap table management into the \"ERP of private capital\". The company boasts over $4.5 trillion in assets on its platform, supporting more than 50,000 companies. Carta +2\n\nH"
+    },
+    {
+      "topic": "What is the alternative to venture capital?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [],
+      "example": "Alternatives to venture capital include angel investors, bootstrapping, crowdfunding, venture debt, and government grants. These options let founders raise money or grow their businesses without diluting their ownership, giving up board control, or being force"
+    },
+    {
+      "topic": "What are the top 3 CRM systems?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [],
+      "example": "Customer Relationship Management (CRM) software helps businesses organize customer information, track sales, and automate tasks. Based on industry ratings, the top three CRM systems are Salesforce, HubSpot, and Zoho CRM. G2 +1\n\nSalesforce is the largest and mo"
+    },
+    {
+      "topic": "Carta vs Pulley",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "pulley.com",
+        "carta.com",
+        "johngalt-finance.com"
+      ],
+      "example": "Choose Pulley if you are an early-stage startup looking for a modern, founder-friendly UI, clear pricing (starting at $1,200/year), and highly intuitive fundraising and dilution modeling. Pulley +2\n\nChoose Carta if you are raising institutional venture capital"
+    },
+    {
+      "topic": "What type of company is Carta?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [
+        "carta.com",
+        "pitchbook.com",
+        "en.wikipedia.org"
+      ],
+      "example": "Carta is a fintech and software company that specializes in capitalization table (cap table) management, equity tracking, and fund administration. It provides a digital platform that helps startups, investors, and law firms manage company ownership, issue stoc"
+    },
+    {
+      "topic": "What is the best portfolio analysis tool?",
+      "cells": 5,
+      "target_absent": 5,
+      "absent_pct": 100.0,
+      "top_winning_domains": [],
+      "example": "The best portfolio analysis tools are highly specialized, depending on what you need to track. For deep backtesting and factor analysis, Portfolio Visualizer is a top choice. For fundamental stock research, Stock Rover is widely recommended. For DIY investors "
+    }
+  ],
+  "overdrive_positioning": "Edit with",
+  "meta": {
+    "total_citations_seen": 1267,
+    "queries": 32,
+    "per_query_cells": 160,
+    "engines": [
+      "ai_overview",
+      "chatgpt",
+      "copilot",
+      "gemini",
+      "perplexity"
+    ]
+  }
+}

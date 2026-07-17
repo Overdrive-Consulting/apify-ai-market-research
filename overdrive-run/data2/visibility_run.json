@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "operation": "actors.start",
+  "waited": false,
+  "actor": {
+    "id": "iw2hVeBlinZyZqLwm",
+    "url": "https://console.apify.com/actors/iw2hVeBlinZyZqLwm"
+  },
+  "run": {
+    "id": "gxOSAAj19rek7asbe",
+    "status": "RUNNING",
+    "url": "https://console.apify.com/actors/iw2hVeBlinZyZqLwm/runs/gxOSAAj19rek7asbe"
+  },
+  "next": {
+    "wait": "apify runs wait gxOSAAj19rek7asbe --json",
+    "log": "apify runs log gxOSAAj19rek7asbe",
+    "info": "apify runs info gxOSAAj19rek7asbe --json"
+  },
+  "exitCode": 0
+}

@@ -1,0 +1,54 @@
+[{
+  "data_captured_at": "2026-07-16T00:18:14.572170",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "automaly.io",
+  "authority_score": 10,
+  "moz_domain_authority": 8,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-16T00:18:21.095083",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "enteroverdrive.com",
+  "authority_score": 16,
+  "moz_domain_authority": 7,
+  "moz_spam_score": "11.0%"
+},
+{
+  "data_captured_at": "2026-07-16T00:18:35.064050",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "kleritt.com",
+  "authority_score": 2,
+  "moz_domain_authority": 3,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-16T00:19:03.529570",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "dancumberlandlabs.com",
+  "authority_score": 22,
+  "moz_domain_authority": 19,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-16T00:19:04.271739",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "alicelabs.ai",
+  "authority_score": 19,
+  "moz_domain_authority": 19,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-16T00:19:17.815305",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "ayautomate.com",
+  "authority_score": 24,
+  "moz_domain_authority": 14,
+  "moz_spam_score": "1.0%"
+}]

@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "operation": "actors.start",
+  "waited": false,
+  "actor": {
+    "id": "TMVSmdgr57tzAHwYv",
+    "url": "https://console.apify.com/actors/TMVSmdgr57tzAHwYv"
+  },
+  "run": {
+    "id": "XscCqitGWyXvXllL1",
+    "status": "RUNNING",
+    "url": "https://console.apify.com/actors/TMVSmdgr57tzAHwYv/runs/XscCqitGWyXvXllL1"
+  },
+  "next": {
+    "wait": "apify runs wait XscCqitGWyXvXllL1 --json",
+    "log": "apify runs log XscCqitGWyXvXllL1",
+    "info": "apify runs info XscCqitGWyXvXllL1 --json"
+  },
+  "exitCode": 0
+}

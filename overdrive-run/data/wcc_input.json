@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    {"url":"https://enteroverdrive.com"},
+    {"url":"https://carta.com"},
+    {"url":"https://www.affinity.co"}
+  ],
+  "maxCrawlDepth": 1,
+  "maxCrawlPages": 15,
+  "crawlerType": "cheerio",
+  "includeUrlGlobs": [
+    {"glob":"**/pricing**"},{"glob":"**/product**"},{"glob":"**/platform**"},{"glob":"**/features**"},{"glob":"**/about**"}
+  ]
+}

@@ -1,0 +1,717 @@
+[{
+  "data_captured_at": "2026-07-15T22:47:10.208188",
+  "last_updated": "2026-07-12T00:00:00",
+  "domain": "affinity.co",
+  "country": "us",
+  "categories": [
+    {
+      "category": "Computer Software and Development"
+    }
+  ],
+  "visits": 179031,
+  "visits_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "value": 179031
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "value": 168467
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "value": 152293
+    }
+  ],
+  "bounce_rate": 0.3481,
+  "pages_per_visit": 6.4158,
+  "time_on_site": 848,
+  "global_rank": {
+    "category": "Global",
+    "rank": 186616,
+    "change": 1,
+    "rank_last_month": 186615
+  },
+  "category_rank": {
+    "category": null,
+    "rank": null,
+    "change": null,
+    "rank_last_month": null
+  },
+  "country_rank": {
+    "country": "US",
+    "rank": 87918,
+    "change": 1,
+    "rank_last_month": 87917
+  },
+  "authority_score": 36,
+  "backlinks_google_penalty_risk": "Low",
+  "traffic_organic": 12380,
+  "traffic_paid": 447,
+  "traffic_history": [
+    {
+      "date": "2026-06-15T00:00:00",
+      "organic_traffic": 12380,
+      "paid_traffic": 447,
+      "search_traffic": 12827
+    },
+    {
+      "date": "2026-05-15T00:00:00",
+      "organic_traffic": 14812,
+      "paid_traffic": 313,
+      "search_traffic": 15125
+    },
+    {
+      "date": "2026-04-15T00:00:00",
+      "organic_traffic": 12947,
+      "paid_traffic": 57,
+      "search_traffic": 13004
+    },
+    {
+      "date": "2026-03-15T00:00:00",
+      "organic_traffic": 13976,
+      "paid_traffic": 70,
+      "search_traffic": 14046
+    },
+    {
+      "date": "2026-02-15T00:00:00",
+      "organic_traffic": 13957,
+      "paid_traffic": 94,
+      "search_traffic": 14051
+    },
+    {
+      "date": "2026-01-15T00:00:00",
+      "organic_traffic": 14280,
+      "paid_traffic": 56,
+      "search_traffic": 14336
+    }
+  ],
+  "traffic_by_country_history": [
+    {
+      "country": "US",
+      "traffic_share": 0.4486,
+      "traffic": 80316,
+      "desktop_share": 1,
+      "mobile_share": 0
+    },
+    {
+      "country": "BR",
+      "traffic_share": 0.1181,
+      "traffic": 21149,
+      "desktop_share": 1,
+      "mobile_share": 0
+    },
+    {
+      "country": "GB",
+      "traffic_share": 0.1136,
+      "traffic": 20340,
+      "desktop_share": 1,
+      "mobile_share": 0
+    },
+    {
+      "country": "DE",
+      "traffic_share": 0.0569,
+      "traffic": 10195,
+      "desktop_share": 1,
+      "mobile_share": 0
+    },
+    {
+      "country": "CA",
+      "traffic_share": 0.0474,
+      "traffic": 8481,
+      "desktop_share": 1,
+      "mobile_share": 0
+    }
+  ],
+  "traffic_by_device_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "value": 179031,
+      "desktop_visits": 179031,
+      "mobile_visits": 0,
+      "desktop_share": 1,
+      "mobile_share": 0
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "value": 168467,
+      "desktop_visits": 164562,
+      "mobile_visits": 3905,
+      "desktop_share": 0.976820386188393,
+      "mobile_share": 0.02317961381160702
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "value": 152293,
+      "desktop_visits": 146945,
+      "mobile_visits": 5348,
+      "desktop_share": 0.964883481184296,
+      "mobile_share": 0.03511651881570394
+    },
+    {
+      "date": "2026-03-01T00:00:00",
+      "value": 210481,
+      "desktop_visits": 201900,
+      "mobile_visits": 8581,
+      "desktop_share": 0.9592314745749022,
+      "mobile_share": 0.040768525425097756
+    },
+    {
+      "date": "2026-02-01T00:00:00",
+      "value": 317566,
+      "desktop_visits": 315280,
+      "mobile_visits": 2286,
+      "desktop_share": 0.9928014963818544,
+      "mobile_share": 0.007198503618145519
+    },
+    {
+      "date": "2026-01-01T00:00:00",
+      "value": 263128,
+      "desktop_visits": 251350,
+      "mobile_visits": 11778,
+      "desktop_share": 0.9552385150953149,
+      "mobile_share": 0.04476148490468517
+    }
+  ],
+  "inbound_traffic_sources": [
+    {
+      "source": "Direct",
+      "visits": 148044,
+      "visits_last_month": 128337,
+      "share": 0.82691825
+    },
+    {
+      "source": "google.com__Google organic",
+      "visits": 12581,
+      "visits_last_month": 11473,
+      "share": 0.07027275
+    },
+    {
+      "source": "accounts.google.com",
+      "visits": 1827,
+      "visits_last_month": 1277,
+      "share": 0.01020494
+    },
+    {
+      "source": "claude.ai",
+      "visits": 1737,
+      "visits_last_month": 2465,
+      "share": 0.00970224
+    },
+    {
+      "source": "linkedin.com",
+      "visits": 1364,
+      "visits_last_month": 901,
+      "share": 0.0076188
+    }
+  ],
+  "outbound_traffic_sources": [
+    {
+      "source": "google.com",
+      "visits": 4478,
+      "visits_last_month": 2625,
+      "share": 0.15847401
+    },
+    {
+      "source": "linkedin.com",
+      "visits": 3578,
+      "visits_last_month": 2487,
+      "share": 0.1266235
+    },
+    {
+      "source": "microsoftonline.com",
+      "visits": 2809,
+      "visits_last_month": 4072,
+      "share": 0.099409
+    },
+    {
+      "source": "microsoft.com",
+      "visits": 1188,
+      "visits_last_month": 0,
+      "share": 0.04204268
+    },
+    {
+      "source": "whatsapp.com",
+      "visits": 921,
+      "visits_last_month": 5280,
+      "share": 0.0325937
+    }
+  ],
+  "total_backlinks": 33315,
+  "total_backlinks_last_month": 32424,
+  "total_backlinks_change": 2.75,
+  "backlinks_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "backlinks": 33315
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "backlinks": 32424
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "backlinks": 29392
+    },
+    {
+      "date": "2026-03-01T00:00:00",
+      "backlinks": 27387
+    },
+    {
+      "date": "2026-02-01T00:00:00",
+      "backlinks": 25876
+    },
+    {
+      "date": "2026-01-01T00:00:00",
+      "backlinks": 25586
+    }
+  ],
+  "backlinks_last_updated": "2026-06-01T00:00:00",
+  "referral_domains": 3487,
+  "referral_domains_last_month": 3405,
+  "referral_domains_change": 2.41,
+  "referral_domains_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "referringDomains": 3487
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "referringDomains": 3405
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "referringDomains": 3248
+    },
+    {
+      "date": "2026-03-01T00:00:00",
+      "referringDomains": 3190
+    },
+    {
+      "date": "2026-02-01T00:00:00",
+      "referringDomains": 3090
+    },
+    {
+      "date": "2026-01-01T00:00:00",
+      "referringDomains": 3113
+    }
+  ],
+  "top_organic_keywords": [
+    {
+      "keyword": "affinity crm",
+      "traffic_share": 0.0013,
+      "search_volume": 1300,
+      "cpc": 17.22
+    },
+    {
+      "keyword": "affinity co",
+      "traffic_share": 0.0004,
+      "search_volume": 390,
+      "cpc": 12.98
+    },
+    {
+      "keyword": "automated crm",
+      "traffic_share": 0.0001,
+      "search_volume": 880,
+      "cpc": 11.24
+    },
+    {
+      "keyword": "lp vs gp",
+      "traffic_share": 0.0001,
+      "search_volume": 880,
+      "cpc": 3.67
+    },
+    {
+      "keyword": "affinity partners",
+      "traffic_share": 0.0001,
+      "search_volume": 4400,
+      "cpc": 5.59
+    }
+  ],
+  "top_organic_keywords_last_updated": "2026-06-15T00:00:00",
+  "competitors": null
+},
+{
+  "data_captured_at": "2026-07-15T22:47:12.212297",
+  "last_updated": "2026-07-13T00:00:00",
+  "domain": "junipersquare.com",
+  "country": "us",
+  "categories": [
+    {
+      "category": "Information Technology"
+    },
+    {
+      "category": "Real Estate"
+    }
+  ],
+  "visits": 167118,
+  "visits_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "value": 167118
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "value": 190255
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "value": 210482
+    }
+  ],
+  "bounce_rate": 0.3498,
+  "pages_per_visit": 4.8936,
+  "time_on_site": 434,
+  "global_rank": {
+    "category": "Global",
+    "rank": 197033,
+    "change": -1,
+    "rank_last_month": 197034
+  },
+  "category_rank": {
+    "category": null,
+    "rank": null,
+    "change": null,
+    "rank_last_month": null
+  },
+  "country_rank": {
+    "country": "US",
+    "rank": 54245,
+    "change": -1,
+    "rank_last_month": 54246
+  },
+  "authority_score": 38,
+  "backlinks_google_penalty_risk": "Low",
+  "traffic_organic": 13254,
+  "traffic_paid": 25,
+  "traffic_history": [
+    {
+      "date": "2026-06-15T00:00:00",
+      "organic_traffic": 13254,
+      "paid_traffic": 25,
+      "search_traffic": 13279
+    },
+    {
+      "date": "2026-05-15T00:00:00",
+      "organic_traffic": 12420,
+      "paid_traffic": 121,
+      "search_traffic": 12541
+    },
+    {
+      "date": "2026-04-15T00:00:00",
+      "organic_traffic": 13169,
+      "paid_traffic": 147,
+      "search_traffic": 13316
+    },
+    {
+      "date": "2026-03-15T00:00:00",
+      "organic_traffic": 13672,
+      "paid_traffic": 161,
+      "search_traffic": 13833
+    },
+    {
+      "date": "2026-02-15T00:00:00",
+      "organic_traffic": 13445,
+      "paid_traffic": 174,
+      "search_traffic": 13619
+    },
+    {
+      "date": "2026-01-15T00:00:00",
+      "organic_traffic": 13992,
+      "paid_traffic": 164,
+      "search_traffic": 14156
+    }
+  ],
+  "traffic_by_country_history": [
+    {
+      "country": "US",
+      "traffic_share": 0.875,
+      "traffic": 146234,
+      "desktop_share": 0.8004,
+      "mobile_share": 0.1996
+    },
+    {
+      "country": "CA",
+      "traffic_share": 0.0433,
+      "traffic": 7229,
+      "desktop_share": 1,
+      "mobile_share": 0
+    },
+    {
+      "country": "AR",
+      "traffic_share": 0.019,
+      "traffic": 3175,
+      "desktop_share": 0.1128,
+      "mobile_share": 0.8872
+    },
+    {
+      "country": "IN",
+      "traffic_share": 0.0098,
+      "traffic": 1641,
+      "desktop_share": 1,
+      "mobile_share": 0
+    },
+    {
+      "country": "GB",
+      "traffic_share": 0.0066,
+      "traffic": 1102,
+      "desktop_share": 1,
+      "mobile_share": 0
+    }
+  ],
+  "traffic_by_device_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "value": 167118,
+      "desktop_visits": 135118,
+      "mobile_visits": 32000,
+      "desktop_share": 0.8085185318158427,
+      "mobile_share": 0.1914814681841573
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "value": 190255,
+      "desktop_visits": 152929,
+      "mobile_visits": 37326,
+      "desktop_share": 0.8038106751465139,
+      "mobile_share": 0.1961893248534861
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "value": 210482,
+      "desktop_visits": 182852,
+      "mobile_visits": 27630,
+      "desktop_share": 0.8687298676371377,
+      "mobile_share": 0.1312701323628624
+    },
+    {
+      "date": "2026-03-01T00:00:00",
+      "value": 269635,
+      "desktop_visits": 234203,
+      "mobile_visits": 35432,
+      "desktop_share": 0.868592727205296,
+      "mobile_share": 0.13140727279470396
+    },
+    {
+      "date": "2026-02-01T00:00:00",
+      "value": 171785,
+      "desktop_visits": 160710,
+      "mobile_visits": 11075,
+      "desktop_share": 0.935529877463108,
+      "mobile_share": 0.06447012253689205
+    },
+    {
+      "date": "2026-01-01T00:00:00",
+      "value": 158331,
+      "desktop_visits": 144720,
+      "mobile_visits": 13611,
+      "desktop_share": 0.9140345226140175,
+      "mobile_share": 0.08596547738598254
+    }
+  ],
+  "inbound_traffic_sources": [
+    {
+      "source": "Direct",
+      "visits": 91330,
+      "visits_last_month": 107174,
+      "share": 0.67592771
+    },
+    {
+      "source": "mail.google.com",
+      "visits": 8425,
+      "visits_last_month": 12382,
+      "share": 0.06235291
+    },
+    {
+      "source": "google.com__Google organic",
+      "visits": 7644,
+      "visits_last_month": 8512,
+      "share": 0.05657278
+    },
+    {
+      "source": "mail.yahoo.com",
+      "visits": 2689,
+      "visits_last_month": 2063,
+      "share": 0.01990113
+    }
+  ],
+  "outbound_traffic_sources": [
+    {
+      "source": "ashbyhq.com",
+      "visits": 1678,
+      "visits_last_month": 4342,
+      "share": 0.21205612
+    },
+    {
+      "source": "chatgpt.com",
+      "visits": 610,
+      "visits_last_month": 141,
+      "share": 0.07708834
+    },
+    {
+      "source": "google.com",
+      "visits": 501,
+      "visits_last_month": 840,
+      "share": 0.06331354
+    },
+    {
+      "source": "claude.ai",
+      "visits": 463,
+      "visits_last_month": 73,
+      "share": 0.05851132
+    },
+    {
+      "source": "bbb.org",
+      "visits": 444,
+      "visits_last_month": 0,
+      "share": 0.0561102
+    }
+  ],
+  "total_backlinks": 111953,
+  "total_backlinks_last_month": 113370,
+  "total_backlinks_change": -1.25,
+  "backlinks_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "backlinks": 111953
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "backlinks": 113370
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "backlinks": 98183
+    },
+    {
+      "date": "2026-03-01T00:00:00",
+      "backlinks": 98941
+    },
+    {
+      "date": "2026-02-01T00:00:00",
+      "backlinks": 96154
+    },
+    {
+      "date": "2026-01-01T00:00:00",
+      "backlinks": 98507
+    }
+  ],
+  "backlinks_last_updated": "2026-06-01T00:00:00",
+  "referral_domains": 4232,
+  "referral_domains_last_month": 4223,
+  "referral_domains_change": 0.21,
+  "referral_domains_history": [
+    {
+      "date": "2026-06-01T00:00:00",
+      "referringDomains": 4232
+    },
+    {
+      "date": "2026-05-01T00:00:00",
+      "referringDomains": 4223
+    },
+    {
+      "date": "2026-04-01T00:00:00",
+      "referringDomains": 4128
+    },
+    {
+      "date": "2026-03-01T00:00:00",
+      "referringDomains": 4047
+    },
+    {
+      "date": "2026-02-01T00:00:00",
+      "referringDomains": 3968
+    },
+    {
+      "date": "2026-01-01T00:00:00",
+      "referringDomains": 4004
+    }
+  ],
+  "top_organic_keywords": [
+    {
+      "keyword": "juniper square",
+      "traffic_share": 0.0068,
+      "search_volume": 9900,
+      "cpc": 7.06
+    },
+    {
+      "keyword": "junipersquare",
+      "traffic_share": 0.0007,
+      "search_volume": 1000,
+      "cpc": 10.08
+    },
+    {
+      "keyword": "juniper square login",
+      "traffic_share": 0.0007,
+      "search_volume": 1000,
+      "cpc": 5.11
+    },
+    {
+      "keyword": "jupiter square",
+      "traffic_share": 0.0002,
+      "search_volume": 260,
+      "cpc": 0.5
+    },
+    {
+      "keyword": "juniper square careers",
+      "traffic_share": 0.0002,
+      "search_volume": 720,
+      "cpc": 0
+    }
+  ],
+  "top_organic_keywords_last_updated": "2026-06-15T00:00:00",
+  "competitors": null
+},
+{
+  "data_captured_at": "2026-07-15T22:47:27.075751",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "affinity.co",
+  "authority_score": 36,
+  "moz_domain_authority": 48,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-15T22:47:34.705187",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "enteroverdrive.com",
+  "authority_score": 16,
+  "moz_domain_authority": 7,
+  "moz_spam_score": "11.0%"
+},
+{
+  "data_captured_at": "2026-07-15T22:47:54.245409",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "carta.com",
+  "authority_score": 50,
+  "moz_domain_authority": 54,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-15T22:48:03.202856",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "standardmetrics.io",
+  "authority_score": 32,
+  "moz_domain_authority": 29,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-15T22:48:18.555659",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "junipersquare.com",
+  "authority_score": 38,
+  "moz_domain_authority": 41,
+  "moz_spam_score": "1.0%"
+},
+{
+  "data_captured_at": "2026-07-15T22:48:39.196675",
+  "type": "domain_authority",
+  "last_updated": "2026-07-01T00:00:00",
+  "domain": "visible.vc",
+  "authority_score": 35,
+  "moz_domain_authority": 43,
+  "moz_spam_score": "1.0%"
+}]

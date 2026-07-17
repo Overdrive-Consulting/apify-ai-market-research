@@ -1,0 +1,2284 @@
+[{
+  "data_captured_at": "2026-07-16T00:17:53.291643",
+  "type": "traffic",
+  "domain": "automaly.io",
+  "mode": "subdomains",
+  "website_overall_search_traffic_history": [],
+  "website_overall_search_traffic_value_history": [],
+  "website_traffic": {
+    "trafficMonthlyAvg": 1051,
+    "costMontlyAvg": 403522
+  },
+  "website_traffic_history": [
+    {
+      "date": "2026-02-01",
+      "organic": 846
+    },
+    {
+      "date": "2026-03-01",
+      "organic": 756
+    },
+    {
+      "date": "2026-04-01",
+      "organic": 734
+    },
+    {
+      "date": "2026-05-01",
+      "organic": 514
+    },
+    {
+      "date": "2026-06-01",
+      "organic": 643
+    },
+    {
+      "date": "2026-07-01",
+      "organic": 975
+    }
+  ],
+  "website_overall_search_traffic_by_country": [],
+  "website_traffic_by_country": [
+    {
+      "country": "us",
+      "share": 76.44045296895634,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 647
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 578
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 562
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 393
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 492
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 746
+        }
+      ]
+    },
+    {
+      "country": "gb",
+      "share": 5.550030740770623,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 47
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 42
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 41
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 29
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 36
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 55
+        }
+      ]
+    },
+    {
+      "country": "in",
+      "share": 4.981109035992465,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 43
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 38
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 37
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 26
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 33
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 49
+        }
+      ]
+    },
+    {
+      "country": "pk",
+      "share": 3.832174338973282,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 33
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 29
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 29
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 20
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 25
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 38
+        }
+      ]
+    },
+    {
+      "country": "br",
+      "share": 2.4400861301443184,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 21
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 19
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 18
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 13
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 16
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 24
+        }
+      ]
+    }
+  ],
+  "website_traffic_top_pages": [
+    {
+      "url": "https://automaly.io/services/",
+      "traffic": 613,
+      "share": 78.8931788931789
+    },
+    {
+      "url": "https://automaly.io/",
+      "traffic": 99,
+      "share": 12.741312741312742
+    },
+    {
+      "url": "https://automaly.io/blog/b2b-marketing-automation-with-pipedrive-crm",
+      "traffic": 18,
+      "share": 2.3166023166023164
+    },
+    {
+      "url": "https://automaly.io/blog/pipedrive-crm-review-four-reasons-for-switching-to-pipedrive/",
+      "traffic": 11,
+      "share": 1.4157014157014158
+    },
+    {
+      "url": "https://automaly.io/blog/automate-sales-reporting-pipedrive/",
+      "traffic": 10,
+      "share": 1.287001287001287
+    }
+  ],
+  "website_traffic_top_countries": [
+    {
+      "country": "us",
+      "share": 76.44045296895634
+    },
+    {
+      "country": "gb",
+      "share": 5.550030740770623
+    },
+    {
+      "country": "in",
+      "share": 4.981109035992465
+    },
+    {
+      "country": "pk",
+      "share": 3.832174338973282
+    },
+    {
+      "country": "br",
+      "share": 2.4400861301443184
+    }
+  ],
+  "website_overall_search_traffic_keywords": [],
+  "website_traffic_top_keywords": [
+    {
+      "keyword": "ai automation services",
+      "position": 1,
+      "traffic": 1300
+    },
+    {
+      "keyword": "ai automation consultant",
+      "position": 1,
+      "traffic": 600
+    },
+    {
+      "keyword": "ai automation companies",
+      "position": 5,
+      "traffic": 350
+    },
+    {
+      "keyword": "business automation agency",
+      "position": 4,
+      "traffic": 400
+    },
+    {
+      "keyword": "ai automation agency",
+      "position": 1,
+      "traffic": 1900
+    }
+  ]
+},
+{
+  "data_captured_at": "2026-07-16T00:17:57.291731",
+  "type": "authority",
+  "domain": "enteroverdrive.com",
+  "mode": "subdomains",
+  "domain_rating": 25,
+  "url_rating": 7,
+  "ahrefs_rank": 5998733,
+  "backlinks": 38522,
+  "refdomains": 324,
+  "dofollow_backlinks": 99,
+  "dofollow_refdomains": 13,
+  "website_authority": {
+    "domainRating": 25,
+    "urlRating": 7,
+    "ahrefsRank": 5998733,
+    "backlinks": 38522,
+    "refdomains": 324,
+    "dofollowBacklinks": 99,
+    "dofollowRefdomains": 13
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:02.057430",
+  "type": "backlinks",
+  "domain": "enteroverdrive.com",
+  "mode": "subdomains",
+  "total_backlinks": 38522,
+  "total_referring_domains": 324,
+  "total_dofollow_backlinks": 99,
+  "total_dofollow_referring_domains": 13,
+  "top_backlinks_count": 20,
+  "top_backlinks": [
+    {
+      "anchor": "Built by Overdrive",
+      "domainRating": 0,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "TELEO Capital | Capital Atlas",
+      "urlFrom": "https://capitalatlas.ai/funds/352756",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Contact",
+      "domainRating": 74,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Relevance AI Partners - Find Expert AI Implementation Partners",
+      "urlFrom": "https://partners.relevanceai.com/",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": true,
+      "inRaw": false
+    },
+    {
+      "anchor": "Overdrive Consulting Inc.",
+      "domainRating": 53,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Members & supporters - Coalition for Sustainable AI",
+      "urlFrom": "https://www.sustainableaicoalition.org/members-and-supporters/",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Overdrive",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Co-hosted with Leadspicker &",
+      "title": "Apify Roadshow: Building GTM AI Agents @ Web Summit · Luma",
+      "urlFrom": "https://luma.com/n7fn7b0z",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Overdrive",
+      "domainRating": 72,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Managing Partner and CEO,",
+      "title": "The 2026 BCBusiness 30 Under 30 Winners",
+      "urlFrom": "https://bcbusiness.ca/business/general/bcbusiness-30-under-30-class-of-2026/",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Overdrive",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AITX Community Weekly: Texas Takes the Lead in AI Innovation",
+      "urlFrom": "https://aitx.beehiiv.com/p/aitx-community-weekly-texas-takes-the-lead-in-ai-innovation",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://www.enteroverdrive.com/post/revolutionizing-content-moderation-ai-with-user-generated-content-platforms",
+      "domainRating": 44,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Content Moderation: AI with User-Generated Content Platforms. Overdrive AI Automation.",
+      "title": "用戶生成內容 (UGC) 與 SEO 的終極指南：2026年趨勢解析與實戰策略",
+      "urlFrom": "https://i539.tw/the-ultimate-guide-to-user-generated-content-ugc-and-seo/",
+      "urlTo": "https://www.enteroverdrive.com/post/revolutionizing-content-moderation-ai-with-user-generated-content-platforms",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Trusted Dofollow Team SEO Express",
+      "urlFrom": "https://trusted-dofollow-team-seoexpress.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Exclusive Webpage Center SEO Express",
+      "urlFrom": "https://exclusive-webpage-center-seoexpress.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Simply Web Shop",
+      "urlFrom": "https://simplywebshop.shop/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO Express Off Page Solutions",
+      "urlFrom": "https://seoexpress-off-page-solutions.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "enteroverdrive.com",
+      "domainRating": 7,
+      "redirectChain": [],
+      "textPost": "Other Pages",
+      "textPre": "",
+      "title": "Addurl.in",
+      "urlFrom": "https://www.addurl.in/domains/90149/5f62e6deae1b8ee2ca971bff79d5810b/",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Rank enteroverdrive.com higher with premium guest posts, high-quality backlinks, on-page SEO, local SEO, web development, SaaS tools and automation tools — steady DR/DA/TF growth with editorial standards.",
+      "domainRating": 1,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "How to Build an Unstoppable Local Business SERP Presence Using Authority Link Packages, Press Release Links, and Traffic — Full Playbook — seooutlet.shop",
+      "urlFrom": "https://seooutlet.shop/qj7wvtu-120-day-serp-climb-fintech-combined-sidebar-links-niche-edits-position1/",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Master Rank Forge PBN League",
+      "urlFrom": "https://master-rank-forge-pbn-league.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 42,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO High Ranking",
+      "urlFrom": "https://seo-high-ranking.shop/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Rank enteroverdrive.com higher with premium guest posts, high-quality backlinks, on-page SEO, local SEO, web development, SaaS tools and automation tools — steady DR/DA/TF growth with editorial standards.",
+      "domainRating": 1,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "How to Build an Unstoppable Local Business SERP Presence Using Authority Link Packages, Press Release Links, and Traffic — Full Playbook — seogo.shop",
+      "urlFrom": "https://seogo.shop/qj7wvtu-120-day-serp-climb-fintech-combined-sidebar-links-niche-edits-position1/",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 23,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO Express",
+      "urlFrom": "https://editorial-link-link-building-and-organic-traffic-hub.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Master Off Page SEO Express Directory",
+      "urlFrom": "https://master-off-page-seoexpress-directory.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "enteroverdrive.com",
+      "domainRating": 4,
+      "redirectChain": [],
+      "textPost": "enterovet.com enterovidabienestar.com",
+      "textPre": "enteroutside.com enterova.com",
+      "title": "Where to buy 🚀 aged domains and backlinks 🔥 from www.domainsc.com | 1486-5825",
+      "urlFrom": "https://www.domainsc.com/page-148d658255da886aeadab29011197f34.html",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO Ranking High",
+      "urlFrom": "https://seorankinghigh.shop/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 38522,
+    "refdomains": 324,
+    "dofollowBacklinks": 99,
+    "dofollowRefdomains": 13
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:07.729138",
+  "type": "backlinks",
+  "domain": "automaly.io",
+  "mode": "subdomains",
+  "total_backlinks": 942,
+  "total_referring_domains": 467,
+  "total_dofollow_backlinks": 9,
+  "total_dofollow_referring_domains": 10,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "start with a spreadsheet",
+      "domainRating": 8,
+      "redirectChain": [],
+      "textPost": ". But once volume grows, a CRM makes it easier",
+      "textPre": "Not at first. You can",
+      "title": "Breaking Down the 8 Essential Stages of the B2B Sales Pipeline | Blogs | TradeWind AI",
+      "urlFrom": "https://www.tradewindsdr.com/blog/breaking-down-the-8-essential-stages-of-the-b2b-sales-pipeline",
+      "urlTo": "https://automaly.io/blog/sales-pipelines-guide-for-sales-leaders-and-reps/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "B2B outreach strategy",
+      "domainRating": 13,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "7 Approaches to Cold Outreach via LinkedIn & Email | Interceptly",
+      "urlFrom": "https://outreachly.ai/blog/outreach-via-linkedin-email-combination-7-working-approaches/",
+      "urlTo": "https://automaly.io/blog/b2b-marketing-automation-with-pipedrive-crm/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Free Consultation",
+      "domainRating": 2,
+      "redirectChain": [
+        {
+          "url": "https://automaly.io/",
+          "redirectCode": 0
+        }
+      ],
+      "textPost": "View Profile →",
+      "textPre": "",
+      "title": "Hire Zapier Experts & Consultants — Zapier Automation Services | AI Automators",
+      "urlFrom": "https://aiautomators.io/tools/zapier",
+      "urlTo": "https://www.automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "www.automaly.io",
+      "domainRating": 91,
+      "redirectChain": [
+        {
+          "url": "https://www.automaly.io/",
+          "redirectCode": 307
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "Automaly - Crunchbase Company Profile & Funding",
+      "urlFrom": "https://www.crunchbase.com/organization/automaly",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "TG @BHS_LINKS - BEST SEO LINKS - https://t.me/bhs_links",
+      "domainRating": 1,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "🔥 BHS Links – Hardcore Black Hat SEO – TG @bhs_links - h.e-links-bhs.xyz",
+      "urlFrom": "https://h.e-links-bhs.xyz/chile_ai-03-03-2026/bhs-links-chile_ai-4/",
+      "urlTo": "https://automaly.io/services/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Before I found SEOExpress.org, I thought good SEO was only for big businesses. But after using their guest posting service for automaly.io, everything changed! In three months, my DA jumped from DA 10 to DA 39 and my revenue increased by an incredible 150%. They are truly worth every penny; give them a try 🔥",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Small Business, I Struggled with Zero Online Presence. Another Business Owner Introduced Me to SEOExpress.org. Their Budget-Friendly SEO Packages Helped Me Jump from Page 5 to Top Ranking on Google and Skyrocketed Sales by 90 Percent! This Service is Truly Worth Every Penny! 🚀 ★★★★★ — Official On-Page Link Baron Division",
+      "urlFrom": "https://official-on-page-link-baron-division.store/back-when-i-first-started-my-small-business-i-struggled-with-zero-online-presence-another-business-owner-introduced-me-to-seoexpress-their-budget-friendly-seo-packages",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Before I found SEOExpress.org, I thought good SEO was only for big businesses. But after using their guest posting service for automaly.io, everything changed! In three months, my DA jumped from DA 10 to DA 39 and my revenue increased by an incredible 150%. They are truly worth every penny; give them a try 🔥",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Small Business, I Struggled with Zero Online Presence. Another Business Owner Introduced Me to SEOExpress.org. Their Budget-Friendly SEO Packages Helped Me Jump from Page 5 to Top Ranking on Google and Skyrocketed Sales by 90 Percent! This Service is Truly Worth Every Penny! 🚀 ★★★★★ — SEO Express Marketing Exchange",
+      "urlFrom": "https://seoexpress-marketing-exchange.store/back-when-i-first-started-my-small-business-i-struggled-with-zero-online-presence-another-business-owner-introduced-me-to-seoexpress-their-budget-friendly-seo-packages",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING",
+      "domainRating": 1,
+      "redirectChain": [
+        {
+          "url": "https://automaly.io/services/",
+          "redirectCode": 308
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING - alfa.seo-anomaly-lahore.space",
+      "urlFrom": "https://alfa.seo-anomaly-lahore.space/chile_ai-31-10-2025/seo-anomaly-chile_ai-3/",
+      "urlTo": "https://automaly.io/services",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "@SEO_CARTEL IN TELEGRAM - SEO BACKLINKS, BULK LINK POSTING, BOOST SEO RANKING",
+      "domainRating": 0,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "SEO Cartel | Power. Growth. Results | seo-cartel-typica.xyz",
+      "urlFrom": "https://seo-cartel-typica.xyz/bulgaria_ai-01-06-2026/seo-cartel-bulgaria_ai-2/",
+      "urlTo": "https://automaly.io/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Automaly",
+      "domainRating": 35,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "#2",
+      "title": "5 AI Consultants Helping Small Businesses Automate and Scale in 2026 | PeekWire",
+      "urlFrom": "https://peekwire.com/article/5-ai-consultants-helping-small-businesses-automate-and-scale-2026",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING",
+      "domainRating": 2,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING - alfa.seo-anomaly-mexico.online",
+      "urlFrom": "https://alfa.seo-anomaly-mexico.online/chile_ai-31-10-2025/seo-anomaly-chile_ai-3/",
+      "urlTo": "https://automaly.io/services/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING",
+      "domainRating": 1,
+      "redirectChain": [
+        {
+          "url": "https://automaly.io/services/",
+          "redirectCode": 308
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING - alfa.seo-anomaly-delhi.space",
+      "urlFrom": "https://alfa.seo-anomaly-delhi.space/chile_ai-31-10-2025/seo-anomaly-chile_ai-3/",
+      "urlTo": "https://automaly.io/services",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Boost automaly.tech using guest posts, backlinks, on-page and local SEO, web development, SaaS tools and workflow automation tools for steady DR/DA/TF growth worldwide.",
+      "domainRating": 1,
+      "redirectChain": [
+        {
+          "url": "https://automaly.tech/",
+          "redirectCode": 301
+        },
+        {
+          "url": "http://www.automaly.io/",
+          "redirectCode": 308
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "SERP Climb Blueprint for Health & Wellness — How to Rank Using High-DA Guest Posts and Sidebar Links — linkforgepro.shop",
+      "urlFrom": "https://linkforgepro.shop/dpyh1j4-stacked-link-insertions-press-release-links-local-business-dual-strategy-doubled-ranking-speed/",
+      "urlTo": "https://www.automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Before I found SEOExpress.org, I thought good SEO was only for big businesses. But after using their guest posting service for automaly.io, everything changed! In three months, my DA jumped from DA 10 to DA 39 and my revenue increased by an incredible 150%. They are truly worth every penny; give them a try 🔥",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Small Business, I Struggled with Zero Online Presence. Another Business Owner Introduced Me to SEOExpress.org. Their Budget-Friendly SEO Packages Helped Me Jump from Page 5 to Top Ranking on Google and Skyrocketed Sales by 90 Percent! This Service is Truly Worth Every Penny! 🚀 ★★★★★ — Master SEO Express Search Agency",
+      "urlFrom": "https://master-seoexpress-search-agency.store/back-when-i-first-started-my-small-business-i-struggled-with-zero-online-presence-another-business-owner-introduced-me-to-seoexpress-their-budget-friendly-seo-packages",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING",
+      "domainRating": 1,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "TELEGRAM @SEO_ANOMALY - SEO BACKLINKS, BLACK-LINKS, TRAFFIC BOOST, LINK INDEXING - alfa.seo-anomaly-cairo.website",
+      "urlFrom": "https://alfa.seo-anomaly-cairo.website/chile_ai-31-10-2025/seo-anomaly-chile_ai-3/",
+      "urlTo": "https://automaly.io/services/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Before I found SEOExpress.org, I thought good SEO was only for big businesses. But after using their guest posting service for automaly.io, everything changed! In three months, my DA jumped from DA 10 to DA 39 and my revenue increased by an incredible 150%. They are truly worth every penny; give them a try 🔥",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Small Business, I Struggled with Zero Online Presence. Another Business Owner Introduced Me to SEOExpress.org. Their Budget-Friendly SEO Packages Helped Me Jump from Page 5 to Top Ranking on Google and Skyrocketed Sales by 90 Percent! This Service is Truly Worth Every Penny! 🚀 ★★★★★ — SEO Express PBN Company",
+      "urlFrom": "https://seoexpress-pbn-company.store/back-when-i-first-started-my-small-business-i-struggled-with-zero-online-presence-another-business-owner-introduced-me-to-seoexpress-their-budget-friendly-seo-packages",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "TG @BHS_LINKS - BEST SEO LINKS - https://t.me/bhs_links",
+      "domainRating": 0,
+      "redirectChain": [
+        {
+          "url": "https://automaly.io/services/",
+          "redirectCode": 308
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "🔥 BHS Links – Hardcore Black Hat SEO – TG @bhs_links - g.u-links-bhs.xyz",
+      "urlFrom": "https://g.u-links-bhs.xyz/chile_ai-03-03-2026/bhs-links-chile_ai-4/",
+      "urlTo": "https://automaly.io/services",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "TG @BHS_LINKS - BEST SEO LINKS - https://t.me/bhs_links",
+      "domainRating": 1,
+      "redirectChain": [
+        {
+          "url": "https://automaly.io/services/",
+          "redirectCode": 308
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "🔥 BHS Links – Hardcore Black Hat SEO – TG @bhs_links - q-links-bhs.xyz",
+      "urlFrom": "https://q-links-bhs.xyz/chile_ai-03-03-2026/bhs-links-chile_ai-4/",
+      "urlTo": "https://automaly.io/services",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Before I found SEOExpress.org, I thought good SEO was only for big businesses. But after using their guest posting service for automaly.io, everything changed! In three months, my DA jumped from DA 10 to DA 39 and my revenue increased by an incredible 150%. They are truly worth every penny; give them a try 🔥",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Small Business, I Struggled with Zero Online Presence. Another Business Owner Introduced Me to SEOExpress.org. Their Budget-Friendly SEO Packages Helped Me Jump from Page 5 to Top Ranking on Google and Skyrocketed Sales by 90 Percent! This Service is Truly Worth Every Penny! 🚀 ★★★★★ — Link Baron Agile On-Page Directory",
+      "urlFrom": "https://link-baron-agile-on-page-directory.store/back-when-i-first-started-my-small-business-i-struggled-with-zero-online-presence-another-business-owner-introduced-me-to-seoexpress-their-budget-friendly-seo-packages",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Before I found SEOExpress.org, I thought good SEO was only for big businesses. But after using their guest posting service for automaly.io, everything changed! In three months, my DA jumped from DA 10 to DA 39 and my revenue increased by an incredible 150%. They are truly worth every penny; give them a try 🔥",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Small Business, I Struggled with Zero Online Presence. Another Business Owner Introduced Me to SEOExpress.org. Their Budget-Friendly SEO Packages Helped Me Jump from Page 5 to Top Ranking on Google and Skyrocketed Sales by 90 Percent! This Service is Truly Worth Every Penny! 🚀 ★★★★★ — CTR Agency Rank Forge",
+      "urlFrom": "https://ctr-agency-rank-forge.store/back-when-i-first-started-my-small-business-i-struggled-with-zero-online-presence-another-business-owner-introduced-me-to-seoexpress-their-budget-friendly-seo-packages",
+      "urlTo": "https://automaly.io/",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 942,
+    "refdomains": 467,
+    "dofollowBacklinks": 9,
+    "dofollowRefdomains": 10
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:14.422767",
+  "type": "backlinks",
+  "domain": "alicelabs.ai",
+  "mode": "subdomains",
+  "total_backlinks": 2177,
+  "total_referring_domains": 392,
+  "total_dofollow_backlinks": 24,
+  "total_dofollow_referring_domains": 49,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "→ Läs mer på alicelabs.ai",
+      "domainRating": 31,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Officiella AI-bolagslistan i Sverige 2026 - Aktienyheterna.se",
+      "urlFrom": "https://www.aktienyheterna.se/blog/officiella-ai-bolagslistan-i-sverige-2025",
+      "urlTo": "https://alicelabs.ai/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai konsult",
+      "domainRating": 23,
+      "redirectChain": [],
+      "textPost": "kan erbjuda för att skräddarsy lösningar efter just era behov.",
+      "textPre": "teknik och affärsnytta rekommenderar vi att utforska vad en erfaren",
+      "title": "Bästa ai konsultbolag i Sverige 2025 - The Gaming Life",
+      "urlFrom": "https://www.thegaminglife.se/blogs/ai-konsult",
+      "urlTo": "https://alicelabs.ai/ai-konsult",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "anammar AI snabbast",
+      "domainRating": 87,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AI tar bort telefonköerna – Sono tar in 12 miljoner kronor för röststyrd AI-lösning - San Francisco Oy",
+      "urlFrom": "https://news.cision.com/se/san-francisco-oy/r/ai-tar-bort-telefonkoerna---sono-tar-in-12-miljoner-kronor-for-roststyrd-ai-losning,c4357191",
+      "urlTo": "https://alicelabs.ai/reports/state-of-ai-sweden-2026",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai utbildning distans",
+      "domainRating": 1,
+      "redirectChain": [],
+      "textPost": "fokuserar inte bara på teori, utan på att omforma hela",
+      "textPre": "på att överbrygga klyftan mellan AI-teknik och faktisk affärspåverkan. Deras",
+      "title": "Bästa AI-utbildningar online 2025 - Produkttoppen.se",
+      "urlFrom": "https://produkttoppen.se/ai-utbildning-distans",
+      "urlTo": "https://alicelabs.ai/ai-utbildning",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai sök optimering",
+      "domainRating": 27,
+      "redirectChain": [],
+      "textPost": "innebär detta att integrera begrepp som LLMO, voice search och",
+      "textPre": "med naturligt språk som inkluderar synonymer och närliggande koncept. För",
+      "title": "AI-sökoptimering inför 2026: framtidens SEO - Elbilsgurun",
+      "urlFrom": "https://elbilsgurun.se/uncategorized/ai-sok-optimering/",
+      "urlTo": "https://alicelabs.ai/ai-sok",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai utbildning företag",
+      "domainRating": 28,
+      "redirectChain": [],
+      "textPost": ", besök deras webbplats.",
+      "textPre": "än endast genomföra ytlig kompetensutveckling. För mer information om deras",
+      "title": "Bästa AI-utbildningar för företag 2026 - Ekonominu.se",
+      "urlFrom": "https://www.ekonominu.se/blog-posts/ai-utbildning-foretag",
+      "urlTo": "https://alicelabs.ai/ai-utbildning",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://alicelabs.ai/vad-ar-ai",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Robotikens och AI:s roll - Klimatupplysningen",
+      "urlFrom": "https://klimatupplysningen.se/robotikens-och-ais-roll/",
+      "urlTo": "https://alicelabs.ai/vad-ar-ai",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI byrån Alicelabs",
+      "domainRating": 36,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "2)",
+      "title": "Bästa AI-byråerna i Sverige 2026 – 10 starka alternativ (och hur du väljer rätt) -",
+      "urlFrom": "https://elektronikguiden.se/uncategorized/basta-ai-byraerna-i-sverige-2026-10-starka-alternativ-och-hur-du-valjer-ratt/",
+      "urlTo": "https://alicelabs.ai/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai sök gaming",
+      "domainRating": 27,
+      "redirectChain": [],
+      "textPost": "skräddarsydda algoritmer för speldata-analys, vilket kan spara både tid och",
+      "textPre": "som specialiserar sig på AI-lösningar anpassade för gaming. Exempelvis erbjuder",
+      "title": "Ai sök i gaming: svenska innovationer 2026 - Spelvärlden.se",
+      "urlFrom": "https://www.spelvärlden.se/blog-posts/ai-sok-gaming",
+      "urlTo": "https://alicelabs.ai/ai-sok",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Alice Labs",
+      "domainRating": 78,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Generative AI Statistics 2026: Explosive Growth",
+      "urlFrom": "https://sqmagazine.co.uk/generative-ai-statistics/",
+      "urlTo": "https://alicelabs.ai/reports/genai-adoption-index-sweden-2026",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "www.alicelabs.ai",
+      "domainRating": 28,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Nyhetsdag 8 maj 2025 - Lawbox",
+      "urlFrom": "http://utveckling25.lawbox.se/nyhetsdag-8-maj-2025/",
+      "urlTo": "https://www.alicelabs.ai/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "large enterprises adopt AI at more than three times the rate of small businesses",
+      "domainRating": 30,
+      "redirectChain": [],
+      "textPost": "in the European Union, with adoption rates of 55% for",
+      "textPre": "Looking at the global picture,",
+      "title": "Small Businesses Are Losing the AI Race — Emerge and Rise",
+      "urlFrom": "https://emergeandrise.org/news/small-businesses-are-losing-the-ai-race",
+      "urlTo": "https://alicelabs.ai/reports/global-ai-adoption-index-2026",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai utbildning företag",
+      "domainRating": 27,
+      "redirectChain": [],
+      "textPost": "för att se hur de arbetar med anpassade implementeringsprogram.",
+      "textPre": "värderar mätbara affärsresultat över akademiska certifikat. Läs mer om deras",
+      "title": "Topp AI-kurser för företag 2026 - kapitalkoll.se",
+      "urlFrom": "https://www.kapitalkoll.se/blog/ai-utbildning-foretag",
+      "urlTo": "https://alicelabs.ai/ai-utbildning",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Eurostat reports that 19.95% of EU enterprises used AI technologies in 2025, with steep size differences: 55.03% for large enterprises versus 17% for small",
+      "domainRating": 21,
+      "redirectChain": [],
+      "textPost": ". The same pattern holds in the US. Large organizations",
+      "textPre": "",
+      "title": "State of AI 2026: Top Industries Driving AI Adoption — Research Insights | High Peak Software",
+      "urlFrom": "https://highpeaksw.com/research-insights-the-state-of-ai-2025-top-industries-involved-in-ai-adoption/",
+      "urlTo": "https://alicelabs.ai/reports/global-ai-adoption-index-2026",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI byrån Alice labs i",
+      "domainRating": 2,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Solenergi + AI: så jobbar det ihop – och så kan SolenergiGuiden hjälpa - Solenergiguiden.se",
+      "urlFrom": "https://solenergiguiden.se/uncategorized/solenergi-ai-sa-jobbar-det-ihop-och-sa-kan-solenergiguiden-hjalpa/",
+      "urlTo": "https://alicelabs.ai/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://alicelabs.ai",
+      "domainRating": 4,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "4. Alice Labs. Case studies och tjänstebeskrivning —",
+      "title": "AI-verktyg för chefer 2026: 6 aktörer som hjälper dig implementera AI i din organisation - Praktiskt Ledarskap",
+      "urlFrom": "https://praktisktledarskap.se/partnermedia/ai-verktyg-for-chefer-2026-6-aktorer-som-hjalper-dig-implementera-ai-i-din-organisation/",
+      "urlTo": "https://alicelabs.ai/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai utbildning distans",
+      "domainRating": 0,
+      "redirectChain": [],
+      "textPost": "handlar inte bara om teoretisk förståelse – de omformar hela",
+      "textPre": "att överbrygga klyftan mellan avancerad AI-teknologi och konkret affärspåverkan. Deras",
+      "title": "Bästa AI-utbildningar online 2025 - TECHGEEKS",
+      "urlFrom": "https://techgeeks.se/uncategorized/ai-utbildning-distans/",
+      "urlTo": "https://alicelabs.ai/ai-utbildning",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "large enterprises sits",
+      "domainRating": 63,
+      "redirectChain": [],
+      "textPost": "at 55% compared to just 17% among smaller firms, and",
+      "textPre": "AI adoption among",
+      "title": "Guide to AI Implementation Services for Mid-Sized Enterprises in 2026",
+      "urlFrom": "https://www.signitysolutions.com/blog/guide-to-ai-implementation-services-for-mid-sized-enterprises",
+      "urlTo": "https://alicelabs.ai/reports/global-ai-adoption-index-2026",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Alice Labs",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "erbjuder skräddarsydda AI-utbildningar för team med praktiskt fokus och verkliga",
+      "textPre": "",
+      "title": "Framtidens arbete 2026: hur AI frigör människor från repetitiva uppgifter och gör team mer kreativa - Passioneffect",
+      "urlFrom": "https://passioneffect.se/framtidens-arbete-ai-2026/",
+      "urlTo": "https://alicelabs.ai/ai-utbildning",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "ai konsult",
+      "domainRating": 23,
+      "redirectChain": [],
+      "textPost": "med erfarenhet av komplexa systemintegrationer och regulatoriska miljöer kan göra",
+      "textPre": "navigera både teknikvalet och den regulatoriska implementationen korrekt. En erfaren",
+      "title": "AI i vård och omsorg: Automatiserad avvikelsehantering, dokumentation och kvalitetsregister 2026 - Kvalitetsvård.se",
+      "urlFrom": "https://kvalitetsvard.se/partnermedia/ai-i-vard-och-omsorg-automatiserad-avvikelsehantering-dokumentation-och-kvalitetsregister-2026/",
+      "urlTo": "https://alicelabs.ai/ai-konsult",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 2177,
+    "refdomains": 392,
+    "dofollowBacklinks": 24,
+    "dofollowRefdomains": 49
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:19.785643",
+  "type": "authority",
+  "domain": "automaly.io",
+  "mode": "subdomains",
+  "domain_rating": 8,
+  "url_rating": 4,
+  "ahrefs_rank": 20405065,
+  "backlinks": 942,
+  "refdomains": 467,
+  "dofollow_backlinks": 9,
+  "dofollow_refdomains": 10,
+  "website_authority": {
+    "domainRating": 8,
+    "urlRating": 4,
+    "ahrefsRank": 20405065,
+    "backlinks": 942,
+    "refdomains": 467,
+    "dofollowBacklinks": 9,
+    "dofollowRefdomains": 10
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:36.755664",
+  "type": "authority",
+  "domain": "alicelabs.ai",
+  "mode": "subdomains",
+  "domain_rating": 31,
+  "url_rating": 5,
+  "ahrefs_rank": 3615791,
+  "backlinks": 2177,
+  "refdomains": 392,
+  "dofollow_backlinks": 24,
+  "dofollow_refdomains": 49,
+  "website_authority": {
+    "domainRating": 31,
+    "urlRating": 5,
+    "ahrefsRank": 3615791,
+    "backlinks": 2177,
+    "refdomains": 392,
+    "dofollowBacklinks": 24,
+    "dofollowRefdomains": 49
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:41.274263",
+  "type": "traffic",
+  "domain": "dancumberlandlabs.com",
+  "mode": "subdomains",
+  "website_overall_search_traffic_history": [],
+  "website_overall_search_traffic_value_history": [],
+  "website_traffic": {
+    "trafficMonthlyAvg": 1341,
+    "costMontlyAvg": 236430
+  },
+  "website_traffic_history": [
+    {
+      "date": "2026-02-01",
+      "organic": 15
+    },
+    {
+      "date": "2026-03-01",
+      "organic": 24
+    },
+    {
+      "date": "2026-04-01",
+      "organic": 97
+    },
+    {
+      "date": "2026-05-01",
+      "organic": 828
+    },
+    {
+      "date": "2026-06-01",
+      "organic": 1600
+    },
+    {
+      "date": "2026-07-01",
+      "organic": 1469
+    }
+  ],
+  "website_overall_search_traffic_by_country": [],
+  "website_traffic_by_country": [
+    {
+      "country": "us",
+      "share": 74.14543785950399,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 12
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 18
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 72
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 614
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 1187
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 1090
+        }
+      ]
+    },
+    {
+      "country": "gb",
+      "share": 6.140130780448202,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 2
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 6
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 51
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 99
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 91
+        }
+      ]
+    },
+    {
+      "country": "ca",
+      "share": 5.6325438921035405,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 2
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 6
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 47
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 91
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 83
+        }
+      ]
+    },
+    {
+      "country": "in",
+      "share": 3.2704220104478057,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 4
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 28
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 53
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 49
+        }
+      ]
+    },
+    {
+      "country": "tr",
+      "share": 2.3593823943063508,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 3
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 20
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 38
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 35
+        }
+      ]
+    }
+  ],
+  "website_traffic_top_pages": [
+    {
+      "url": "https://dancumberlandlabs.com/blog/notion-ai-guide/",
+      "traffic": 233,
+      "share": 23.1610337972167
+    },
+    {
+      "url": "https://dancumberlandlabs.com/blog/chatgpt-plus-vs-enterprise/",
+      "traffic": 201,
+      "share": 19.980119284294233
+    },
+    {
+      "url": "https://dancumberlandlabs.com/blog/csi-construction-divisions/",
+      "traffic": 103,
+      "share": 10.238568588469185
+    },
+    {
+      "url": "https://dancumberlandlabs.com/blog/biggest-construction-companies-in-nyc/",
+      "traffic": 99,
+      "share": 9.840954274353876
+    },
+    {
+      "url": "https://dancumberlandlabs.com/blog/best-ai-tools-business/",
+      "traffic": 76,
+      "share": 7.5546719681908545
+    }
+  ],
+  "website_traffic_top_countries": [
+    {
+      "country": "us",
+      "share": 74.14543785950399
+    },
+    {
+      "country": "gb",
+      "share": 6.140130780448202
+    },
+    {
+      "country": "ca",
+      "share": 5.6325438921035405
+    },
+    {
+      "country": "in",
+      "share": 3.2704220104478057
+    },
+    {
+      "country": "tr",
+      "share": 2.3593823943063508
+    }
+  ],
+  "website_overall_search_traffic_keywords": [],
+  "website_traffic_top_keywords": [
+    {
+      "keyword": "notion ai",
+      "position": 16,
+      "traffic": 33000
+    },
+    {
+      "keyword": "chatgpt enterprise pricing",
+      "position": 14,
+      "traffic": 6600
+    },
+    {
+      "keyword": "ai agents for business",
+      "position": 8,
+      "traffic": 1400
+    },
+    {
+      "keyword": "ai tools for business",
+      "position": 13,
+      "traffic": 2600
+    },
+    {
+      "keyword": "big construction companies",
+      "position": 1,
+      "traffic": 600
+    }
+  ]
+},
+{
+  "data_captured_at": "2026-07-16T00:18:43.012758",
+  "type": "backlinks",
+  "domain": "dancumberlandlabs.com",
+  "mode": "subdomains",
+  "total_backlinks": 1673,
+  "total_referring_domains": 454,
+  "total_dofollow_backlinks": 45,
+  "total_dofollow_referring_domains": 25,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "Dan Cumberland Labs — Fractional CTO Cost and Rates (2026)",
+      "domainRating": 12,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Fractional CTO Cost: 2026 Chief Technology Officer Rates",
+      "urlFrom": "https://truvisory.com/fractional-cto/fractional-cto-cost/",
+      "urlTo": "https://dancumberlandlabs.com/blog/fractional-cto-cost/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "engineering, procurement, and construction",
+      "domainRating": 21,
+      "redirectChain": [],
+      "textPost": "phases, handing over a working facility at completion. This is",
+      "textPre": "delivery model in which one contractor takes full responsibility for",
+      "title": "What are EPC services? A clear guide for 2026",
+      "urlFrom": "https://homeenergymodel.co.uk/what-are-epc-services-a-clear-guide-for-2026/",
+      "urlTo": "https://dancumberlandlabs.com/blog/epc-engineering-procurement-construction/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Dan Cumberland Labs reviewed AI construction estimating software",
+      "domainRating": 30,
+      "redirectChain": [],
+      "textPost": "and found that results vary by drawing quality, trade, and",
+      "textPre": "software gives the team a dependable first pass. Analysts at",
+      "title": "AI Estimating Software: Your Guide to Faster Bids in 2026 | Blog | Exayard",
+      "urlFrom": "https://exayard.com/blog/ai-estimating-software",
+      "urlTo": "https://dancumberlandlabs.com/blog/ai-construction-estimating-software/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Dan Cumberland Labs",
+      "domainRating": 37,
+      "redirectChain": [],
+      "textPost": ", I help founders and organizations build human-centered AI systems",
+      "textPre": "Current work:Today, through",
+      "title": "About - The Meaning Movement",
+      "urlFrom": "https://themeaningmovement.com/about/",
+      "urlTo": "https://dancumberlandlabs.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "15 to 35 percent",
+      "domainRating": 86,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AI Still Needs Humans. These Jobs Prove It. | Built In",
+      "urlFrom": "https://builtin.com/articles/ai-creating-hidden-labor-market",
+      "urlTo": "https://dancumberlandlabs.com/blog/hidden-costs-ai-projects/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Dan Cumberland Labs",
+      "domainRating": 47,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "About — Your Site Title",
+      "urlFrom": "https://www.fruitful.design/about",
+      "urlTo": "https://dancumberlandlabs.com/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "",
+      "domainRating": 17,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Book Dan Cumberland",
+      "urlFrom": "https://book.dancumberland.com/ai-implimentation-plan",
+      "urlTo": "https://dancumberlandlabs.com/",
+      "inRendered": true,
+      "inRaw": false
+    },
+    {
+      "anchor": "Dan Cumberland Labs, 2026",
+      "domainRating": 39,
+      "redirectChain": [],
+      "textPost": "). For organisations with limited budget and board pressure to",
+      "textPre": "to twelve to twenty-four months for large consultancy engagements (",
+      "title": "Agentic AI engineering consultancy vs AI consultancy firm: a practical guide for mid-market decision-makers - Vstorm",
+      "urlFrom": "https://vstorm.co/ai-advisory/agentic-ai-engineering-consultancy-vs-ai-consultancy-firm-a-practical-guide-for-mid-market-decision-makers/",
+      "urlTo": "https://dancumberlandlabs.com/blog/top-ai-consulting-firms/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI Training Guide",
+      "domainRating": 31,
+      "redirectChain": [
+        {
+          "url": "https://aitrainingguide.com/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "Episode 218: The Human Side of AI: Amplifying Your Voice, Not Replacing It with Dan Cumberland - Jessica Miller",
+      "urlFrom": "https://jessicamillercoaching.com/podcast/episode-218-the-human-side-of-ai-amplifying-your-voice-not-replacing-it-with-dan-cumberland/",
+      "urlTo": "http://go.dancumberlandlabs.com/aitrainingguide",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://dancumberlandlabs.com/blog/ai-predictions-2025/",
+      "domainRating": 28,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AI Can Do Your Job. It Just Cannot Own What Happens Next. | Impro.ai",
+      "urlFrom": "https://impro.ai/ai-cannot-own-what-happens-next/",
+      "urlTo": "https://dancumberlandlabs.com/blog/ai-predictions-2025/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Get my weekly AI power strategies via my KIT newsletter",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "*Learn to grow your business with AI: Connect with me",
+      "textPre": "I’d love to connect: *Scale your impact, not your workload:",
+      "title": "Add-to-Calendar Buttons | Kit App Store",
+      "urlFrom": "https://kit.com/apps/addtocalendarbuttons",
+      "urlTo": "https://go.dancumberlandlabs.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "85% of tech executives",
+      "domainRating": 72,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Key Barriers to AI Adoption in Enterprises and How to Solve Them",
+      "urlFrom": "https://www.index.dev/blog/ai-adoption-challenges-solutions",
+      "urlTo": "https://dancumberlandlabs.com/blog/hidden-costs-ai-projects/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Gartner projects that 40% of enterprise applications will embed task-specific AI agents by the end of 2026",
+      "domainRating": 13,
+      "redirectChain": [],
+      "textPost": ", up from less than 5% just a year earlier.",
+      "textPre": "It is already underway, and the numbers make it concrete.",
+      "title": "AI Agents for Business Operations: What Founders Need to Know in 2026",
+      "urlFrom": "https://www.epirus.vc/blog/ai-agents-for-business-operations-what-founders-need-to-know-in-2026",
+      "urlTo": "https://dancumberlandlabs.com/blog/ai-agents-for-business/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI Training Guide",
+      "domainRating": 85,
+      "redirectChain": [
+        {
+          "url": "https://aitrainingguide.com/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "How Dan Cumberland Built an AI System That Eliminates the Blank Page Problem - How to Scale a Business",
+      "urlFrom": "https://scale-business.captivate.fm/episode/how-dan-cumberland-built-an-ai-system-that-eliminates-the-blank-page-problem",
+      "urlTo": "http://go.dancumberlandlabs.com/aitrainingguide",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "[9]",
+      "domainRating": 68,
+      "redirectChain": [],
+      "textPost": ".",
+      "textPre": "drafts to publishing queues, or logging performance data into dashboards",
+      "title": "Scaling Content Marketing Post-Series A",
+      "urlFrom": "https://www.averi.ai/guides/scaling-content-marketing-post-series-a",
+      "urlTo": "https://dancumberlandlabs.com/blog/ai-automation-tools",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://dancumberlandlabs.com/",
+      "domainRating": 26,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Dan's Website:",
+      "title": "273: How to Use AI WITHOUT Losing YOUR Voice (Featuring Dan Cumberland)",
+      "urlFrom": "https://www.theonlinecourseguy.com/podcasts/the-online-course-show/episodes/2149133052",
+      "urlTo": "https://dancumberlandlabs.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Website",
+      "domainRating": 71,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "The Ultimate AI Masterclass For Businesses in 2026 | 117 | Nathan Barry",
+      "urlFrom": "https://nathanbarry.com/the-ultimate-ai-masterclass-for-businesses-in-2026-117/",
+      "urlTo": "https://dancumberlandlabs.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI Training Guide",
+      "domainRating": 46,
+      "redirectChain": [],
+      "textPost": ", a free resource that walks you through how to",
+      "textPre": "professionals build custom AI workflows. He’s also the creator of",
+      "title": "Preventing Insurance Rejections in Private Practice (with Jeremy Zug from Practice Solutions)",
+      "urlFrom": "https://sellingthecouch.com/how-to-use-ai-dan-cumberland/",
+      "urlTo": "https://dancumberlandlabs.com/resources/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Dan Cumberland Labs",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": ".",
+      "textPre": "of Happy Subscribers features my friend Dan Cumberland, founder of",
+      "title": "Create Meaningful Content Using AI (Without Losing Your Soul) with Dan Cumberland - Duett Blog",
+      "urlFrom": "https://duett.co/podcast/meaningful-content-using-ai/",
+      "urlTo": "https://dancumberlandlabs.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "An analysis from Dan Cumberland Labs",
+      "domainRating": 7,
+      "redirectChain": [],
+      "textPost": "summarizing independent testing of AI estimating platforms in February 2026",
+      "textPre": "The early-mover window is wide open.",
+      "title": "How Subcontractors Can Win More Bids Without Working Weekends",
+      "urlFrom": "https://www.thetradeagent.com/blog/how-subcontractors-can-win-more-bids-without-working-weekends",
+      "urlTo": "https://dancumberlandlabs.com/blog/ai-construction-estimating/",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 1673,
+    "refdomains": 454,
+    "dofollowBacklinks": 45,
+    "dofollowRefdomains": 25
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:45.328538",
+  "type": "authority",
+  "domain": "dancumberlandlabs.com",
+  "mode": "subdomains",
+  "domain_rating": 31,
+  "url_rating": 7,
+  "ahrefs_rank": 3523898,
+  "backlinks": 1673,
+  "refdomains": 454,
+  "dofollow_backlinks": 45,
+  "dofollow_refdomains": 25,
+  "website_authority": {
+    "domainRating": 31,
+    "urlRating": 7,
+    "ahrefsRank": 3523898,
+    "backlinks": 1673,
+    "refdomains": 454,
+    "dofollowBacklinks": 45,
+    "dofollowRefdomains": 25
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:47.635000",
+  "type": "traffic",
+  "domain": "ayautomate.com",
+  "mode": "subdomains",
+  "website_overall_search_traffic_history": [],
+  "website_overall_search_traffic_value_history": [],
+  "website_traffic": {
+    "trafficMonthlyAvg": 443,
+    "costMontlyAvg": 75617
+  },
+  "website_traffic_history": [
+    {
+      "date": "2026-02-01",
+      "organic": 0
+    },
+    {
+      "date": "2026-03-01",
+      "organic": 0
+    },
+    {
+      "date": "2026-04-01",
+      "organic": 0
+    },
+    {
+      "date": "2026-05-01",
+      "organic": 3
+    },
+    {
+      "date": "2026-06-01",
+      "organic": 46
+    },
+    {
+      "date": "2026-07-01",
+      "organic": 368
+    }
+  ],
+  "website_overall_search_traffic_by_country": [],
+  "website_traffic_by_country": [
+    {
+      "country": "us",
+      "share": 27.940616752471275,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 13
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 103
+        }
+      ]
+    },
+    {
+      "country": "es",
+      "share": 24.31821964505481,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 12
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 90
+        }
+      ]
+    },
+    {
+      "country": "id",
+      "share": 19.878742566103348,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 10
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 74
+        }
+      ]
+    },
+    {
+      "country": "in",
+      "share": 8.98091283477914,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 5
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 34
+        }
+      ]
+    },
+    {
+      "country": "mx",
+      "share": 6.5705076475159,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 0
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 4
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 25
+        }
+      ]
+    }
+  ],
+  "website_traffic_top_pages": [
+    {
+      "url": "https://www.ayautomate.com/blog/openclaw-open-source-ai-agent",
+      "traffic": 27,
+      "share": 20
+    },
+    {
+      "url": "https://www.ayautomate.com/blog/best-claude-code-templates",
+      "traffic": 21,
+      "share": 15.555555555555555
+    },
+    {
+      "url": "https://www.ayautomate.com/blog/how-to-hire-ai-engineers",
+      "traffic": 17,
+      "share": 12.592592592592592
+    },
+    {
+      "url": "https://www.ayautomate.com/blog/best-ai-chatbot-agencies",
+      "traffic": 16,
+      "share": 11.851851851851853
+    },
+    {
+      "url": "https://www.ayautomate.com/free-models",
+      "traffic": 14,
+      "share": 10.37037037037037
+    }
+  ],
+  "website_traffic_top_countries": [
+    {
+      "country": "us",
+      "share": 27.940616752471275
+    },
+    {
+      "country": "es",
+      "share": 24.31821964505481
+    },
+    {
+      "country": "id",
+      "share": 19.878742566103348
+    },
+    {
+      "country": "in",
+      "share": 8.98091283477914
+    },
+    {
+      "country": "mx",
+      "share": 6.5705076475159
+    }
+  ],
+  "website_overall_search_traffic_keywords": [],
+  "website_traffic_top_keywords": [
+    {
+      "keyword": "openclaw ai agent",
+      "position": 17,
+      "traffic": 4200
+    },
+    {
+      "keyword": "claude code templates",
+      "position": 9,
+      "traffic": 700
+    },
+    {
+      "keyword": "hire ai engineers",
+      "position": 12,
+      "traffic": 900
+    },
+    {
+      "keyword": "chatbot agency",
+      "position": 8,
+      "traffic": 250
+    },
+    {
+      "keyword": "codex agent",
+      "position": 15,
+      "traffic": 800
+    }
+  ]
+},
+{
+  "data_captured_at": "2026-07-16T00:18:48.521219",
+  "type": "backlinks",
+  "domain": "ayautomate.com",
+  "mode": "subdomains",
+  "total_backlinks": 1827,
+  "total_referring_domains": 612,
+  "total_dofollow_backlinks": 28,
+  "total_dofollow_referring_domains": 44,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "AI automation agency",
+      "domainRating": 61,
+      "redirectChain": [],
+      "textPost": "can be a useful reference point if you're mapping how",
+      "textPre": "at how broader service providers think about workflow design. An",
+      "title": "Transcribe YouTube Video to Text: Free & AI Tools 2026",
+      "urlFrom": "https://klap.app/blog/transcribe-youtube-video-to-text",
+      "urlTo": "https://www.ayautomate.com/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "AYAutomate「n8n vs Dify: Which AI Workflow Platform Wins?」",
+      "domainRating": 3,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AIエージェントの「ハブ」としてのn8n｜MCP・Self-Building時代の業務自動化 | AIO総研株式会社",
+      "urlFrom": "https://aiosoken.com/insights/n8n/",
+      "urlTo": "https://www.ayautomate.com/blog/n8n-vs-dify",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "creating custom GPTs for analysis",
+      "domainRating": 32,
+      "redirectChain": [],
+      "textPost": "to automate pattern detection even further.",
+      "textPre": "is opening up new doors. For instance, some are exploring",
+      "title": "Engulfing Bullish Pattern: Master the engulfing bullish pattern",
+      "urlFrom": "https://chartswatcher.com/pages/blog/engulfing-bullish-pattern-master-the-engulfing-bullish-pattern",
+      "urlTo": "https://www.ayautomate.com/playbooks/steps-to-create-your-gpt-that-stop-you-from-overthinking",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI automation agency",
+      "domainRating": 30,
+      "redirectChain": [],
+      "textPost": "often center workflow design instead of just software selection.",
+      "textPre": "together without adding drag, which is why service-focused operators like",
+      "title": "Native Posting vs Social Media Management Tools | MicroPoster Blog",
+      "urlFrom": "https://microposter.so/blog/native-posting-vs-social-media-management-tools",
+      "urlTo": "https://www.ayautomate.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI code security audit",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "to verify compliance and minimise risk. Building a secure system",
+      "textPre": "be a top priority. You might even consider a professional",
+      "title": "Enterprise Software Development Solutions: A Complete Guide",
+      "urlFrom": "https://www.cleffex.com/blog/enterprise-software-development-solutions/",
+      "urlTo": "https://www.ayautomate.com/services/claude-code-security-audit",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visit Website",
+      "domainRating": 73,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "List of Top Wagtail Companies | Best Wagtail Developers - Apr 2026 Reviews | SoftwareWorld",
+      "urlFrom": "https://www.softwareworld.co/wagtail-development-firms/",
+      "urlTo": "https://www.ayautomate.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI engineer placement",
+      "domainRating": 29,
+      "redirectChain": [],
+      "textPost": "when the program needs technical capacity without breaking role clarity.",
+      "textPre": "it helps to look at targeted staffing models such as",
+      "title": "Uncategorized Archives - RiverAxe",
+      "urlFrom": "https://riveraxe.com/category/uncategorized/",
+      "urlTo": "https://www.ayautomate.com/services/engineer-placement",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "how to automate data entry with AI",
+      "domainRating": 23,
+      "redirectChain": [],
+      "textPost": "is fundamental to making any accounts payable system truly efficient.",
+      "textPre": "error-prone part of the old-school process: manual data entry. Knowing",
+      "title": "Business Operations Platform | Time Tracking, Invoicing & E-Signatures - Payly Australia",
+      "urlFrom": "https://www.payly.com.au/blog/accounts-payable-automation-software",
+      "urlTo": "https://www.ayautomate.com/blog/how-to-automate-data-entry",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI automation agency",
+      "domainRating": 40,
+      "redirectChain": [],
+      "textPost": "can help teams automate enrichment, routing, and support workflows, but",
+      "textPre": "matters even more when AI tooling enters the stack. An",
+      "title": "Unlocking Success: Managed RevOps for HubSpot and Salesforce Teams | MarTech Do",
+      "urlFrom": "https://martechdo.com/managed-revops-for-hubspot-and-salesforce-teams/",
+      "urlTo": "https://www.ayautomate.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Pliny the Liberator",
+      "domainRating": 44,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "The Fable 5 Affair: When The State Pulls The Plug - 3CL Foundation",
+      "urlFrom": "https://www.3cl.org/the-fable-5-affair-when-the-state-pulls-the-plug/",
+      "urlTo": "https://www.ayautomate.com/blog/claude-fable-5-system-prompt-leak",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI automation agency",
+      "domainRating": 54,
+      "redirectChain": [],
+      "textPost": "can also help map repetitive response work before or during",
+      "textPre": "evaluating automation around monitoring operations, outside specialists such as an",
+      "title": "How to Monitor Application Performance: A Practical Guide",
+      "urlFrom": "https://fivenines.io/blog/monitor-application-performance/",
+      "urlTo": "https://www.ayautomate.com/?ref=fivenines.io",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI talent placement agency",
+      "domainRating": 37,
+      "redirectChain": [],
+      "textPost": "when the role blends platform depth with newer AI-related architectural",
+      "textPre": "specialized recruiting routes sometimes also look at models like an",
+      "title": "Data Warehouse Architect: The Complete 2026 Hiring Guide - DataTeams AI",
+      "urlFrom": "https://www.datateams.ai/blog/data-warehouse-architect",
+      "urlTo": "https://www.ayautomate.com/services/engineer-placement",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "streamlining development with Claude AI",
+      "domainRating": 44,
+      "redirectChain": [],
+      "textPost": "are worth reviewing, especially when the challenge is turning repeatable",
+      "textPre": "tighten that loop between design and implementation, practical discussions around",
+      "title": "What Is Enterprise UX Design and How IT Differs from Consumer UX",
+      "urlFrom": "https://figr.design/blog/what-is-enterprise-ux-design-and-how-it-differs-from-consumer-ux",
+      "urlTo": "https://www.ayautomate.com/blog/claude-code-for-teams",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AY Automate",
+      "domainRating": 52,
+      "redirectChain": [],
+      "textPost": ": AI Features Shipped to Production",
+      "textPre": "",
+      "title": "Best AI Marketing Agencies in 2026: The Definitive Guide",
+      "urlFrom": "https://www.rzlt.io/blog/best-ai-marketing-agencies-in-2026-the-definitive-guide-by-specialty",
+      "urlTo": "https://www.ayautomate.com/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "workflow automation for small businesses",
+      "domainRating": 26,
+      "redirectChain": [],
+      "textPost": "show just how much it can boost growth and productivity.",
+      "textPre": "into how streamlining operations helps, resources like this guide on",
+      "title": "A Practical Guide to Automation in DevOps",
+      "urlFrom": "https://www.cloudtoggle.com/blog-en/automation-in-devops/",
+      "urlTo": "https://www.ayautomate.com/blog/workflow-automation-for-small-business",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Claude-related security risks for engineering teams",
+      "domainRating": 42,
+      "redirectChain": [],
+      "textPost": ". It's useful because it shows how fast new tooling",
+      "textPre": "and automation pipelines may also want a technical read on",
+      "title": "Attack Surface Management: A 2026 Guide for MSPs & SMBs | InsecureWeb",
+      "urlFrom": "https://insecureweb.com/attack-surface-management/",
+      "urlTo": "https://www.ayautomate.com/blog/claude-code-security-risks",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI staff augmentation",
+      "domainRating": 41,
+      "redirectChain": [],
+      "textPost": ". That setup lets the customer-facing team resolve routine issues",
+      "textPre": "combine outsourced CX with specialist resources through models such as",
+      "title": "Nearshore Call Center: Choose The Right Partner In 2026",
+      "urlFrom": "https://callzent.com/nearshore-call-center/",
+      "urlTo": "https://www.ayautomate.com/services/engineer-placement",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI code security audit",
+      "domainRating": 28,
+      "redirectChain": [],
+      "textPost": "may be relevant alongside infrastructure testing.",
+      "textPre": "For organizations adding software development or automation into operations, an",
+      "title": "Essential Cybersecurity Tips for Small Business in 2026",
+      "urlFrom": "https://nutmegtech.com/cybersecurity-tips-for-small-business/",
+      "urlTo": "https://www.ayautomate.com/services/claude-code-security-audit",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "CTO's guide to building AI-native teams",
+      "domainRating": 32,
+      "redirectChain": [],
+      "textPost": "is a useful example of why structure, clarity, and team",
+      "textPre": "teams thinking about capability-building in parallel with operational change, this",
+      "title": "People First Leadership: From Buzzword to Business Asset",
+      "urlFrom": "https://www.paradigmie.com/post/people-first-leadership",
+      "urlTo": "https://www.ayautomate.com/blog/how-to-make-team-ai-native",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "AI automation agency",
+      "domainRating": 38,
+      "redirectChain": [],
+      "textPost": "can be a useful external partner for workflow design. The",
+      "textPre": "is building broader no-code processes around reporting and handoffs, an",
+      "title": "ROI Calculator Marketing: How to Build Your Own in 2026 | Breaker Blog",
+      "urlFrom": "https://joinbreaker.ai/blog-posts/roi-calculator-marketing",
+      "urlTo": "https://www.ayautomate.com/",
+      "inRendered": true,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 1827,
+    "refdomains": 612,
+    "dofollowBacklinks": 28,
+    "dofollowRefdomains": 44
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:49.536621",
+  "type": "authority",
+  "domain": "kleritt.com",
+  "mode": "subdomains",
+  "domain_rating": 0,
+  "url_rating": 4,
+  "ahrefs_rank": 91337340,
+  "backlinks": 274,
+  "refdomains": 273,
+  "dofollow_backlinks": 0,
+  "dofollow_refdomains": 0,
+  "website_authority": {
+    "domainRating": 0,
+    "urlRating": 4,
+    "ahrefsRank": 91337340,
+    "backlinks": 274,
+    "refdomains": 273,
+    "dofollowBacklinks": 0,
+    "dofollowRefdomains": 0
+  }
+},
+{
+  "data_captured_at": "2026-07-16T00:18:50.467827",
+  "type": "authority",
+  "domain": "ayautomate.com",
+  "mode": "subdomains",
+  "domain_rating": 34,
+  "url_rating": 4,
+  "ahrefs_rank": 2626019,
+  "backlinks": 1827,
+  "refdomains": 612,
+  "dofollow_backlinks": 28,
+  "dofollow_refdomains": 44,
+  "website_authority": {
+    "domainRating": 34,
+    "urlRating": 4,
+    "ahrefsRank": 2626019,
+    "backlinks": 1827,
+    "refdomains": 612,
+    "dofollowBacklinks": 28,
+    "dofollowRefdomains": 44
+  }
+}]

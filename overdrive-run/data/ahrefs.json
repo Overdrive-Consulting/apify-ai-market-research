@@ -1,0 +1,2573 @@
+[{
+  "data_captured_at": "2026-07-15T22:47:05.458827",
+  "type": "authority",
+  "domain": "enteroverdrive.com",
+  "mode": "subdomains",
+  "domain_rating": 25,
+  "url_rating": 7,
+  "ahrefs_rank": 5998733,
+  "backlinks": 38522,
+  "refdomains": 324,
+  "dofollow_backlinks": 99,
+  "dofollow_refdomains": 13,
+  "website_authority": {
+    "domainRating": 25,
+    "urlRating": 7,
+    "ahrefsRank": 5998733,
+    "backlinks": 38522,
+    "refdomains": 324,
+    "dofollowBacklinks": 99,
+    "dofollowRefdomains": 13
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:06.496327",
+  "type": "backlinks",
+  "domain": "enteroverdrive.com",
+  "mode": "subdomains",
+  "total_backlinks": 38522,
+  "total_referring_domains": 324,
+  "total_dofollow_backlinks": 99,
+  "total_dofollow_referring_domains": 13,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "Built by Overdrive",
+      "domainRating": 0,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "TELEO Capital | Capital Atlas",
+      "urlFrom": "https://capitalatlas.ai/funds/352756",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Contact",
+      "domainRating": 74,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Relevance AI Partners - Find Expert AI Implementation Partners",
+      "urlFrom": "https://partners.relevanceai.com/",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": true,
+      "inRaw": false
+    },
+    {
+      "anchor": "Overdrive Consulting Inc.",
+      "domainRating": 53,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Members & supporters - Coalition for Sustainable AI",
+      "urlFrom": "https://www.sustainableaicoalition.org/members-and-supporters/",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Overdrive",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Co-hosted with Leadspicker &",
+      "title": "Apify Roadshow: Building GTM AI Agents @ Web Summit · Luma",
+      "urlFrom": "https://luma.com/n7fn7b0z",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Overdrive",
+      "domainRating": 72,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Managing Partner and CEO,",
+      "title": "The 2026 BCBusiness 30 Under 30 Winners",
+      "urlFrom": "https://bcbusiness.ca/business/general/bcbusiness-30-under-30-class-of-2026/",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Overdrive",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AITX Community Weekly: Texas Takes the Lead in AI Innovation",
+      "urlFrom": "https://aitx.beehiiv.com/p/aitx-community-weekly-texas-takes-the-lead-in-ai-innovation",
+      "urlTo": "https://www.enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://www.enteroverdrive.com/post/revolutionizing-content-moderation-ai-with-user-generated-content-platforms",
+      "domainRating": 44,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Content Moderation: AI with User-Generated Content Platforms. Overdrive AI Automation.",
+      "title": "用戶生成內容 (UGC) 與 SEO 的終極指南：2026年趨勢解析與實戰策略",
+      "urlFrom": "https://i539.tw/the-ultimate-guide-to-user-generated-content-ugc-and-seo/",
+      "urlTo": "https://www.enteroverdrive.com/post/revolutionizing-content-moderation-ai-with-user-generated-content-platforms",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Trusted Dofollow Team SEO Express",
+      "urlFrom": "https://trusted-dofollow-team-seoexpress.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Exclusive Webpage Center SEO Express",
+      "urlFrom": "https://exclusive-webpage-center-seoexpress.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Simply Web Shop",
+      "urlFrom": "https://simplywebshop.shop/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO Express Off Page Solutions",
+      "urlFrom": "https://seoexpress-off-page-solutions.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "enteroverdrive.com",
+      "domainRating": 7,
+      "redirectChain": [],
+      "textPost": "Other Pages",
+      "textPre": "",
+      "title": "Addurl.in",
+      "urlFrom": "https://www.addurl.in/domains/90149/5f62e6deae1b8ee2ca971bff79d5810b/",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Rank enteroverdrive.com higher with premium guest posts, high-quality backlinks, on-page SEO, local SEO, web development, SaaS tools and automation tools — steady DR/DA/TF growth with editorial standards.",
+      "domainRating": 1,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "How to Build an Unstoppable Local Business SERP Presence Using Authority Link Packages, Press Release Links, and Traffic — Full Playbook — seooutlet.shop",
+      "urlFrom": "https://seooutlet.shop/qj7wvtu-120-day-serp-climb-fintech-combined-sidebar-links-niche-edits-position1/",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Master Rank Forge PBN League",
+      "urlFrom": "https://master-rank-forge-pbn-league.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 42,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO High Ranking",
+      "urlFrom": "https://seo-high-ranking.shop/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Rank enteroverdrive.com higher with premium guest posts, high-quality backlinks, on-page SEO, local SEO, web development, SaaS tools and automation tools — steady DR/DA/TF growth with editorial standards.",
+      "domainRating": 1,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "How to Build an Unstoppable Local Business SERP Presence Using Authority Link Packages, Press Release Links, and Traffic — Full Playbook — seogo.shop",
+      "urlFrom": "https://seogo.shop/qj7wvtu-120-day-serp-climb-fintech-combined-sidebar-links-niche-edits-position1/",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 23,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO Express",
+      "urlFrom": "https://editorial-link-link-building-and-organic-traffic-hub.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — Master Off Page SEO Express Directory",
+      "urlFrom": "https://master-off-page-seoexpress-directory.store/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "enteroverdrive.com",
+      "domainRating": 4,
+      "redirectChain": [],
+      "textPost": "enterovet.com enterovidabienestar.com",
+      "textPre": "enteroutside.com enterova.com",
+      "title": "Where to buy 🚀 aged domains and backlinks 🔥 from www.domainsc.com | 1486-5825",
+      "urlFrom": "https://www.domainsc.com/page-148d658255da886aeadab29011197f34.html",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "A friend told me about how well his site performed thanks to SEOExpress.org—it left me intrigued but skeptical at first regarding affordable SEO options like theirs for enteroverdrive.com. However, after signing up for keyword research services tailored specifically toward e-commerce businesses like mine? Well wow—the sales doubled within three short months as we targeted the right phrases ...",
+      "domainRating": 34,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Back When I First Started My Local Coffee Shop Online, I Had Zero Organic Search Traffic and a Limited Budget for Marketing. SEOExpress.org Provided Budget-Friendly Citations and Location-Based SEO Services. Within Two Months, My Google Ranking Reached Page One, and Customer Visits Increased Remarkably. Best Choice Ever! ★★★★★ 🚀 — SEO Ranking High",
+      "urlFrom": "https://seorankinghigh.shop/back-when-i-first-started-my-local-coffee-shop-online-i-had-zero-organic-search-traffic-and-little-budget-for-expensive-marketing-seoexpress-com-offered-budget-friendly-citations-and",
+      "urlTo": "https://enteroverdrive.com/",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 38522,
+    "refdomains": 324,
+    "dofollowBacklinks": 99,
+    "dofollowRefdomains": 13
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:07.387498",
+  "type": "backlinks",
+  "domain": "carta.com",
+  "mode": "subdomains",
+  "total_backlinks": 255532,
+  "total_referring_domains": 9840,
+  "total_dofollow_backlinks": 90,
+  "total_dofollow_referring_domains": 76,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "State of Private Markets 2025 in Review",
+      "domainRating": 92,
+      "redirectChain": [],
+      "textPost": ".\"",
+      "textPre": "Carta. \"",
+      "title": "What Is Series Funding A, B, and C?",
+      "urlFrom": "https://www.investopedia.com/articles/personal-finance/102015/series-b-c-funding-what-it-all-means-and-how-it-works.asp",
+      "urlTo": "https://carta.com/data/state-of-private-markets-q4-2025-full-report/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "fintech startups raised $3.8 billion",
+      "domainRating": 90,
+      "redirectChain": [],
+      "textPost": ". As the world’s second largest fintech hub , New",
+      "textPre": "In the first nine months of 2024, New York",
+      "title": "Top Web Development Companies In New York | 2026",
+      "urlFrom": "https://www.designrush.com/agency/web-development-companies/new-york",
+      "urlTo": "https://carta.com/data/industry-spotlight-fintech-2024/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "investor login",
+      "domainRating": 53,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "M13 | We're brighter together",
+      "urlFrom": "https://www.m13.co/",
+      "urlTo": "https://login.app.carta.com/credentials/login/?app_id=52bb23aa-5b01-4250-9a1f-037ffd754470&next_url=https%3A//app.carta.com/accounts/login/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visit Trust Center",
+      "domainRating": 74,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AI Customer Security Review Platform | Conveyor",
+      "urlFrom": "https://www.conveyor.com/",
+      "urlTo": "https://trust.carta.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "carta.com",
+      "domainRating": 78,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Carta for Startups: The Ultimate Equity Management Platform",
+      "urlFrom": "https://mercury.com/raise/software-stack/tools/carta",
+      "urlTo": "https://carta.com/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Carta Carta",
+      "domainRating": 60,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Home - Financial Technology Association",
+      "urlFrom": "https://www.ftassociation.org/",
+      "urlTo": "https://carta.com/uk/en/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Check out Carta",
+      "domainRating": 25,
+      "redirectChain": [
+        {
+          "url": "https://carta.com/",
+          "redirectCode": 302
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "9 Growth Navigate Startup Tools to Scale",
+      "urlFrom": "https://themarketingagency.ca/blog/9-growth-navigate-startup-tools-that-will-actually-scale-your-business-in-2026/",
+      "urlTo": "https://carta.com/uk/en/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://carta.com/resources/customer-stories/calendly/",
+      "domainRating": 97,
+      "redirectChain": [
+        {
+          "url": "https://carta.com/resources/customer-stories/calendly/",
+          "redirectCode": 301
+        },
+        {
+          "url": "https://carta.com/customer-stories/calendly/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "Xumane",
+      "textPre": "",
+      "title": "Carta (software company)",
+      "urlFrom": "https://en.wikipedia.org/wiki/Carta_(software_company)",
+      "urlTo": "https://carta.com/customer-stories/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "incorporation is not mandatory for a business",
+      "domainRating": 89,
+      "redirectChain": [],
+      "textPost": ", there are a number of benefits to doing so,",
+      "textPre": "own legal identity, separate from your personal identity. Even though",
+      "title": "7 Steps to Incorporating Your Business | CO- by US Chamber of Commerce",
+      "urlFrom": "https://www.uschamber.com/co/start/startup/how-to-incorporate-business",
+      "urlTo": "https://carta.com/learn/startups/private-companies/incorporation/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 45,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Five Elms Capital - Partnering with Software Companies People Love",
+      "urlFrom": "https://www.fiveelms.com/",
+      "urlTo": "https://login.app.carta.com/credentials/login/?q_mailing_2M5TQJiwbja7cBby2rNUd9HQToAs98rsRFy9=RoPjbvoQ4Nu4rkvkhfhjho8wArteUX8zrDosy2LtXePAkQfG2QwR9zCAD&vc_id=0e7d3f07-3b07-4523-b1ab-5880ddf789b7&next_url=https%3A%2F%2Fapp.carta.com%2Finvestors%2Fpost-login-find-lp%2F1683%2F%3Fvc_id%3D0e7d3f07-3b07-4523-b1ab-5880ddf789b7Q&e=",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Carta Venture Capital 101",
+      "domainRating": 30,
+      "redirectChain": [],
+      "textPost": "– A 43-minute series of short videos led by Rita",
+      "textPre": "",
+      "title": "VC University",
+      "urlFrom": "https://venturecapitaluniversity.com/online-course/",
+      "urlTo": "https://carta.com/learn/vc-101/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": ">Visit Website",
+      "domainRating": 55,
+      "redirectChain": [
+        {
+          "url": "https://carta.com/resources/customer-stories/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "40 Best Testimonials Page Examples For Design Inspiration - SaaS Landing Page",
+      "urlFrom": "https://saaslandingpage.com/testimonials/",
+      "urlTo": "https://carta.com/customer-stories/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "for Q3",
+      "domainRating": 93,
+      "redirectChain": [],
+      "textPost": "were SAFEs.",
+      "textPre": "for Q2 in 2024 and 89% of all pre-seed deals",
+      "title": "Pre-Seed vs. Seed Funding: The Complete Guide",
+      "urlFrom": "https://www.hubspot.com/startups/fundraising/preseed-vs-seed-funding",
+      "urlTo": "https://carta.com/data/state-of-pre-seed-q3-2024/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "CAPDESK",
+      "domainRating": 70,
+      "redirectChain": [
+        {
+          "url": "http://capdesk.com/",
+          "redirectCode": 301
+        },
+        {
+          "url": "https://www.capdesk.com/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "Fintech Companies Directory: 1,600+ Companies in Payments, Banking & Blockchain | FinTech Weekly",
+      "urlFrom": "https://www.fintechweekly.com/fintech-companies/",
+      "urlTo": "https://carta.com/uk/en/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login arrow-right",
+      "domainRating": 37,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Kiwi Camara - LiveOak",
+      "urlFrom": "https://liveoak.vc/founders/kiwi-camara/",
+      "urlTo": "https://login.app.carta.com/credentials/login/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 36,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Foresite Capital | Investing In Healthcare and Life Sciences",
+      "urlFrom": "https://www.foresitecapital.com/",
+      "urlTo": "https://login.app.carta.com/credentials/login",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "// CARTAUSAEquity and cap table management",
+      "domainRating": 54,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Tribe Capital",
+      "urlFrom": "https://tribecap.co/",
+      "urlTo": "https://carta.com/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "INVESTOR LOGIN",
+      "domainRating": 17,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Pelage Pharmaceuticals – Visionary Ventures",
+      "urlFrom": "https://visionaryvc.com/project/onl-therapeutics/",
+      "urlTo": "https://login.app.carta.com/credentials/login/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Carta",
+      "domainRating": 77,
+      "redirectChain": [],
+      "textPost": "aims to be everything you need to simplify and manage",
+      "textPre": "",
+      "title": "80+ SaaS Tools Dominating The Market In 2026",
+      "urlFrom": "https://www.cloudzero.com/blog/saas-tools/",
+      "urlTo": "https://carta.com/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "LP Portal",
+      "domainRating": 46,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Pelion | Home",
+      "urlFrom": "https://pelionvp.com/",
+      "urlTo": "https://login.app.carta.com/credentials/login/",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 255532,
+    "refdomains": 9840,
+    "dofollowBacklinks": 90,
+    "dofollowRefdomains": 76
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:11.341709",
+  "type": "authority",
+  "domain": "carta.com",
+  "mode": "subdomains",
+  "domain_rating": 79,
+  "url_rating": 27,
+  "ahrefs_rank": 17191,
+  "backlinks": 255531,
+  "refdomains": 9840,
+  "dofollow_backlinks": 90,
+  "dofollow_refdomains": 76,
+  "website_authority": {
+    "domainRating": 79,
+    "urlRating": 27,
+    "ahrefsRank": 17191,
+    "backlinks": 255531,
+    "refdomains": 9840,
+    "dofollowBacklinks": 90,
+    "dofollowRefdomains": 76
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:17.718483",
+  "type": "backlinks",
+  "domain": "affinity.co",
+  "mode": "subdomains",
+  "total_backlinks": 68398,
+  "total_referring_domains": 2755,
+  "total_dofollow_backlinks": 93,
+  "total_dofollow_referring_domains": 63,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "Affinity screenshot - 10 Best Contact Management Software Reviewed In 2026 Affinity is a CRM platform for relationship-driven deal-making and networking.",
+      "domainRating": 66,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "10 Best Contact Management Software Reviewed In 2026",
+      "urlFrom": "https://croclub.com/tools/best-contact-management-software/",
+      "urlTo": "https://www.affinity.co/product/crm",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 43,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "The Ultimate BIG LIST of Remote Jobs and Work from Home Gigs",
+      "urlFrom": "https://ratracerebellion.com/big-list-work-from-home-jobs/",
+      "urlTo": "https://www.affinity.co/company/careers",
+      "inRendered": true,
+      "inRaw": false
+    },
+    {
+      "anchor": "Best Practices for Successfully Navigating the VC Fundraising Process",
+      "domainRating": 92,
+      "redirectChain": [],
+      "textPost": ".\"",
+      "textPre": "Affinity. \"",
+      "title": "Understanding Venture Capital Funds: Investment Opportunities for Investors",
+      "urlFrom": "https://www.investopedia.com/terms/v/vcfund.asp",
+      "urlTo": "https://www.affinity.co/blog/vc-fundraising-process",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "The Rise of Family Office Direct and Co-Investing",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "[4] Affinity –",
+      "title": "Co-investment: a promising alternative to traditional private equity vehicles? | EY Luxembourg",
+      "urlFrom": "https://www.ey.com/en_lu/insights/private-equity/co-investment--a-promising-alternative-to-traditional-private-eq",
+      "urlTo": "https://www.affinity.co/blog/family-offices-direct-investing",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 30,
+      "redirectChain": [],
+      "textPost": "brings modern design and solid relationship intelligence features to private",
+      "textPre": "",
+      "title": "Best Private Equity CRM Tools (2026): Top 7 Platforms",
+      "urlFrom": "https://www.meridian-ai.com/blog/best-private-equity-crm",
+      "urlTo": "https://www.affinity.co/product/crm]]",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "affinity.co/",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Affinity - Crunchbase Company Profile & Funding",
+      "urlFrom": "https://www.crunchbase.com/organization/affinity-inc",
+      "urlTo": "https://affinity.co/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "",
+      "domainRating": 68,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Portfolio | 8VC | A different kind of VC firm.",
+      "urlFrom": "https://8vc.com/companies",
+      "urlTo": "https://www.affinity.co/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "pre-merger benchmarking",
+      "domainRating": 50,
+      "redirectChain": [],
+      "textPost": "and rigorous project management during integration. While focusing on cost",
+      "textPre": "Accurately estimating these synergies requires detailed",
+      "title": "M&A Synergies Types and Examples Explained",
+      "urlFrom": "https://dataroom-providers.org/blog/ma-synergies/",
+      "urlTo": "https://www.affinity.co/blog/early-stage-m-a-deal-evaluation-kpis",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 22,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Great Oaks Venture Capital",
+      "urlFrom": "https://www.greatoaksvc.com/",
+      "urlTo": "https://www.affinity.co/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 19,
+      "redirectChain": [],
+      "textPost": "is a CRM built for relationship and deal flow management,",
+      "textPre": "",
+      "title": "25 Private Equity Deal Sourcing and Analysis Tools (2026): Reviewed by Use Case",
+      "urlFrom": "https://www.sourcecodeals.com/blog/pe-tools",
+      "urlTo": "https://www.affinity.co/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "\"Pejman Nozad: From Rugs to Riches\"",
+      "domainRating": 97,
+      "redirectChain": [],
+      "textPost": ".www.affinity.co",
+      "textPre": "Gherini, Anne.",
+      "title": "Pejman Nozad",
+      "urlFrom": "https://en.wikipedia.org/wiki/Pejman_Nozad",
+      "urlTo": "https://www.affinity.co/blog/pejman-nozad",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://www.affinity.co/",
+      "domainRating": 37,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Affinity - Features, Reviews, Alternatives | VC Stack",
+      "urlFrom": "https://www.vcstack.io/product/affinity",
+      "urlTo": "https://www.affinity.co/?utm_id=vcstack",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 44,
+      "redirectChain": [],
+      "textPost": "has built a strong reputation on relationship intelligence, automatically capturing",
+      "textPre": "",
+      "title": "Venture Capital CRM: The Complete Guide for Fund Managers - VC Lab",
+      "urlFrom": "https://govclab.com/2026/04/07/venture-capital-crm-complete-guide/",
+      "urlTo": "https://www.affinity.co/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "($120M total raised, $80M Series C led by Menlo Ventures",
+      "textPre": "",
+      "title": "S&P acquires With Intelligence",
+      "urlFrom": "https://itspronounceddata.beehiiv.com/p/s-p-acquires-with-intelligence",
+      "urlTo": "https://www.affinity.co/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "nurture your network",
+      "domainRating": 77,
+      "redirectChain": [],
+      "textPost": "and customer relationships, offer post-purchase support, and keep your brand",
+      "textPre": "to customer retention:As customer acquisition cost consistently rises, SMS can",
+      "title": "Personalized Text Messages Best Practices That Convert in 2026",
+      "urlFrom": "https://www.moengage.com/blog/best-practices-for-personalized-text-messages/",
+      "urlTo": "https://www.affinity.co/product/relationship-intelligence",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "affinity.co",
+      "domainRating": 32,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Menlo Ventures - VC Fund Breakdown",
+      "urlFrom": "https://www.vcsheet.com/fund/menlo-ventures",
+      "urlTo": "https://affinity.co/",
+      "inRendered": true,
+      "inRaw": false
+    },
+    {
+      "anchor": "[9]",
+      "domainRating": 27,
+      "redirectChain": [],
+      "textPost": ". VC firms spend 20 hours or more on due",
+      "textPre": "team. Legal due diligence verifies company information and assesses risks",
+      "title": "What Does VC-Backed Really Mean? A Founder's Guide",
+      "urlFrom": "https://sheetventure.com/blog/what-does-a-venture-backed-company-mean",
+      "urlTo": "https://www.affinity.co/guides/venture-capital-due-diligence-best-practices",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "CRM hygiene",
+      "domainRating": 67,
+      "redirectChain": [],
+      "textPost": ", dynamic codes are the practical choice because they let",
+      "textPre": "For teams that care about brand consistency, privacy controls, and",
+      "title": "Are QR Codes on Business Cards Good or Bad? A Practical Guide | Mobilo Card",
+      "urlFrom": "https://www.mobilocard.com/post/qr-code-on-business-card-good-or-bad",
+      "urlTo": "https://www.affinity.co/blog/crm-data-hygiene-best-practices",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 42,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "About - Joe Lonsdale",
+      "urlFrom": "https://blog.joelonsdale.com/about",
+      "urlTo": "http://affinity.co/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Affinity",
+      "domainRating": 89,
+      "redirectChain": [],
+      "textPost": "is a CRM that's designed for investors, founders, and dealmakers.",
+      "textPre": "",
+      "title": "Top 10 Crunchbase Alternatives & Competitors (2025)",
+      "urlFrom": "https://explodingtopics.com/blog/crunchbase-alternatives",
+      "urlTo": "https://www.affinity.co/",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 68398,
+    "refdomains": 2755,
+    "dofollowBacklinks": 93,
+    "dofollowRefdomains": 63
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:19.878025",
+  "type": "traffic",
+  "domain": "visible.vc",
+  "mode": "subdomains",
+  "website_overall_search_traffic_history": [],
+  "website_overall_search_traffic_value_history": [],
+  "website_traffic": {
+    "trafficMonthlyAvg": 8038,
+    "costMontlyAvg": 2482719
+  },
+  "website_traffic_history": [
+    {
+      "date": "2026-02-01",
+      "organic": 20701
+    },
+    {
+      "date": "2026-03-01",
+      "organic": 17326
+    },
+    {
+      "date": "2026-04-01",
+      "organic": 12578
+    },
+    {
+      "date": "2026-05-01",
+      "organic": 11903
+    },
+    {
+      "date": "2026-06-01",
+      "organic": 9668
+    },
+    {
+      "date": "2026-07-01",
+      "organic": 8098
+    }
+  ],
+  "website_overall_search_traffic_by_country": [],
+  "website_traffic_by_country": [
+    {
+      "country": "us",
+      "share": 76.58508835521747,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 15854
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 13270
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 9633
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 9116
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 7405
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 6202
+        }
+      ]
+    },
+    {
+      "country": "ca",
+      "share": 5.959403537590011,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 1234
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 1033
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 750
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 710
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 577
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 483
+        }
+      ]
+    },
+    {
+      "country": "in",
+      "share": 4.052959001982654,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 840
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 703
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 510
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 483
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 392
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 329
+        }
+      ]
+    },
+    {
+      "country": "gb",
+      "share": 3.9297208311603264,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 814
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 681
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 495
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 468
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 380
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 319
+        }
+      ]
+    },
+    {
+      "country": "es",
+      "share": 2.7495504496089507,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 570
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 477
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 346
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 328
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 266
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 223
+        }
+      ]
+    }
+  ],
+  "website_traffic_top_pages": [
+    {
+      "url": "https://visible.vc/blog/startup-funding-stages/",
+      "traffic": 1102,
+      "share": 17.875101378751012
+    },
+    {
+      "url": "https://visible.vc/blog/bottom-up-market-sizing/",
+      "traffic": 333,
+      "share": 5.401459854014599
+    },
+    {
+      "url": "https://visible.vc/",
+      "traffic": 290,
+      "share": 4.703974047039741
+    },
+    {
+      "url": "https://visible.vc/blog/startup-data-room/",
+      "traffic": 203,
+      "share": 3.2927818329278185
+    },
+    {
+      "url": "https://status.visible.vc/",
+      "traffic": 184,
+      "share": 2.984590429845904
+    }
+  ],
+  "website_traffic_top_countries": [
+    {
+      "country": "us",
+      "share": 76.58508835521747
+    },
+    {
+      "country": "ca",
+      "share": 5.959403537590011
+    },
+    {
+      "country": "in",
+      "share": 4.052959001982654
+    },
+    {
+      "country": "gb",
+      "share": 3.9297208311603264
+    },
+    {
+      "country": "es",
+      "share": 2.7495504496089507
+    }
+  ],
+  "website_overall_search_traffic_keywords": [],
+  "website_traffic_top_keywords": [
+    {
+      "keyword": "startup funding rounds",
+      "position": 3,
+      "traffic": 1900
+    },
+    {
+      "keyword": "visible.vc",
+      "position": 1,
+      "traffic": 150
+    },
+    {
+      "keyword": "visible vc",
+      "position": 1,
+      "traffic": 250
+    },
+    {
+      "keyword": "bottom up market sizing",
+      "position": 2,
+      "traffic": 250
+    },
+    {
+      "keyword": "lp reporting software",
+      "position": 2,
+      "traffic": 200
+    }
+  ]
+},
+{
+  "data_captured_at": "2026-07-15T22:47:20.668625",
+  "type": "authority",
+  "domain": "affinity.co",
+  "mode": "subdomains",
+  "domain_rating": 72,
+  "url_rating": 10,
+  "ahrefs_rank": 65487,
+  "backlinks": 68398,
+  "refdomains": 2755,
+  "dofollow_backlinks": 93,
+  "dofollow_refdomains": 63,
+  "website_authority": {
+    "domainRating": 72,
+    "urlRating": 10,
+    "ahrefsRank": 65487,
+    "backlinks": 68398,
+    "refdomains": 2755,
+    "dofollowBacklinks": 93,
+    "dofollowRefdomains": 63
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:26.864673",
+  "type": "traffic",
+  "domain": "standardmetrics.io",
+  "mode": "subdomains",
+  "website_overall_search_traffic_history": [],
+  "website_overall_search_traffic_value_history": [],
+  "website_traffic": {
+    "trafficMonthlyAvg": 814,
+    "costMontlyAvg": 361736
+  },
+  "website_traffic_history": [
+    {
+      "date": "2026-02-01",
+      "organic": 566
+    },
+    {
+      "date": "2026-03-01",
+      "organic": 817
+    },
+    {
+      "date": "2026-04-01",
+      "organic": 765
+    },
+    {
+      "date": "2026-05-01",
+      "organic": 790
+    },
+    {
+      "date": "2026-06-01",
+      "organic": 812
+    },
+    {
+      "date": "2026-07-01",
+      "organic": 814
+    }
+  ],
+  "website_overall_search_traffic_by_country": [],
+  "website_traffic_by_country": [
+    {
+      "country": "us",
+      "share": 96.70835213431326,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 548
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 791
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 740
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 764
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 786
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 788
+        }
+      ]
+    },
+    {
+      "country": "gb",
+      "share": 1.593598972114165,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 10
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 14
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 13
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 13
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 13
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 13
+        }
+      ]
+    },
+    {
+      "country": "au",
+      "share": 1.516655571774169,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 9
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 13
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 12
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 12
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 13
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 13
+        }
+      ]
+    },
+    {
+      "country": "de",
+      "share": 0.15099398575921688,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 2
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 2
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 2
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 2
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 2
+        }
+      ]
+    },
+    {
+      "country": "ru",
+      "share": 0.030399336039195327,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 1
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 1
+        }
+      ]
+    }
+  ],
+  "website_traffic_top_pages": [
+    {
+      "url": "https://standardmetrics.io/",
+      "traffic": 273,
+      "share": 34.64467005076142
+    },
+    {
+      "url": "https://standardmetrics.io/top-vc-tech-stack-tools/",
+      "traffic": 108,
+      "share": 13.705583756345177
+    },
+    {
+      "url": "https://standardmetrics.io/library/portfolio-monitoring-software-an-investors-guide/",
+      "traffic": 83,
+      "share": 10.532994923857867
+    },
+    {
+      "url": "https://standardmetrics.io/library/portfolio-monitoring-tools-managing-a-portfolio-with-ai-and-automation/",
+      "traffic": 80,
+      "share": 10.152284263959391
+    },
+    {
+      "url": "https://standardmetrics.io/board-deck/david-sacks-the-sacks-saas-board-deck/",
+      "traffic": 44,
+      "share": 5.583756345177665
+    }
+  ],
+  "website_traffic_top_countries": [
+    {
+      "country": "us",
+      "share": 96.70835213431326
+    },
+    {
+      "country": "gb",
+      "share": 1.593598972114165
+    },
+    {
+      "country": "au",
+      "share": 1.516655571774169
+    },
+    {
+      "country": "de",
+      "share": 0.15099398575921688
+    },
+    {
+      "country": "ru",
+      "share": 0.030399336039195327
+    }
+  ],
+  "website_overall_search_traffic_keywords": [],
+  "website_traffic_top_keywords": [
+    {
+      "keyword": "standard metrics",
+      "position": 1,
+      "traffic": 800
+    },
+    {
+      "keyword": "portfolio reporting automation",
+      "position": 1,
+      "traffic": 200
+    },
+    {
+      "keyword": "venture capital software",
+      "position": 2,
+      "traffic": 450
+    },
+    {
+      "keyword": "saas board deck",
+      "position": 1,
+      "traffic": 100
+    },
+    {
+      "keyword": "portfolio monitoring",
+      "position": 1,
+      "traffic": 400
+    }
+  ]
+},
+{
+  "data_captured_at": "2026-07-15T22:47:27.913167",
+  "type": "authority",
+  "domain": "standardmetrics.io",
+  "mode": "subdomains",
+  "domain_rating": 53,
+  "url_rating": 12,
+  "ahrefs_rank": 536599,
+  "backlinks": 1667,
+  "refdomains": 597,
+  "dofollow_backlinks": 57,
+  "dofollow_refdomains": 65,
+  "website_authority": {
+    "domainRating": 53,
+    "urlRating": 12,
+    "ahrefsRank": 536599,
+    "backlinks": 1667,
+    "refdomains": 597,
+    "dofollowBacklinks": 57,
+    "dofollowRefdomains": 65
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:28.764380",
+  "type": "authority",
+  "domain": "visible.vc",
+  "mode": "subdomains",
+  "domain_rating": 66,
+  "url_rating": 15,
+  "ahrefs_rank": 163106,
+  "backlinks": 9250,
+  "refdomains": 2440,
+  "dofollow_backlinks": 50,
+  "dofollow_refdomains": 60,
+  "website_authority": {
+    "domainRating": 66,
+    "urlRating": 15,
+    "ahrefsRank": 163106,
+    "backlinks": 9250,
+    "refdomains": 2440,
+    "dofollowBacklinks": 50,
+    "dofollowRefdomains": 60
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:33.622653",
+  "type": "traffic",
+  "domain": "junipersquare.com",
+  "mode": "subdomains",
+  "website_overall_search_traffic_history": [],
+  "website_overall_search_traffic_value_history": [],
+  "website_traffic": {
+    "trafficMonthlyAvg": 12234,
+    "costMontlyAvg": 5395917
+  },
+  "website_traffic_history": [
+    {
+      "date": "2026-02-01",
+      "organic": 13581
+    },
+    {
+      "date": "2026-03-01",
+      "organic": 12325
+    },
+    {
+      "date": "2026-04-01",
+      "organic": 13754
+    },
+    {
+      "date": "2026-05-01",
+      "organic": 12820
+    },
+    {
+      "date": "2026-06-01",
+      "organic": 12859
+    },
+    {
+      "date": "2026-07-01",
+      "organic": 12250
+    }
+  ],
+  "website_overall_search_traffic_by_country": [],
+  "website_traffic_by_country": [
+    {
+      "country": "us",
+      "share": 90.49174384916378,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 12290
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 11154
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 12447
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 11602
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 11637
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 11086
+        }
+      ]
+    },
+    {
+      "country": "in",
+      "share": 5.3050026494555,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 721
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 654
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 730
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 681
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 683
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 650
+        }
+      ]
+    },
+    {
+      "country": "ca",
+      "share": 2.4837919757406706,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 338
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 307
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 342
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 319
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 320
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 305
+        }
+      ]
+    },
+    {
+      "country": "gb",
+      "share": 0.4505060271481884,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 62
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 56
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 62
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 58
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 58
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 56
+        }
+      ]
+    },
+    {
+      "country": "au",
+      "share": 0.3224089590682493,
+      "monthly_traffic": [
+        {
+          "date": "2026-02-01",
+          "organic": 44
+        },
+        {
+          "date": "2026-03-01",
+          "organic": 40
+        },
+        {
+          "date": "2026-04-01",
+          "organic": 45
+        },
+        {
+          "date": "2026-05-01",
+          "organic": 42
+        },
+        {
+          "date": "2026-06-01",
+          "organic": 42
+        },
+        {
+          "date": "2026-07-01",
+          "organic": 40
+        }
+      ]
+    }
+  ],
+  "website_traffic_top_pages": [
+    {
+      "url": "https://www.junipersquare.com/",
+      "traffic": 6940,
+      "share": 62.69762399494082
+    },
+    {
+      "url": "https://app.junipersquare.com/login",
+      "traffic": 666,
+      "share": 6.016803685969826
+    },
+    {
+      "url": "https://www.junipersquare.com/platform/portal",
+      "traffic": 428,
+      "share": 3.866654621013642
+    },
+    {
+      "url": "https://www.junipersquare.com/videos/juniper-square-investor-portal",
+      "traffic": 325,
+      "share": 2.936127924835125
+    },
+    {
+      "url": "https://www.junipersquare.com/company/careers",
+      "traffic": 319,
+      "share": 2.881922486222784
+    }
+  ],
+  "website_traffic_top_countries": [
+    {
+      "country": "us",
+      "share": 90.49174384916378
+    },
+    {
+      "country": "in",
+      "share": 5.3050026494555
+    },
+    {
+      "country": "ca",
+      "share": 2.4837919757406706
+    },
+    {
+      "country": "gb",
+      "share": 0.4505060271481884
+    },
+    {
+      "country": "au",
+      "share": 0.3224089590682493
+    }
+  ],
+  "website_overall_search_traffic_keywords": [],
+  "website_traffic_top_keywords": [
+    {
+      "keyword": "juniper square",
+      "position": 1,
+      "traffic": 10000
+    },
+    {
+      "keyword": "juniper square login",
+      "position": 1,
+      "traffic": 1300
+    },
+    {
+      "keyword": "juniper square careers",
+      "position": 1,
+      "traffic": 600
+    },
+    {
+      "keyword": "junipersquare.com",
+      "position": 1,
+      "traffic": 200
+    },
+    {
+      "keyword": "juniper square investor portal",
+      "position": 1,
+      "traffic": 150
+    }
+  ]
+},
+{
+  "data_captured_at": "2026-07-15T22:47:37.261068",
+  "type": "backlinks",
+  "domain": "standardmetrics.io",
+  "mode": "subdomains",
+  "total_backlinks": 1667,
+  "total_referring_domains": 597,
+  "total_dofollow_backlinks": 57,
+  "total_dofollow_referring_domains": 65,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "Website",
+      "domainRating": 29,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "OpenUI - The Open Standard for Generative UI",
+      "urlFrom": "https://www.openui.com/",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Standard Metrics",
+      "domainRating": 72,
+      "redirectChain": [],
+      "textPost": "is an automated data collection and portfolio monitoring solution used",
+      "textPre": "",
+      "title": "Best VC Management Software: 2026 Buyers Guide | Affinity",
+      "urlFrom": "https://www.affinity.co/guides/venture-capital-management-software-a-guide-for-the-modern-vc",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Standard Metrics",
+      "domainRating": 46,
+      "redirectChain": [],
+      "textPost": "points out that late‑stage startups improved net burn by cutting",
+      "textPre": "rapid growth, but only by being disciplined about their roadmap.",
+      "title": "What are the 4 Dimensions of Product Mix? (2026 Guide)",
+      "urlFrom": "https://www.parallelhq.com/blog/what-four-dimensions-product-mix",
+      "urlTo": "https://standardmetrics.io/q4-2024-startup-benchmarking-report/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "",
+      "domainRating": 68,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Portfolio | 8VC | A different kind of VC firm.",
+      "urlFrom": "https://8vc.com/companies",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "here",
+      "domainRating": 82,
+      "redirectChain": [],
+      "textPost": ", but essentially, every 4 to 6 weeks, we go",
+      "textPre": "sessions.” Our partner Hayley Barna shared more about our approach",
+      "title": "How We Work | First Round",
+      "urlFrom": "https://www.firstround.com/how-we-work",
+      "urlTo": "https://standardmetrics.io/board-deck/hayley-barna-first-round-working-sessions/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visit site↗",
+      "domainRating": 6,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "VC Software | Reviews of Venture Capital Software & Tools",
+      "urlFrom": "https://www.vcsoftware.vc/",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Standard Metrics",
+      "domainRating": 42,
+      "redirectChain": [
+        {
+          "url": "http://standardmetrics.io/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "About - Joe Lonsdale",
+      "urlFrom": "https://blog.joelonsdale.com/about",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "View site",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Working at Standard Metrics | Glassdoor",
+      "urlFrom": "https://www.glassdoor.com/Overview/Working-at-Standard-Metrics-EI_IE8304803.11,27.htm",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "standardmetrics.io",
+      "domainRating": 73,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Standard Metrics | Salesforce Ventures",
+      "urlFrom": "https://salesforceventures.com/companies/standard-metrics/",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Quaestor",
+      "domainRating": 91,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "loomSDK For Developers | Embed Loom In Your App | Loom",
+      "urlFrom": "https://www.loom.com/sdk",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://standardmetrics.io",
+      "domainRating": 10,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "SF Tech Week",
+      "urlFrom": "https://sf-techweek.com/",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://standardmetrics.io/",
+      "domainRating": 37,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Standard Metrics - Features, Reviews, Alternatives | VC Stack",
+      "urlFrom": "https://www.vcstack.io/product/standardmetrics",
+      "urlTo": "https://standardmetrics.io/?utm_id=vcstack",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Standard Metrics",
+      "domainRating": 2,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "J17 Ventures",
+      "urlFrom": "https://www.j17vc.com/",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Quaestor",
+      "domainRating": 67,
+      "redirectChain": [
+        {
+          "url": "https://quaestor.com/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "– Venture capital portfolio and fund management software",
+      "textPre": "",
+      "title": "Evergreen Resources for Emerging Managers | OpenLP",
+      "urlFrom": "https://openlp.sapphireventures.com/resources-emerging-managers",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "standardmetrics.io",
+      "domainRating": 32,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "8VC - VC Fund Breakdown",
+      "urlFrom": "https://www.vcsheet.com/fund/8vc",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": true,
+      "inRaw": false
+    },
+    {
+      "anchor": "standardmetrics.io/ai-analyst",
+      "domainRating": 92,
+      "redirectChain": [
+        {
+          "url": "https://edge.prnewswire.com/c/link/?t=0&l=en&o=4602743-1&h=53458668&u=http%3A%2F%2Fstandardmetrics.io%2Fai-analyst&a=standardmetrics.io%2Fai-analyst",
+          "redirectCode": 302
+        },
+        {
+          "url": "http://standardmetrics.io/ai-analyst",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "Standard Metrics Launches Portfolio-Wide AI Analyst for Private Market Investors",
+      "urlFrom": "https://www.prnewswire.com/news-releases/standard-metrics-launches-portfolio-wide-ai-analyst-for-private-market-investors-302669909.html",
+      "urlTo": "https://standardmetrics.io/ai-analyst",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "standardmetrics.io",
+      "domainRating": 12,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Socii Capital - Partners With Aligned Interests",
+      "urlFrom": "https://sociicapital.com/",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "board deck template",
+      "domainRating": 94,
+      "redirectChain": [
+        {
+          "url": "https://quaestor.com/board-deck/david-sacks-saas-board-deck/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "The SaaS Board Meeting - Bottom Up by David Sacks",
+      "urlFrom": "https://sacks.substack.com/p/the-saas-board-meeting",
+      "urlTo": "https://standardmetrics.io/board-deck/david-sacks-saas-board-deck/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Free stage and industry specific board decks you can put to use immediately",
+      "domainRating": 59,
+      "redirectChain": [
+        {
+          "url": "https://quaestor.com/board-deck-templates/",
+          "redirectCode": 301
+        }
+      ],
+      "textPost": "by Quaestor",
+      "textPre": "",
+      "title": "Resources - Female Founders Fund",
+      "urlFrom": "https://femalefoundersfund.com/resources/",
+      "urlTo": "https://standardmetrics.io/board-deck-templates/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Standard Metrics",
+      "domainRating": 12,
+      "redirectChain": [],
+      "textPost": ", which powers portfolio management for more than 150 venture",
+      "textPre": "John Melas-Kyriazi is the co-founder and CEO of",
+      "title": "Joe Lonsdale: American Optimist",
+      "urlFrom": "https://www.americanoptimist.com/",
+      "urlTo": "https://standardmetrics.io/",
+      "inRendered": true,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 1667,
+    "refdomains": 597,
+    "dofollowBacklinks": 57,
+    "dofollowRefdomains": 65
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:38.233619",
+  "type": "backlinks",
+  "domain": "visible.vc",
+  "mode": "subdomains",
+  "total_backlinks": 9232,
+  "total_referring_domains": 2427,
+  "total_dofollow_backlinks": 50,
+  "total_dofollow_referring_domains": 60,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "the process of startup fundraising, a virtual data room",
+      "domainRating": 97,
+      "redirectChain": [],
+      "textPost": "is set up to be a central location for key",
+      "textPre": "In",
+      "title": "Virtual data room - Wikipedia",
+      "urlFrom": "https://en.wikipedia.org/wiki/Virtual_data_room",
+      "urlTo": "https://visible.vc/blog/startup-data-room/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "analysis",
+      "domainRating": 77,
+      "redirectChain": [],
+      "textPost": "found angel investors' average check size is between $25k -",
+      "textPre": "commitment (given they're investing in a portfolio of companies). One",
+      "title": "What is a Venture Capital Fund? | AngelList Education Center",
+      "urlFrom": "https://www.angellist.com/learn/venture-capital-fund",
+      "urlTo": "https://visible.vc/blog/exploring-vcs-by-check-size/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visible VC",
+      "domainRating": 89,
+      "redirectChain": [],
+      "textPost": ". \"This knowledge prevents undervaluation and helps you articulate your",
+      "textPre": "to discuss equity stakes and investment terms with confidence,\" wrote",
+      "title": "How to Write an Investor Agreement | CO- by US Chamber of Commerce",
+      "urlFrom": "https://www.uschamber.com/co/run/finance/how-to-write-investor-agreements",
+      "urlTo": "https://visible.vc/blog/investor-agreement/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://visible.vc/",
+      "domainRating": 64,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "The VC list of VC lists - 53 databases listed",
+      "urlFrom": "https://www.openvc.app/blog/vc-list",
+      "urlTo": "https://visible.vc/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "How to build a board of directors that actually helps",
+      "domainRating": 70,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "How to set up a board of directors | CGI",
+      "urlFrom": "https://www.thecorporategovernanceinstitute.com/insights/guides/how-to-set-up-a-board-of-directors/",
+      "urlTo": "https://visible.vc/blog/how-to-build-a-board-of-directors/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Data Room",
+      "domainRating": 13,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Zaden Technologies | Intelligence Augmentation | Digital Transformation | Software Modernization",
+      "urlFrom": "https://www.zadentech.com/",
+      "urlTo": "https://app.visible.vc/public/data-rooms/mNJkhU0I-G",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "startup funding stages.",
+      "domainRating": 53,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "From Series E Funding to IPO: Everything You Need to Know | Founders Network",
+      "urlFrom": "https://foundersnetwork.com/from-series-e-funding-to-ipo-everything-you-need-to-know/",
+      "urlTo": "https://visible.vc/blog/startup-funding-stages/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visible Business Report Made Easy",
+      "domainRating": 56,
+      "redirectChain": [
+        {
+          "url": "http://visible.vc/",
+          "redirectCode": 308
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "Kima Ventures - Our awesome family",
+      "urlFrom": "https://www.kimaventures.com/portfolio",
+      "urlTo": "https://visible.vc/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "board deck template",
+      "domainRating": 71,
+      "redirectChain": [],
+      "textPost": "(oriented toward earlier stage companies)",
+      "textPre": "Visible VC’s",
+      "title": "Creating an Effective Board Deck for Great Meetings | Bain Capital Ventures",
+      "urlFrom": "https://baincapitalventures.com/insight/guide-to-creating-an-effective-board-meeting-deck/",
+      "urlTo": "https://visible.vc/blog/board-deck-template/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visible Weekly",
+      "domainRating": 36,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "23.",
+      "title": "30 Best Venture Capital Newsletters You Should Know",
+      "urlFrom": "https://growthequityinterviewguide.com/venture-capital/how-to-get-into-venture-capital/venture-capital-newsletters",
+      "urlTo": "https://visible.vc/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "the process of fundraising",
+      "domainRating": 90,
+      "redirectChain": [],
+      "textPost": "to the systems within your sales and marketing funnels.",
+      "textPre": "viewed from a systematic perspective. The folks at Visible liken",
+      "title": "What is seed funding, how do you do it, and is it right for your business?",
+      "urlFrom": "https://www.paddle.com/resources/guide-to-seed-funding-for-startups",
+      "urlTo": "https://visible.vc/blog/seed-funding",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "A Step-By-Step Guide for Building Your Investor Pipeline",
+      "domainRating": 76,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "How to Raise the First Round of Funding for Your Startup | Fundraising Guide",
+      "urlFrom": "https://fi.co/first-startup-funding",
+      "urlTo": "https://visible.vc/blog/investor-pipeline/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Pros and Cons of Crowdfunding for Your Startup - Visible.vc",
+      "domainRating": 48,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Pros and Cons of Crowdfunding",
+      "urlFrom": "https://lenderkit.com/blog/pros-and-cons-of-crowdfunding/",
+      "urlTo": "https://visible.vc/blog/pros-and-cons-of-crowdfunding/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visible.vc: Investment Memos Guide",
+      "domainRating": 21,
+      "redirectChain": [],
+      "textPost": "— Practical tips, templates, and best practices for crafting compelling",
+      "textPre": "",
+      "title": "Investment memo: Definition, template, example & AI generator",
+      "urlFrom": "https://deliverables.ai/guides/investment-memo",
+      "urlTo": "https://visible.vc/blog/investment-memo/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://visible.vc/blog/investment-presentation/",
+      "domainRating": 18,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "IR 덱(Investor Deck) 슬라이드별 작성법 | 쿠키딜",
+      "urlFrom": "https://cookiedeal.io/blog/post/ir-%EB%8D%B1investor-deck-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C%EB%B3%84-%EC%9E%91%EC%84%B1%EB%B2%95",
+      "urlTo": "https://visible.vc/blog/investment-presentation/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visible.vc",
+      "domainRating": 50,
+      "redirectChain": [
+        {
+          "url": "http://visible.vc/",
+          "redirectCode": 308
+        }
+      ],
+      "textPost": "",
+      "textPre": "- Matt Preuss, Marketing Manager @",
+      "title": "SaaS SEO: The Growth Strategies Companies are Using in 2026 | Ten Speed",
+      "urlFrom": "https://www.tenspeed.io/blog/saas-seo",
+      "urlTo": "https://visible.vc/",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Setup a local WordPress development environment with Docker",
+      "domainRating": 14,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Docker + WordPress Setup",
+      "urlFrom": "https://davidyeiser.com/tech/tutorials/docker-wordpress-theme-setup",
+      "urlTo": "https://visible.vc/engineering/docker-environment-for-wordpress/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "https://visible.vc/blog/startup-metrics/",
+      "domainRating": 33,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Startup Metrics You Need to Monitor,",
+      "title": "Net Promoter Score | Stats For Startups",
+      "urlFrom": "https://www.statsforstartups.com/kpis/Net-Promoter-Score/",
+      "urlTo": "https://visible.vc/blog/startup-metrics/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visible",
+      "domainRating": 57,
+      "redirectChain": [],
+      "textPost": "launched in 2014 as a dedicated investor relations (IR) platform",
+      "textPre": "",
+      "title": "Investor Relations Tools Software & IR CRM Solutions Guide",
+      "urlFrom": "https://qubit.capital/blog/best-investor-relations-tools-software",
+      "urlTo": "https://visible.vc/",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Visible Weekly Visible WeeklyWeekly newsletter by Visible.vc curating resources on fundraising, investor relations, and startup growth to help founders build better relationships with investors.NewsletterSponsoredFeatured",
+      "domainRating": 9,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Top VC Newsletters and Podcasts",
+      "urlFrom": "https://www.vcstack.com/newsletters-podcasts-more",
+      "urlTo": "https://visible.vc/",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 9232,
+    "refdomains": 2427,
+    "dofollowBacklinks": 50,
+    "dofollowRefdomains": 60
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:39.166969",
+  "type": "backlinks",
+  "domain": "junipersquare.com",
+  "mode": "subdomains",
+  "total_backlinks": 165925,
+  "total_referring_domains": 3093,
+  "total_dofollow_backlinks": 94,
+  "total_dofollow_referring_domains": 73,
+  "top_backlinks_count": 20,
+  "referal_domains_history": [],
+  "top_backlinks": [
+    {
+      "anchor": "LP Login",
+      "domainRating": 75,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Careers ,",
+      "title": "Paradigm",
+      "urlFrom": "https://www.paradigm.xyz/",
+      "urlTo": "https://app.junipersquare.com/i/paradigm",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "CloudHQ Investor Portal",
+      "domainRating": 36,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "CloudHQ - Where Data Lives",
+      "urlFrom": "https://cloudhq.com/",
+      "urlTo": "http://app.junipersquare.com/i/cloudhq",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Relations",
+      "domainRating": 26,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Self Storage Facilities in Wichita, KS | KO Storage",
+      "urlFrom": "https://www.kostorage.com/storage-locations/kansas/wichita",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Fkostorage",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 51,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Contact",
+      "title": "Peachtree Group | Investment Management Firm Anchored in Commercial Real Estate",
+      "urlFrom": "https://www.peachtreegroup.com/",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Fpeachtreehotelgroup",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Client Login",
+      "domainRating": 69,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "BGO | Investing in a world of opportunity",
+      "urlFrom": "https://bgo.com/",
+      "urlTo": "https://app.junipersquare.com/i/bentallgreenoak/home",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Log-in",
+      "domainRating": 51,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "Associate Log-in",
+      "title": "The Connor Group | Luxury Apartments and Studios for Rent",
+      "urlFrom": "https://connorgroup.com/",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Fconnorgroup",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Hines Investor Portal",
+      "domainRating": 75,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Global Real Assets Investment Manager - Hines",
+      "urlFrom": "https://www.hines.com/",
+      "urlTo": "https://app.junipersquare.com/i/hines",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 45,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Our Team | KSL Capital Partners",
+      "urlFrom": "https://www.kslcapital.com/our-team",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Fkslcapital",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 46,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "AJ Capital Partners",
+      "urlFrom": "https://www.ajcpt.com/",
+      "urlTo": "https://app.junipersquare.com/i/ajcpt",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Client tools and login",
+      "domainRating": 63,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Homepage - LaSalle Investment Management",
+      "urlFrom": "https://www.lasalle.com/",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Flasalle%2Fhome",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 48,
+      "redirectChain": [
+        {
+          "url": "https://investors.northland.com/login",
+          "redirectCode": 302
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "Northland | Real Estate Owner, Operator, Developer",
+      "urlFrom": "https://northland.com/",
+      "urlTo": "https://app.junipersquare.com/i/northland",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Log In",
+      "domainRating": 42,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "EB5 Visa Investments – Trusted by 3,000+ Families | 100% USCIS Approval Rate",
+      "urlFrom": "https://eb5visainvestments.com/",
+      "urlTo": "http://app.junipersquare.com/i/EB5AN",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investors Login",
+      "domainRating": 32,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Top 10 Most Beautiful Sunsets in America - The Neighborhood Hotel",
+      "urlFrom": "https://www.theneighborhoodhotel.com/top-10-most-beautiful-sunsets-in-america/",
+      "urlTo": "https://app.junipersquare.com/login?path=/i/experientialcg",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Portal",
+      "domainRating": 41,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Home - RADCO",
+      "urlFrom": "https://radco.us/",
+      "urlTo": "https://app.junipersquare.com/i/radco",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 53,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Home - Harrison Street Asset Management",
+      "urlFrom": "https://harrisonst.com/",
+      "urlTo": "https://app.junipersquare.com/lp/home",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor Login",
+      "domainRating": 20,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Home - Texan Taco Bar - Best tacos and margaritas in Chicago",
+      "urlFrom": "https://www.texantacobar.com/",
+      "urlTo": "https://app.junipersquare.com/i/phgchicago",
+      "inRendered": true,
+      "inRaw": false
+    },
+    {
+      "anchor": "Login",
+      "domainRating": 44,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Crestline Investors - Crestline Investors, Inc.",
+      "urlFrom": "https://www.crestlineinvestors.com/",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Fcrestlineinc",
+      "inRendered": false,
+      "inRaw": true
+    },
+    {
+      "anchor": "",
+      "domainRating": 25,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "The Landon",
+      "urlFrom": "https://www.dermotcompany.com/building/the-landon",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Fdermotcompany",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investors",
+      "domainRating": 47,
+      "redirectChain": [],
+      "textPost": "",
+      "textPre": "",
+      "title": "Everything You Need to Know About Commercial Real Estate Investing | FNRP",
+      "urlFrom": "https://fnrpusa.com/blog/commercial-real-estate-investing/",
+      "urlTo": "https://app.junipersquare.com/login?path=/i/fnrpusa",
+      "inRendered": true,
+      "inRaw": true
+    },
+    {
+      "anchor": "Investor",
+      "domainRating": 45,
+      "redirectChain": [
+        {
+          "url": "https://investor.pccpllc.com/",
+          "redirectCode": 302
+        }
+      ],
+      "textPost": "",
+      "textPre": "",
+      "title": "Who we are | pccpllc.com",
+      "urlFrom": "https://pccpllc.com/",
+      "urlTo": "https://app.junipersquare.com/login?path=%2Fi%2Fpccpllc",
+      "inRendered": false,
+      "inRaw": true
+    }
+  ],
+  "backlink_check": {
+    "backlinks": 165925,
+    "refdomains": 3093,
+    "dofollowBacklinks": 94,
+    "dofollowRefdomains": 73
+  }
+},
+{
+  "data_captured_at": "2026-07-15T22:47:41.145683",
+  "type": "authority",
+  "domain": "junipersquare.com",
+  "mode": "subdomains",
+  "domain_rating": 79,
+  "url_rating": 8,
+  "ahrefs_rank": 17453,
+  "backlinks": 165925,
+  "refdomains": 3093,
+  "dofollow_backlinks": 94,
+  "dofollow_refdomains": 73,
+  "website_authority": {
+    "domainRating": 79,
+    "urlRating": 8,
+    "ahrefsRank": 17453,
+    "backlinks": 165925,
+    "refdomains": 3093,
+    "dofollowBacklinks": 94,
+    "dofollowRefdomains": 73
+  }
+}]

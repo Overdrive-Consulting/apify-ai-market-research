@@ -1,0 +1,367 @@
+<title>Overdrive — AI Presence Report</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --sage:#E7EDD6; --sage-2:#DCE4C8; --panel:#FBFCF6;
+    --olive:#3E4526; --olive-2:#4B532F; --acid:#DCEE4A; --acid-deep:#C7DE1F;
+    --ink:#14211B; --muted:#767C6A; --line:#D5DCC3;
+    --clay:#C0492E; --pos:#4E8B3C; --neu:#9AA089;
+    --bg:var(--sage); --fg:var(--ink); --card:var(--panel); --rail:var(--olive); --rail-fg:#EAEFDD;
+    --hair:var(--line); --sub:var(--muted);
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#12160D; --fg:#E7EDD6; --card:#1B2013; --rail:#20261596; --rail-fg:#E7EDD6;
+      --hair:#333A22; --sub:#9AA184; --panel:#1B2013; --line:#333A22;
+      --clay:#E5713F; --pos:#7DBE62;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#12160D; --fg:#E7EDD6; --card:#1B2013; --rail:#20261596; --rail-fg:#E7EDD6;
+    --hair:#333A22; --sub:#9AA184; --panel:#1B2013; --line:#333A22; --clay:#E5713F; --pos:#7DBE62;
+  }
+  :root[data-theme="light"]{
+    --bg:#E7EDD6; --fg:#14211B; --card:#FBFCF6; --rail:#3E4526; --rail-fg:#EAEFDD;
+    --hair:#D5DCC3; --sub:#767C6A; --panel:#FBFCF6; --line:#D5DCC3; --clay:#C0492E; --pos:#4E8B3C;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{text-wrap:balance;margin:0}
+  .mono{font-family:var(--mono)}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
+  .hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;max-width:1080px;margin:0 auto}
+  .brandmark{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px}
+  .dot{width:26px;height:26px;border-radius:50%;background:var(--acid);display:grid;place-items:center;color:var(--olive);font-size:14px}
+  .hd .tag{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+  .hero{background:var(--olive);color:#EAEFDD;padding:72px 0 64px;position:relative;overflow:hidden}
+  .hero .wrap{position:relative;z-index:2}
+  .hero .kick{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);margin-bottom:22px}
+  .hero h1{font-size:clamp(38px,6.4vw,72px);font-weight:850;letter-spacing:-.035em;line-height:.99}
+  .hero h1 em{font-style:normal;color:var(--acid)}
+  .hero .sub{margin-top:20px;max-width:56ch;color:#CDD5BD;font-size:18px}
+  .hero .sub b{color:#EAEFDD}
+  .hero .meta{margin-top:34px;display:flex;flex-wrap:wrap;gap:26px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#AEB79A}
+  .hero .meta b{color:#EAEFDD;font-weight:600}
+  .beam{position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:52%;aspect-ratio:1/1;background:radial-gradient(circle at 60% 50%,var(--acid) 0,transparent 62%);opacity:.16;z-index:1}
+  .verdict{background:var(--acid);color:var(--olive)}
+  .verdict .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;padding:16px 20px}
+  .verdict .big{font-weight:850;letter-spacing:-.02em;font-size:clamp(17px,2.3vw,23px)}
+  .verdict .lede{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+  section.slide{padding:56px 0;border-bottom:1px solid var(--hair)}
+  .slide .grid{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+  .rail .num{font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--sub)}
+  .rail h2{margin-top:10px;font-size:30px;font-weight:800;letter-spacing:-.02em}
+  .rail .take{margin-top:16px;color:var(--fg);font-size:16px;border-left:3px solid var(--acid-deep);padding-left:14px}
+  .rail .take b{background:color-mix(in srgb,var(--acid) 45%,transparent);padding:0 3px;border-radius:3px}
+  .rail .src{margin-top:20px;font-family:var(--mono);font-size:11px;color:var(--sub);line-height:1.7}
+  .chart{display:flex;flex-direction:column;gap:9px;background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:22px 22px 20px}
+  .chart .ct{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);margin-bottom:6px}
+  .bar{display:grid;grid-template-columns:150px 1fr 58px;align-items:center;gap:12px}
+  .bar .lab{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar .track{display:block;width:100%;height:22px;background:color-mix(in srgb,var(--fg) 7%,transparent);border-radius:5px;overflow:hidden}
+  .bar .fill{display:block;height:100%;min-width:3px;border-radius:5px;background:var(--olive-2)}
+  .bar .fill.lead{background:var(--ink)}
+  .bar.me .lab{color:var(--clay)} .bar.me .fill{background:var(--clay)}
+  .bar .val{font-family:var(--mono);font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+  .bar.me .val{color:var(--clay);font-weight:700}
+  :root[data-theme="dark"] .bar .fill.lead{background:var(--acid)}
+  :root[data-theme="light"] .bar .fill.lead{background:var(--ink)}
+  @media (prefers-color-scheme:dark){ .bar .fill.lead{background:var(--acid)} }
+  .tbl-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--hair);border-radius:14px}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+  th,td{text-align:right;padding:12px 14px;border-bottom:1px solid var(--hair);font-variant-numeric:tabular-nums}
+  th:first-child,td:first-child{text-align:left}
+  thead th{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--sub);font-weight:600}
+  tbody tr:last-child td{border-bottom:none}
+  tr.me td{background:color-mix(in srgb,var(--clay) 12%,transparent)}
+  tr.me td:first-child{color:var(--clay);font-weight:700}
+  .pill{font-family:var(--mono);font-size:11px;padding:2px 8px;border-radius:20px;display:inline-block}
+  .pill.leader{background:var(--acid);color:var(--olive)}
+  .pill.absent{background:color-mix(in srgb,var(--clay) 16%,transparent);color:var(--clay)}
+  .pill.win{background:color-mix(in srgb,var(--pos) 20%,transparent);color:var(--pos)}
+  .rel{font-family:var(--mono);font-size:11px} .rel.comp{color:var(--clay)} .rel.own{color:var(--pos)}
+  .engines{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+  .eng{flex:1 1 150px;background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:14px 16px}
+  .eng .n{font-weight:700;font-size:14px}
+  .eng .z{font-family:var(--mono);font-size:22px;color:var(--clay);font-weight:700;margin-top:4px}
+  .eng .z.ok{color:var(--pos)} .eng .z small{font-size:11px;color:var(--sub);font-weight:400}
+  .prompts{display:flex;flex-direction:column;gap:14px}
+  .pc{background:var(--card);border:1px solid var(--hair);border-radius:14px;overflow:hidden}
+  .pc.win{border-color:color-mix(in srgb,var(--pos) 50%,var(--hair))}
+  .pc .top{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:13px 18px;border-bottom:1px solid var(--hair);background:color-mix(in srgb,var(--fg) 3%,transparent)}
+  .pc .q{font-weight:700;font-size:14px}
+  .pc .via{font-family:var(--mono);font-size:11px;color:var(--sub);letter-spacing:.04em}
+  .pc .body{padding:15px 18px;font-size:14px}
+  .pc .body b{background:color-mix(in srgb,var(--acid) 55%,transparent);padding:0 3px;border-radius:3px}
+  .pc .foot{padding:10px 18px 14px;font-family:var(--mono);font-size:11.5px;color:var(--clay)}
+  .pc.win .foot{color:var(--pos)}
+  .acts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .act{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:18px}
+  .act.hero-act{grid-column:1/-1;border-color:color-mix(in srgb,var(--pos) 45%,var(--hair))}
+  .act .rank{font-family:var(--mono);font-size:11px;color:var(--sub)}
+  .act h3{font-size:16px;margin-top:8px;letter-spacing:-.01em;line-height:1.25}
+  .act p{font-size:13.5px;color:var(--sub);margin:10px 0 14px}
+  .act .stats{display:flex;flex-wrap:wrap;gap:8px}
+  .act .st{font-family:var(--mono);font-size:11px;background:color-mix(in srgb,var(--fg) 5%,transparent);border:1px solid var(--hair);border-radius:8px;padding:6px 9px}
+  .act .st b{color:var(--fg)} .act .st.hi{background:var(--acid);color:var(--olive);border-color:transparent}
+  .act .st.pos{background:color-mix(in srgb,var(--pos) 18%,transparent);color:var(--pos);border-color:transparent}
+  .act .impact{margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--pos);letter-spacing:.04em}
+  .mix{display:flex;height:30px;border-radius:8px;overflow:hidden;border:1px solid var(--hair)}
+  .mixkey{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--sub)}
+  .mixkey i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:middle}
+  footer{padding:40px 0 60px;color:var(--sub);font-size:13px}
+  footer .wrap{display:flex;flex-direction:column;gap:8px}
+  footer code{font-family:var(--mono);font-size:12px;color:var(--fg)}
+  a{color:inherit}
+  @media (max-width:760px){ .slide .grid{grid-template-columns:1fr;gap:22px} .acts{grid-template-columns:1fr} .bar{grid-template-columns:112px 1fr 52px} }
+  @media (prefers-reduced-motion:no-preference){ .bar .fill{animation:g .9s cubic-bezier(.2,.7,.2,1) both} @keyframes g{from{transform:scaleX(0);transform-origin:left}to{transform:scaleX(1)}} }
+</style>
+
+<header>
+  <div class="hd">
+    <div class="brandmark"><span class="dot">◆</span> Overdrive</div>
+    <div class="tag">AI Presence Report · Jul 2026</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="beam"></div>
+  <div class="wrap">
+    <div class="kick">Data we've found for · AI automation agencies</div>
+    <h1>Nobody owns this<br>category in AI <em>yet.</em></h1>
+    <p class="sub">Across 5 AI engines and 8 buyer-intent queries, the leading AI-automation agency holds just <b>4.1%</b> share of voice. The whole field is nearly invisible — which makes this a landgrab, not a catch-up. Overdrive's one foothold is telling: on <b>"automation agency for VC firms,"</b> Gemini already names it as a leader.</p>
+    <div class="meta">
+      <span>ENGINES <b>ChatGPT · Perplexity · Gemini · Copilot · Google AI Overview</b></span>
+      <span>QUERIES <b>8 seeds → 151 AI responses</b></span>
+      <span>POSITIONING <b>"Smarter Systems. Better Outcomes." — Intelligence Studio</b></span>
+    </div>
+  </div>
+</div>
+
+<div class="verdict">
+  <div class="wrap">
+    <span class="lede">The headline</span>
+    <span class="big">Category leader: only 4.1% share.</span>
+    <span class="big">Overdrive: 0.7% — but 100% positive when named.</span>
+    <span class="big">AI decides this on Reddit &amp; YouTube.</span>
+  </div>
+</div>
+
+<!-- 1 · BRAND COVERAGE -->
+<section class="slide"><div class="wrap"><div class="grid">
+  <div class="rail">
+    <div class="num">01 — VISIBILITY</div>
+    <h2>Brand Coverage</h2>
+    <p class="take">No agency has won AI mindshare here. The top firm, AY Automate, holds just <b>4.1%</b> share of voice; Overdrive sits at 0.7%. The gap to the front is small and <b>closeable</b> — very different from a category with an entrenched leader.</p>
+    <p class="src">Source: doesaiknow AI Brand Visibility Tracker · share of voice = share of tracked-brand mentions across all AI answers · sentiment = % positive when mentioned</p>
+  </div>
+  <div>
+    <div class="chart">
+      <div class="ct">Share of AI voice — among the tracked automation firms</div>
+      <div class="bar"><span class="lab">AY Automate</span><span class="track"><span class="fill lead" style="width:100%"></span></span><span class="val">4.1%</span></div>
+      <div class="bar"><span class="lab">Alice Labs</span><span class="track"><span class="fill" style="width:98%"></span></span><span class="val">4.0%</span></div>
+      <div class="bar"><span class="lab">Automaly</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="val">3.7%</span></div>
+      <div class="bar"><span class="lab">Kleritt</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="val">3.7%</span></div>
+      <div class="bar"><span class="lab">Dan Cumberland Labs</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="val">3.7%</span></div>
+      <div class="bar me"><span class="lab">Overdrive</span><span class="track"><span class="fill" style="width:17%"></span></span><span class="val">0.7%</span></div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:14px">
+      <table>
+        <thead><tr><th>Firm</th><th>Share of voice</th><th>Mention rate</th><th>Sentiment +</th><th>AIS</th><th>Framing</th></tr></thead>
+        <tbody>
+          <tr><td>AY Automate</td><td>4.1%</td><td>4.1%</td><td>83.3%</td><td>29.7</td><td>alternative</td></tr>
+          <tr><td>Alice Labs</td><td>4.0%</td><td>3.4%</td><td>91.7%</td><td>28.1</td><td>alternative</td></tr>
+          <tr><td>Automaly</td><td>3.7%</td><td>0.7%</td><td>—</td><td>12.7</td><td><span class="pill absent">absent</span></td></tr>
+          <tr><td>Kleritt</td><td>3.7%</td><td>0.0%</td><td>—</td><td>13.5</td><td><span class="pill absent">absent</span></td></tr>
+          <tr><td>Dan Cumberland Labs</td><td>3.7%</td><td>0.0%</td><td>—</td><td>13.5</td><td><span class="pill absent">absent</span></td></tr>
+          <tr class="me"><td>Overdrive</td><td>0.7%</td><td>0.7%</td><td>100%</td><td>25.7</td><td><span class="pill win">niche leader</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- 2 · PROMPT CAPTURE -->
+<section class="slide"><div class="wrap"><div class="grid">
+  <div class="rail">
+    <div class="num">02 — WHERE IT HAPPENS</div>
+    <h2>Prompt Capture</h2>
+    <p class="take">On the broad queries, AI names HatchWorks, LeewayHertz, Zapier and open-source tools — not the boutiques. But narrow to <b>VC firms</b> and Overdrive surfaces as a leader. The niche is the wedge.</p>
+    <p class="src">Verbatim excerpts from live AI responses · 8 seed queries across 5 engines</p>
+  </div>
+  <div class="prompts">
+    <div class="pc win">
+      <div class="top"><span class="q">"automation agency for venture capital firms"</span><span class="via">Gemini</span></div>
+      <div class="body">"VC is traditionally a relationship-driven business, but back-office operations, deal sourcing, and portfolio management are heavily document-and-data intensive. To stay competitive, many VC firms are hiring <b>specialized automation agencies</b> to build custom AI and no-code workflows…"</div>
+      <div class="foot">✓ Overdrive named as a leader · sentiment: positive</div>
+    </div>
+    <div class="pc">
+      <div class="top"><span class="q">"hire an AI automation agency in North America"</span><span class="via">Google AI Overview</span></div>
+      <div class="body">"For verified reviews and top-rated partners, check <b>Clutch</b> or <b>GoodFirms</b>. Top-ranked agencies in North America include HatchWorks AI (Atlanta), LeewayHertz (San Francisco)…"</div>
+      <div class="foot">Named: HatchWorks, LeewayHertz · via Clutch/GoodFirms · Overdrive: not mentioned</div>
+    </div>
+    <div class="pc">
+      <div class="top"><span class="q">"best AI automation agency"</span><span class="via">Google AI Overview · Reddit-sourced</span></div>
+      <div class="body">"Reddit consensus is that there are no standalone 'best' AI automation agencies — the industry is highly fragmented and saturated with course creators. The community highlights agencies that <b>solve specific business problems</b> rather than selling generic AI…"</div>
+      <div class="foot">No agency wins outright — specificity is the differentiator · Overdrive: not mentioned</div>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- 3 · CITATIONS -->
+<section class="slide"><div class="wrap"><div class="grid">
+  <div class="rail">
+    <div class="num">03 — SOURCES</div>
+    <h2>Citations</h2>
+    <p class="take">AI doesn't build these answers from agency websites — it builds them from <b>Reddit, YouTube and directories</b>. Reddit alone is 9.5% of every citation. That's the lever: get discussed where the models actually read.</p>
+    <p class="src">Top domains by citation count across all engines · 1,254 citations observed · relationship inferred from ownership</p>
+  </div>
+  <div>
+    <div class="chart">
+      <div class="ct">Top cited sources — share of all citations AI read</div>
+      <div class="bar"><span class="lab">reddit.com</span><span class="track"><span class="fill lead" style="width:100%"></span></span><span class="val">9.5%</span></div>
+      <div class="bar"><span class="lab">youtube.com</span><span class="track"><span class="fill" style="width:56%"></span></span><span class="val">5.3%</span></div>
+      <div class="bar"><span class="lab">designrush.com</span><span class="track"><span class="fill" style="width:23%"></span></span><span class="val">2.2%</span></div>
+      <div class="bar"><span class="lab">ayautomate.com</span><span class="track"><span class="fill" style="width:22%"></span></span><span class="val">2.1%</span></div>
+      <div class="bar"><span class="lab">alicelabs.ai</span><span class="track"><span class="fill" style="width:20%"></span></span><span class="val">1.9%</span></div>
+      <div class="bar"><span class="lab">best-ai-automation-agencies.com</span><span class="track"><span class="fill" style="width:15%"></span></span><span class="val">1.4%</span></div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:14px">
+      <table>
+        <thead><tr><th>Domain</th><th>Relationship</th><th>Citations</th><th>Share</th><th>Engines</th></tr></thead>
+        <tbody>
+          <tr><td>reddit.com</td><td><span class="rel">Forum</span></td><td>119</td><td>9.5%</td><td>5 / 5</td></tr>
+          <tr><td>youtube.com</td><td><span class="rel">Media</span></td><td>67</td><td>5.3%</td><td>5 / 5</td></tr>
+          <tr><td>designrush.com</td><td><span class="rel">Directory</span></td><td>28</td><td>2.2%</td><td>4 / 5</td></tr>
+          <tr><td>ayautomate.com</td><td><span class="rel comp">Competitor</span></td><td>26</td><td>2.1%</td><td>4 / 5</td></tr>
+          <tr><td>alicelabs.ai</td><td><span class="rel comp">Competitor</span></td><td>24</td><td>1.9%</td><td>4 / 5</td></tr>
+          <tr><td>best-ai-automation-agencies.com</td><td><span class="rel">Directory</span></td><td>18</td><td>1.4%</td><td>3 / 5</td></tr>
+          <tr><td>zapier.com</td><td><span class="rel">Blog</span></td><td>13</td><td>1.0%</td><td>3 / 5</td></tr>
+          <tr class="me"><td>enteroverdrive.com</td><td><span class="rel">Owned</span></td><td>0</td><td>0.0%</td><td>0 / 5</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- 4 · ENGINE BREAKDOWN -->
+<section class="slide"><div class="wrap"><div class="grid">
+  <div class="rail">
+    <div class="num">04 — BY ENGINE</div>
+    <h2>One door is open</h2>
+    <p class="take">Overdrive registers on <b>Gemini</b> and nowhere else — and it's the VC-firms query that gets it in. Four engines show zero. The pattern says: win a specific intent on one engine, then widen.</p>
+    <p class="src">Per-engine mention rate for Overdrive · 26–34 responses sampled per engine</p>
+  </div>
+  <div>
+    <div class="engines">
+      <div class="eng"><div class="n">Gemini</div><div class="z ok">3.2%<small> / mentioned</small></div></div>
+      <div class="eng"><div class="n">ChatGPT</div><div class="z">0%<small> / 30 answers</small></div></div>
+      <div class="eng"><div class="n">Perplexity</div><div class="z">0%<small> / 30 answers</small></div></div>
+      <div class="eng"><div class="n">Copilot</div><div class="z">0%<small> / 33 answers</small></div></div>
+      <div class="eng"><div class="n">Google AI Overview</div><div class="z">0%<small> / 26 answers</small></div></div>
+    </div>
+    <div class="chart" style="margin-top:14px">
+      <div class="ct">Where AI sources its trust — citation mix across all answers</div>
+      <div class="mix">
+        <span style="width:27.9%;background:var(--olive)"></span>
+        <span style="width:27.5%;background:var(--olive-2)"></span>
+        <span style="width:17.1%;background:#A7B084"></span>
+        <span style="width:9.7%;background:#7C8757"></span>
+        <span style="width:8.4%;background:#C9A24B"></span>
+        <span style="width:6.8%;background:var(--clay)"></span>
+        <span style="width:2.6%;background:#9AA089"></span>
+      </div>
+      <div class="mixkey">
+        <span><i style="background:var(--olive)"></i>Blogs 27.9%</span>
+        <span><i style="background:var(--olive-2)"></i>Brand-owned 27.5%</span>
+        <span><i style="background:#A7B084"></i>Other 17.1%</span>
+        <span><i style="background:#7C8757"></i>Review/directory 9.7%</span>
+        <span><i style="background:#C9A24B"></i>Media / YouTube 8.4%</span>
+        <span><i style="background:var(--clay)"></i>Forums / Reddit 6.8%</span>
+      </div>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- 5 · TRADITIONAL SEO -->
+<section class="slide"><div class="wrap"><div class="grid">
+  <div class="rail">
+    <div class="num">05 — FOUNDATIONS</div>
+    <h2>Traditional SEO</h2>
+    <p class="take">Good news: authority isn't the blocker here. Overdrive's <b>Domain Rating 25</b> already beats Automaly and Kleritt, and the category leaders sit at just <b>31–34</b> — a gap of a few links, not a chasm.</p>
+    <p class="src">Domain Rating &amp; referring domains via Ahrefs · Authority Score via Semrush · captured Jul 2026</p>
+  </div>
+  <div>
+    <div class="chart">
+      <div class="ct">Domain Rating (0–100) — Overdrive vs. tracked competitors</div>
+      <div class="bar"><span class="lab">AY Automate</span><span class="track"><span class="fill lead" style="width:34%"></span></span><span class="val">34</span></div>
+      <div class="bar"><span class="lab">Alice Labs</span><span class="track"><span class="fill" style="width:31%"></span></span><span class="val">31</span></div>
+      <div class="bar"><span class="lab">Dan Cumberland Labs</span><span class="track"><span class="fill" style="width:31%"></span></span><span class="val">31</span></div>
+      <div class="bar me"><span class="lab">Overdrive</span><span class="track"><span class="fill" style="width:25%"></span></span><span class="val">25</span></div>
+      <div class="bar"><span class="lab">Automaly</span><span class="track"><span class="fill" style="width:8%"></span></span><span class="val">8</span></div>
+      <div class="bar"><span class="lab">Kleritt</span><span class="track"><span class="fill" style="width:2%"></span></span><span class="val">0</span></div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:14px">
+      <table>
+        <thead><tr><th>Firm</th><th>Domain Rating</th><th>Authority</th><th>Referring domains</th><th>Backlinks</th></tr></thead>
+        <tbody>
+          <tr><td>AY Automate</td><td>34</td><td>24</td><td>612</td><td>—</td></tr>
+          <tr><td>Alice Labs</td><td>31</td><td>19</td><td>392</td><td>—</td></tr>
+          <tr><td>Dan Cumberland Labs</td><td>31</td><td>22</td><td>454</td><td>—</td></tr>
+          <tr class="me"><td>Overdrive</td><td>25</td><td>16</td><td>324</td><td>38,522</td></tr>
+          <tr><td>Automaly</td><td>8</td><td>10</td><td>467</td><td>—</td></tr>
+          <tr><td>Kleritt</td><td>0</td><td>2</td><td>273</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- 6 · ACTION CENTER -->
+<section class="slide" style="border-bottom:none"><div class="wrap"><div class="grid">
+  <div class="rail">
+    <div class="num">06 — WHAT TO DO</div>
+    <h2>Action Center</h2>
+    <p class="take">The category is unclaimed and Overdrive already has a foothold in VC automation. The plays: <b>double down on the niche you're winning</b>, then get into the sources AI actually reads.</p>
+    <p class="src">Derived from per-query gap analysis + citation-source mix · ranked by leverage</p>
+  </div>
+  <div class="acts">
+    <div class="act hero-act">
+      <div class="rank">01 · Highest leverage · Own the niche</div>
+      <h3>Own "automation for VC firms" — the one query where you already lead</h3>
+      <p>Gemini already names Overdrive as a leader here, with your clients (Data Driven VC, Underscore VC, Backed VC) as proof. Publish deep, VC-specific content — deal-flow automation, LP reporting, portfolio ops — to lock the position and push it onto ChatGPT and Perplexity too.</p>
+      <div class="stats"><span class="st pos">Already a leader on Gemini</span><span class="st hi">Sentiment 100% positive</span><span class="st">Named clients = ready proof</span></div>
+      <div class="impact">▲ Projected: category-of-one before rivals notice</div>
+    </div>
+    <div class="act">
+      <div class="rank">02 · High impact · Earn citations</div>
+      <h3>Get listed on Clutch, GoodFirms &amp; DesignRush</h3>
+      <p>When asked for NA/EU agencies, AI literally says "check Clutch or GoodFirms," and DesignRush is a top-cited directory. Overdrive is on none. These listings are the fastest route into the answer set.</p>
+      <div class="stats"><span class="st">Directories = <b>9.7%</b> of citations</span><span class="st">Current listings: <b>0</b></span></div>
+      <div class="impact">▲ Projected: enters "top agencies" answers in weeks</div>
+    </div>
+    <div class="act">
+      <div class="rank">03 · High impact · Be discussed</div>
+      <h3>Seed Reddit &amp; YouTube presence</h3>
+      <p>Reddit (9.5%) and YouTube (5.3%) are the two biggest sources AI pulls from — and Reddit's take is "hire specialists, not generalists," which favors your VC focus. Case-study videos and genuine subreddit participation feed the models directly.</p>
+      <div class="stats"><span class="st">Reddit + YouTube = <b>14.8%</b> of citations</span><span class="st">Overdrive presence: <b>none</b></span></div>
+      <div class="impact">▲ Projected: compounding earned mentions</div>
+    </div>
+    <div class="act">
+      <div class="rank">04 · Medium · Content</div>
+      <h3>Publish for "AI automation agency for startups / NA / Europe"</h3>
+      <p>These high-intent queries return generic dev shops and open-source tools — thin, winnable ground. Comparison and "how to hire" content targeting them gets Overdrive into the consideration set.</p>
+      <div class="stats"><span class="st hi">Topic visibility <b>0%</b></span><span class="st">Leader share only <b>~4%</b></span></div>
+      <div class="impact">▲ Projected: first non-Gemini citations</div>
+    </div>
+  </div>
+</div></div></section>
+
+<footer><div class="wrap">
+  <div><b>Sources &amp; confidence.</b> AI visibility, sentiment, citations — <code>doesaiknow/ai-brand-visibility-tracker</code> (8 seed queries → 151 of 160 ground-truth-validated responses across 5 engines). Domain Rating &amp; backlinks — <code>radeance/ahrefs-scraper</code>. Authority Score — <code>radeance/semrush-scraper</code>. Positioning — enteroverdrive.com ("Smarter Systems. Better Outcomes.", Intelligence Studio; clients incl. Data Driven VC, Underscore VC, Backed VC).</div>
+  <div>Blind spots: 9 of 160 AI tasks didn't complete (57 of 60 seed/fan-out responses landed). Competitor set is 5 tracked boutique firms (NA + Europe); the tracked share-of-voice denominator excludes larger dev shops AI also names (HatchWorks, LeewayHertz), which appear in Prompt Capture but not the SoV chart. Backlink counts shown only where the scraper returned them.</div>
+  <div>Generated 16 Jul 2026 · figures reflect that date's snapshot of a fast-moving surface.</div>
+</div></footer>
